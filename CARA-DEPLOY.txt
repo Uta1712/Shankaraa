@@ -1,0 +1,53 @@
+SHANKARA, CARA DEPLOY DAN CARA UBAH ISI
+
+ISI FOLDER
+  index.html      halaman web (jangan diubah kecuali perlu)
+  reservasi.html  halaman reservasi meja (dikirim lewat WhatsApp)
+  menu-pdf.js     membuat PDF menu untuk diunduh, otomatis dari menu-data.js
+  transisi.js     animasi perpindahan antara beranda dan reservasi
+  animasi-gsap.js animasi GSAP (pustakanya dimuat dari cdn.jsdelivr.net, perlu internet)
+  menu-data.js    daftar menu, harga, dan jam buka (ini yang paling sering diubah)
+  assets/         foto dan logo
+  _headers, robots.txt
+
+MEMASANG ONLINE
+  Netlify: buka app.netlify.com/drop, lalu seret folder ini ke halamannya.
+  Cloudflare Pages: Create project > Direct Upload, lalu unggah folder ini.
+  Hosting biasa (cPanel): unggah semua isi folder ke public_html.
+
+MENGUBAH MENU, HARGA, DAN JAM BUKA
+  Buka menu-data.js dengan Notepad atau editor teks apa saja. Petunjuk lengkap ada di bagian atas berkas itu.
+  Satu baris = satu menu:   Nama menu | harga | keterangan
+  Harga ditulis dalam ribuan (28 artinya Rp28.000).
+  Simpan, unggah ulang menu-data.js saja ke hosting, lalu muat ulang web.
+
+SETELAH PUNYA DOMAIN (ganti domainkamu.com dengan domain asli)
+  1. Di index.html dan reservasi.html, ubah og:image menjadi alamat lengkap:
+       <meta property="og:image" content="https://domainkamu.com/assets/og-image.jpg">
+     Tanpa ini, gambar pratinjau bisa tidak tampil saat link dibagikan.
+  2. Tambahkan di dalam <head> index.html:
+       <link rel="canonical" href="https://domainkamu.com/">
+       <meta property="og:url" content="https://domainkamu.com/">
+     dan di reservasi.html (pakai alamat halaman reservasi yang benar-benar terbuka di browser):
+       <link rel="canonical" href="https://domainkamu.com/reservasi.html">
+       <meta property="og:url" content="https://domainkamu.com/reservasi.html">
+  3. Buat sitemap.xml berisi kedua alamat itu, lalu tambahkan di robots.txt:
+       Sitemap: https://domainkamu.com/sitemap.xml
+  4. Di data JSON-LD index.html, tambahkan url, image, hasMenu (https://domainkamu.com/#menu),
+     serta geo (koordinat) dan postalCode kafe.
+  5. Daftarkan situs di Google Search Console dan kirim sitemap.xml.
+  6. Buat atau klaim Google Business Profile. Samakan nama, alamat, telepon, dan jam buka.
+
+KALAU JAM BUKA BERUBAH
+  Ubah angkanya di menu-data.js (bagian JAM BUKA). Ubah juga jamnya di index.html pada tiga baris
+  yang memuat "08.00 sampai 24.00" atau "closes": description, og:description, dan data JSON-LD
+  (untuk Google). Cari dengan Ctrl+F: 08.00 dan 23:59.
+
+TAMBAHAN
+- robots.txt mengizinkan Google membaca situs.
+- _headers (Netlify dan Cloudflare) membuat foto tersimpan di browser pengunjung dan membuat perubahan menu cepat tampil.
+- Nomor WhatsApp: +62 838-9009-5758 (tombol di header, bagian Kunjungi, footer,
+  dan halaman reservasi). Kalau nomor berubah, ganti di index.html dan reservasi.html.
+- Reservasi: formulir menyusun pesan WhatsApp, tidak menyimpan data. Staf perlu membalas untuk mengonfirmasi.
+  Pilihan jam mengikuti jam buka di menu-data.js (tiap 30 menit, terakhir 1 jam sebelum tutup).
+- Font Righteous, Fraunces, dan DM Sans dimuat dari Google Fonts, jadi pengunjung perlu internet.

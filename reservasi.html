@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103d2b">
+<title>Reservasi Meja | Shankara Batulicin</title>
+<meta name="description" content="Reservasi meja di Shankara, Karang Jawa, Batulicin, Tanah Bumbu, lewat WhatsApp.">
+<meta property="og:title" content="Reservasi Meja | Shankara Batulicin">
+<meta property="og:description" content="Reservasi meja di Shankara, Karang Jawa, Batulicin, Tanah Bumbu, lewat WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shankara">
+<meta property="og:locale" content="id_ID">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/shankara-logo.webp">
+<script src="transisi.js"></script>
+<link rel="prefetch" href="index.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Righteous&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#103d2b;--deep:#092b1e;--cream:#f5edcf;--saffron:#edc65b;--ink:#10291e;--muted:#566049;--error:#8a2b12;
+--display:"Righteous","Arial Rounded MT Bold","Trebuchet MS",system-ui,sans-serif;--serif:"Fraunces",Georgia,serif;--sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--pad:4.5vw}
+*{box-sizing:border-box}
+html{overflow-x:clip}
+body{margin:0;min-height:100vh;background:var(--forest);color:var(--cream);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,p{margin:0}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:3px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;padding:0 var(--pad)}
+header img{height:40px;width:auto;display:block}
+.back{padding:10px 18px;border:1px solid rgba(245,237,207,.4);border-radius:999px;font-size:14px;font-weight:500}
+.back:hover{background:var(--cream);color:var(--forest)}
+main{max-width:1180px;margin:0 auto;padding:clamp(24px,5vw,64px) var(--pad) 72px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,6vw,88px);align-items:start}
+h1{font:clamp(46px,7vw,96px)/.92 var(--display);text-transform:uppercase;letter-spacing:-.025em;color:var(--saffron)}
+.lead{margin-top:24px;max-width:34ch;font-size:18px;color:rgba(245,237,207,.86)}
+.hours{margin-top:28px;font:italic 400 22px/1.4 var(--serif);color:var(--saffron)}
+/* formulir berbentuk kartu pesanan di meja */
+form{background:var(--cream);color:var(--ink);border-radius:180px 180px 22px 22px;padding:72px clamp(20px,4vw,48px) 36px;display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}
+form h2{grid-column:1/-1;text-align:center;font:italic 400 34px/1.15 var(--serif);margin-bottom:14px;color:var(--forest)}
+.f{display:flex;flex-direction:column;gap:6px;min-width:0}
+.wide{grid-column:1/-1}
+label{font-weight:700;font-size:15px}
+label small{font-weight:400;color:var(--muted)}
+input,select,textarea{width:100%;min-width:0;min-height:50px;padding:11px 14px;font:inherit;font-size:16px;color:var(--ink);background:#fffaf0;border:1.5px solid rgba(16,61,43,.35);border-radius:12px}
+textarea{resize:vertical;min-height:92px}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline-color:var(--forest)}
+[aria-invalid="true"]{border-color:var(--error);border-width:2px}
+.err{color:var(--error);font-size:14px;font-weight:500}
+.err:empty{display:none}
+.kirim{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;margin-top:6px;border:0;border-radius:999px;background:#25d366;color:#06281a;font:700 17px var(--sans);cursor:pointer}
+.kirim:hover{background:#4be084}
+.kirim:focus-visible{outline-color:var(--forest)}
+.kirim svg{width:26px;height:26px}
+.note{grid-column:1/-1;text-align:center;font-size:14px;color:var(--muted)}
+.sent{grid-column:1/-1;text-align:center;font-weight:500}
+.sent a{text-decoration:underline;font-weight:700}
+@media (max-width:860px){main{grid-template-columns:1fr}form{border-radius:110px 110px 18px 18px;padding-top:56px}}
+@media (max-width:480px){form{grid-template-columns:1fr}.f{grid-column:1/-1}header img{height:36px}}
+
+/* kedalaman: cahaya, lingkaran, butiran, biji kopi, foto melayang */
+body{position:relative;overflow-x:hidden;background:radial-gradient(120% 90% at 75% 20%,#1d5c42 0%,var(--forest) 48%,#06201a 100%)}
+.bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.bg::before{content:"";position:absolute;right:-20vw;top:-24vw;width:70vw;height:70vw;border-radius:50%;border:1px solid rgba(245,237,207,.14);box-shadow:0 0 0 54px rgba(245,237,207,.035),0 0 0 120px rgba(245,237,207,.025)}
+.bg::after{content:"";position:absolute;inset:0;opacity:.1;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.bean{position:absolute;width:54px;height:36px;filter:drop-shadow(0 14px 10px rgba(0,0,0,.45))}
+header,main{position:relative;z-index:1}
+h1{text-shadow:0 5px 0 #7a5a14,0 22px 34px rgba(0,0,0,.35)}
+.stage{position:relative;isolation:isolate}
+form{position:relative;box-shadow:0 50px 70px -30px rgba(0,0,0,.65),0 14px 26px -12px rgba(0,0,0,.5),inset 0 2px 0 #fff}
+form::before{content:"";position:absolute;inset:12px;border:1.5px dashed rgba(154,116,37,.45);border-radius:170px 170px 14px 14px;pointer-events:none}
+.stage::before{content:"";position:absolute;inset:0;border-radius:180px 180px 22px 22px;background:var(--saffron);transform:translate(16px,16px) rotate(2.2deg);z-index:-1;box-shadow:0 40px 60px -20px rgba(0,0,0,.55)}
+form>*{position:relative}
+input,select,textarea{box-shadow:inset 0 3px 7px rgba(74,36,20,.1)}
+.kirim{box-shadow:0 6px 0 #128c43,0 16px 24px -8px rgba(6,40,26,.5);transition:transform .15s,box-shadow .15s,background .3s}
+.kirim:active{transform:translateY(5px);box-shadow:0 1px 0 #128c43}
+.snack{position:absolute;height:auto;pointer-events:none;z-index:2;filter:drop-shadow(0 26px 20px rgba(0,0,0,.45));animation:float 7s ease-in-out infinite}
+.snack.a{width:clamp(70px,7vw,110px);right:-26px;top:14px}
+.snack.b{width:clamp(130px,13vw,200px);left:clamp(-175px,-11vw,-100px);bottom:-48px;animation-delay:-3s}
+@keyframes float{0%,100%{translate:0 0;rotate:-3deg}50%{translate:0 -12px;rotate:3deg}}
+.stepper{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;gap:8px}
+.stepper input{text-align:center;font-weight:700;font-size:20px;appearance:textfield;-moz-appearance:textfield}
+.stepper input::-webkit-inner-spin-button{-webkit-appearance:none}
+.stepper button{border:0;border-radius:12px;background:var(--forest);color:var(--cream);font:700 24px/1 var(--sans);cursor:pointer;box-shadow:0 4px 0 var(--deep)}
+.stepper button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--deep)}
+.stepper button:focus-visible{outline-color:var(--forest)}
+/* meja tampak atas, mengikuti jumlah tamu */
+figure{margin:28px 0 0;max-width:440px;text-align:center}
+figure svg{display:block;width:100%;height:auto;overflow:visible}
+.seat{transition:transform .7s cubic-bezier(.16,1,.3,1),opacity .35s}
+.seat.off{opacity:0}
+figcaption{margin-top:8px;font:italic 400 21px/1.4 var(--serif);color:var(--cream)}
+@media (max-width:860px){figure{max-width:320px;margin-inline:auto}.snack.a{right:-10px;top:-64px;width:58px}.snack.b{display:none}.snack{animation:none}.bean:nth-child(2){display:none}form::before{border-radius:100px 100px 12px 12px}.stage::before{border-radius:110px 110px 18px 18px;transform:translate(6px,10px) rotate(1.5deg)}}
+@media (prefers-reduced-motion:reduce){.snack{animation:none}.seat{transition:none}}
+.unduh{margin-top:26px}
+.unduh button{display:inline-flex;align-items:center;gap:10px;min-height:52px;margin-top:10px;padding:0 24px;border:0;border-radius:999px;background:var(--saffron);color:var(--forest);font:700 16px var(--sans);cursor:pointer;box-shadow:0 5px 0 #9a7425,0 14px 22px -8px rgba(0,0,0,.5)}
+.unduh button:hover{background:#f6d77e}
+.unduh button:active{transform:translateY(4px);box-shadow:0 1px 0 #9a7425}
+.unduh button:disabled{opacity:.7;cursor:wait}
+.unduh svg{width:22px;height:22px}
+.unduh .info{margin-top:12px;font-size:14px}
+.unduh .info:empty{display:none}
+.tanpa-js{font-size:19px}.tanpa-js a{color:var(--saffron);font-weight:700;text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><svg class="bean" style="left:2%;top:46%;rotate:-28deg" viewBox="0 0 60 40"><ellipse cx="30" cy="20" rx="28" ry="17" fill="#4a2414"/><ellipse cx="21" cy="12" rx="12" ry="3.6" fill="#fff" opacity=".16" transform="rotate(-14 21 12)"/><path d="M5 21C20 8 32 33 55 19" fill="none" stroke="#1d0a04" stroke-width="3" stroke-linecap="round"/></svg><svg class="bean" style="left:47%;top:13%;rotate:34deg;width:40px;height:27px" viewBox="0 0 60 40"><ellipse cx="30" cy="20" rx="28" ry="17" fill="#4a2414"/><ellipse cx="21" cy="12" rx="12" ry="3.6" fill="#fff" opacity=".16" transform="rotate(-14 21 12)"/><path d="M5 21C20 8 32 33 55 19" fill="none" stroke="#1d0a04" stroke-width="3" stroke-linecap="round"/></svg><svg class="bean" style="right:5%;bottom:6%;rotate:18deg;width:78px;height:52px" viewBox="0 0 60 40"><ellipse cx="30" cy="20" rx="28" ry="17" fill="#4a2414"/><ellipse cx="21" cy="12" rx="12" ry="3.6" fill="#fff" opacity=".16" transform="rotate(-14 21 12)"/><path d="M5 21C20 8 32 33 55 19" fill="none" stroke="#1d0a04" stroke-width="3" stroke-linecap="round"/></svg><svg class="bean" style="left:40%;bottom:3%;rotate:-12deg;width:34px;height:23px" viewBox="0 0 60 40"><ellipse cx="30" cy="20" rx="28" ry="17" fill="#4a2414"/><ellipse cx="21" cy="12" rx="12" ry="3.6" fill="#fff" opacity=".16" transform="rotate(-14 21 12)"/><path d="M5 21C20 8 32 33 55 19" fill="none" stroke="#1d0a04" stroke-width="3" stroke-linecap="round"/></svg></div>
+<header>
+  <a href="index.html" aria-label="Shankara, ke beranda"><img src="assets/shankara-ikon-cream.webp" alt="Shankara" width="40" height="40"></a>
+  <a class="back" href="index.html">Kembali ke beranda</a>
+</header>
+<main>
+  <div>
+    <h1>Reservasi meja.</h1>
+    <p class="lead">Isi formulirnya, lalu kirim lewat WhatsApp. Meja baru dipastikan setelah kami membalas pesanmu.</p>
+    <p class="hours">Buka setiap hari <span id="hours">08.00 sampai 24.00</span> WITA.</p>
+    <div class="unduh">
+      <p>Mau pilih menu bareng teman dulu?</p>
+      <button type="button" id="unduhMenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>Download menu (PDF)</button>
+      <p class="info" id="unduhStatus" role="status"></p>
+    </div>
+    <figure>
+      <svg id="meja" viewBox="-190 -190 380 380" aria-hidden="true">
+        <defs><radialGradient id="kayu" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#b9783f"/><stop offset=".65" stop-color="#8a4f26"/><stop offset="1" stop-color="#5a2e14"/></radialGradient></defs>
+        <ellipse cx="10" cy="24" rx="138" ry="134" fill="#000" opacity=".3"/>
+        <g id="kursi"></g>
+        <circle cy="7" r="124" fill="#3c1c0b"/>
+        <circle r="124" fill="url(#kayu)"/>
+        <g fill="none" stroke="#3c1c0b" stroke-opacity=".22" stroke-width="1.5"><circle r="112"/><circle r="66"/></g>
+        <g id="cangkir"></g>
+        <image href="assets/cut/donat.webp" x="-58" y="-48" width="116" height="96"/>
+      </svg>
+      <figcaption id="ringkas" aria-live="polite">Meja untuk 2 orang</figcaption>
+    </figure>
+  </div>
+  <noscript><p class="tanpa-js">Formulir ini butuh JavaScript. Reservasi bisa langsung lewat <a href="https://wa.me/6283890095758?text=Halo%20Shankara%2C%20saya%20mau%20reservasi%20meja.">WhatsApp +62 838-9009-5758</a>.</p><style>.stage,.unduh,figure{display:none}</style></noscript>
+  <div class="stage">
+  <img class="snack a" src="assets/cut/matcha.webp" alt="">
+  <img class="snack b" src="assets/cut/cheesecake.webp" alt="">
+  <form id="form" novalidate>
+    <h2>Mau datang kapan?</h2>
+    <div class="f wide"><label for="nama">Nama</label><input id="nama" autocomplete="name" maxlength="60" required><span class="err" id="e-nama"></span></div>
+    <div class="f"><label for="tanggal">Tanggal</label><input id="tanggal" type="date" required><span class="err" id="e-tanggal"></span></div>
+    <div class="f"><label for="jam">Jam</label><select id="jam" required></select><span class="err" id="e-jam"></span></div>
+    <div class="f wide"><label for="orang">Jumlah orang</label><div class="stepper"><button type="button" data-step="-1" aria-label="Kurangi satu orang">&minus;</button><input id="orang" type="number" min="1" max="100" step="1" inputmode="numeric" value="2" required><button type="button" data-step="1" aria-label="Tambah satu orang">+</button></div><span class="err" id="e-orang"></span></div>
+    <div class="f wide"><label for="catatan">Catatan <small>(boleh dikosongkan)</small></label><textarea id="catatan" maxlength="300" placeholder="Misalnya: acara ulang tahun, butuh kursi anak"></textarea></div>
+    <button class="kirim" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path fill="currentColor" d="M8.9 7.6c.3 0 .5 0 .7.5l.8 1.9c.1.2 0 .4-.1.5l-.6.8c.8 1.5 1.9 2.5 3.4 3.2l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.3.3.3.5-.1 1.1-1 1.8-2 1.8-3.2 0-6.9-3.7-6.9-6.6 0-1 .6-2.6 1.3-2.6Z"/></svg>Kirim lewat WhatsApp</button>
+    <p class="note">Data ini hanya dipakai untuk menyusun pesanmu, tidak disimpan di situs.</p>
+    <p class="sent" id="sent" role="status" hidden>Tekan kirim di WhatsApp untuk menyelesaikan. <a id="again" target="_blank" rel="noreferrer">Buka WhatsApp lagi</a></p>
+  </form>
+  </div>
+</main>
+<script src="menu-data.js"></script>
+<script src="menu-pdf.js"></script>
+<script>
+(()=>{
+const NOMOR='6283890095758';
+const M=window.MENU||{};
+let buka=+M['jam.buka'],tutup=+M['jam.tutup'];
+if(!(buka>=0&&tutup>buka&&tutup<=24)){buka=8;tutup=24}
+const $=id=>document.getElementById(id), pad=n=>String(n).padStart(2,'0');
+$('hours').textContent=pad(buka)+'.00 sampai '+pad(tutup)+'.00';
+/* tanggal dan menit sekarang menurut WITA (UTC+8) */
+const wita=()=>{const d=new Date(Date.now()+8*36e5);return{tgl:d.toISOString().slice(0,10),menit:d.getUTCHours()*60+d.getUTCMinutes()}};
+function isiJam(){
+  const sel=$('jam'),lama=sel.value,now=wita(),hariIni=$('tanggal').value===now.tgl;
+  sel.innerHTML='';
+  for(let m=buka*60;m<=(tutup-1)*60;m+=30){
+    if(hariIni&&m<=now.menit)continue;
+    const t=pad(Math.floor(m/60))+'.'+pad(m%60);sel.add(new Option(t,t));
+  }
+  if(!sel.options.length)sel.add(new Option('Sudah lewat, pilih tanggal lain',''));
+  else{sel.add(new Option('Pilih jam',''),0);sel.value=[...sel.options].some(o=>o.value===lama)?lama:''}
+}
+const batasTgl=()=>new Date(Date.now()+8*36e5+365*864e5).toISOString().slice(0,10);
+$('tanggal').min=wita().tgl;$('tanggal').max=batasTgl();
+$('tanggal').addEventListener('change',isiJam);
+isiJam();
+const cek={
+  nama:v=>v.trim()?'':'Tulis namamu.',
+  tanggal:v=>!v?'Pilih tanggal.':v<wita().tgl?'Tanggal ini sudah lewat.':v>batasTgl()?'Paling jauh satu tahun dari sekarang.':'',
+  jam:v=>{if(!v)return'Pilih jam.';const[h,m]=v.split('.').map(Number);return $('tanggal').value===wita().tgl&&h*60+m<=wita().menit?'Jam ini sudah lewat.':''},
+  orang:v=>!/^[1-9]\d*$/.test(v)?'Isi minimal 1 orang.':+v>100?'Di atas 100 orang, tanyakan dulu lewat WhatsApp.':''
+};
+function periksa(id){const msg=cek[id]($(id).value);$('e-'+id).textContent=msg;$(id).setAttribute('aria-invalid',!!msg);$(id).setAttribute('aria-describedby','e-'+id);return !msg}
+Object.keys(cek).forEach(id=>$(id).addEventListener('change',()=>{if($(id).getAttribute('aria-invalid')==='true')periksa(id)}));
+/* meja: kursi dan cangkir bertambah mengikuti jumlah orang */
+const MAKS=12,NS='http://www.w3.org/2000/svg';
+const buat=isi=>{const g=document.createElementNS(NS,'g');g.setAttribute('class','seat off');g.innerHTML=isi;return g};
+const kursi=[],cangkir=[];
+for(let i=0;i<MAKS;i++){
+  kursi.push($('kursi').appendChild(buat('<rect x="-27" y="-22" width="54" height="46" rx="16" fill="#c79a34"/><rect x="-27" y="-27" width="54" height="46" rx="16" fill="#edc65b"/><rect x="-23" y="-33" width="46" height="13" rx="6.5" fill="#f5edcf"/>')));
+  cangkir.push($('cangkir').appendChild(buat('<circle cx="3" cy="5" r="21" fill="#000" opacity=".25"/><circle r="21" fill="#f5edcf"/><circle r="15" fill="#fffaf0" stroke="#d8c98f"/><circle r="11" fill="#4a2414"/><path d="M0 0a2 2 0 0 1 4 0a4 4 0 0 1-8 0a6 6 0 0 1 12 0a8 8 0 0 1-15 2" fill="none" stroke="#e9c58f" stroke-width="1.6" stroke-linecap="round"/>')));
+}
+function gambar(){
+  const n=Math.max(0,parseInt($('orang').value,10)||0),tampil=Math.min(n,MAKS);
+  for(let i=0;i<MAKS;i++){
+    const sudut=i<tampil?i*360/tampil:i*360/MAKS;
+    [[kursi[i],143],[cangkir[i],88]].forEach(([el,r])=>{el.style.transform=`rotate(${sudut}deg) translate(0px,${-r}px)`;el.classList.toggle('off',i>=tampil)});
+  }
+  const t=$('tanggal').value,j=$('jam').value;
+  let teks=n?'Meja untuk '+n+' orang':'Meja untuk berapa orang?';
+  if(t)teks+=', '+new Date(t+'T00:00:00Z').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'});
+  if(j)teks+=', pukul '+j;
+  $('ringkas').textContent=teks;
+}
+document.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>{
+  $('orang').value=Math.min(100,Math.max(1,(parseInt($('orang').value,10)||0)+ +b.dataset.step));
+  if($('orang').getAttribute('aria-invalid')==='true')periksa('orang');
+  gambar();
+}));
+['orang','tanggal','jam'].forEach(id=>['input','change'].forEach(ev=>$(id).addEventListener(ev,gambar)));
+gambar();
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const salah=Object.keys(cek).filter(id=>!periksa(id));
+  if(salah.length){$(salah[0]).focus();return}
+  const tgl=new Date($('tanggal').value+'T00:00:00Z').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+  const c=$('catatan').value.trim();
+  const pesan=['Halo Shankara, saya mau reservasi meja.','','Nama: '+$('nama').value.trim(),'Tanggal: '+tgl,'Jam: '+$('jam').value+' WITA','Jumlah: '+$('orang').value+' orang'].concat(c?['Catatan: '+c]:[]).join('\n');
+  const url='https://wa.me/'+NOMOR+'?text='+encodeURIComponent(pesan);
+  $('again').href=url;$('sent').hidden=false;
+  const w=window.open(url,'_blank');
+  if(w)w.opener=null;else location.href=url;
+});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1388 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103d2b">
+<title>Shankara | Kafe &amp; Coffee Shop di Batulicin, Tanah Bumbu</title>
+<meta name="description" content="Shankara, kafe dan coffee shop di Karang Jawa, Batulicin, Tanah Bumbu. Kopi, makanan, dan kue panggang, buka 08.00 sampai 24.00.">
+<meta property="og:title" content="Shankara | Kafe &amp; Coffee Shop di Batulicin, Tanah Bumbu">
+<meta property="og:site_name" content="Shankara">
+<meta property="og:description" content="Kopi, makanan, dan kue panggang di Karang Jawa, Batulicin, Tanah Bumbu. Buka 08.00 sampai 24.00.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Shankara","slogan":"A taste of peace & past","description":"Kafe dan coffee shop di Karang Jawa, Batulicin, Tanah Bumbu. Coffee, eat, dan bake.","telephone":"+6283890095758","priceRange":"Rp3.000 - Rp60.000","servesCuisine":["Coffee","Bakery","Indonesian"],"address":{"@type":"PostalAddress","streetAddress":"Karang Jawa","addressLocality":"Batulicin, Tanah Bumbu","addressRegion":"Kalimantan Selatan","addressCountry":"ID"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"23:59"}],"sameAs":["https://www.instagram.com/shankara.batulicin/"]}</script>
+<link rel="icon" href="assets/shankara-logo.webp">
+<script>
+document.documentElement.classList.add('js');
+(function(){var d=document.documentElement,n=navigator,c=n.connection||{},q=location.search,coarse=false;
+try{coarse=matchMedia('(pointer:coarse)').matches}catch(e){}
+var lite=/[?&]lite=1/.test(q)||(!/[?&]lite=0/.test(q)&&(c.saveData||/2g/.test(c.effectiveType||'')||(coarse&&((n.deviceMemory&&n.deviceMemory<=3)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4)))));
+try{if(!/[?&]lite=0/.test(q)&&sessionStorage.getItem('sk-lite')==='1')lite=true}catch(e){}
+if(lite)d.classList.add('lite');})();
+setTimeout(function(){document.documentElement.classList.add('ready')},6500);
+</script>
+<script src="transisi.js"></script>
+<link rel="prefetch" href="reservasi.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Righteous&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#103d2b; --forest2:#174e37; --deep:#092b1e;
+  --cream:#f5edcf; --parch:#e9dfb9; --saffron:#edc65b;
+  --roast:#4a2414; --brass:#9a7425; --ink:#10291e; --muted:#566049;
+  --display:"Righteous","Arial Rounded MT Bold","Trebuchet MS",system-ui,sans-serif;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --pad:4.5vw;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+html.js:not(.ready){overflow:hidden}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:3px solid var(--brass);outline-offset:4px;border-radius:4px}
+.dark :focus-visible,.site-header :focus-visible,.drawer :focus-visible,.intro :focus-visible{outline-color:var(--saffron)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.logo-img{object-fit:contain}
+
+/* progress */
+.progress{position:fixed;top:0;left:0;right:0;height:3px;background:var(--saffron);transform:scaleX(0);transform-origin:left;z-index:90}
+
+/* ───────── header ───────── */
+.site-header{position:fixed;inset:0 0 auto 0;height:72px;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 var(--pad);background:rgba(16,61,43,.94);color:var(--cream);transition:transform .55s var(--ease)}
+@supports (backdrop-filter:blur(8px)){.site-header{background:rgba(16,61,43,.86);backdrop-filter:blur(12px) saturate(1.2)}}
+.site-header.hide{transform:translateY(-100%)}
+.brand{display:flex;align-items:center}
+.brand-lock{height:40px;width:auto;transition:transform .6s var(--ease)}
+.brand:hover .brand-lock{transform:scale(1.04)}
+.nav{display:flex;align-items:center;gap:34px;margin-left:auto}
+.nav a{position:relative;font-weight:500;font-size:15px;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--saffron);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.status-pill{display:inline-flex;align-items:center;gap:10px;padding:9px 16px;border:1px solid rgba(245,237,207,.3);border-radius:999px;font-size:14px;font-weight:500;white-space:nowrap;transition:background .3s,color .3s,border-color .3s}
+.status-pill:hover{background:var(--saffron);color:var(--forest);border-color:var(--saffron)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--saffron);position:relative;flex:none}
+.dot::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px solid currentColor;opacity:0;animation:ping 2.4s var(--ease) infinite}
+.status-pill:hover .dot{background:var(--forest)}
+.is-closed .dot{background:#9aa58f}.is-closed .dot::after{animation:none}
+@keyframes ping{0%{transform:scale(.4);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+.st-s{font-weight:700}
+.burger{display:none;width:44px;height:44px;position:relative;z-index:70}
+.burger i{position:absolute;left:11px;right:11px;height:2px;background:var(--cream);transition:transform .5s var(--ease),top .5s var(--ease)}
+.burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:26px}
+.menu-open .burger i:nth-child(1){top:21px;transform:rotate(45deg)}
+.menu-open .burger i:nth-child(2){top:21px;transform:rotate(-45deg)}
+
+.drawer{position:fixed;inset:0;z-index:55;background:var(--forest2);color:var(--cream);display:flex;flex-direction:column;justify-content:center;gap:4px;padding:90px 9vw 40px;clip-path:circle(0 at calc(100% - 42px) 36px);visibility:hidden;transition:clip-path .9s var(--ease),visibility 0s .9s}
+.menu-open .drawer{clip-path:circle(160% at calc(100% - 42px) 36px);visibility:visible;transition:clip-path .9s var(--ease),visibility 0s}
+.drawer a{font:clamp(44px,13vw,84px)/1.05 var(--display);letter-spacing:-.02em}
+.drawer small{margin-top:26px;font:italic 400 20px var(--serif);color:var(--saffron)}
+.menu-open{overflow:hidden}
+
+/* ───────── hero + menyelam ───────── */
+.dive{position:relative;background:#2e140a}
+.dive.on{height:380vh;height:380svh}
+.dive-sticky{position:relative;height:100vh;height:100svh;min-height:540px;overflow:hidden;background:var(--forest);color:var(--cream)}
+.dive.on .dive-sticky{position:sticky;top:0}
+.dive-sticky::before{content:"";position:absolute;width:74vw;height:74vw;max-width:1100px;max-height:1100px;border-radius:50%;right:-22vw;top:-24vw;border:1px solid rgba(245,237,207,.12);box-shadow:0 0 0 54px rgba(245,237,207,.03),0 0 0 120px rgba(245,237,207,.025);translate:0 calc(var(--z,0)*-160px);opacity:calc(1 - var(--z,0)*1.6)}
+.grain::after{content:"";position:absolute;inset:0;opacity:.1;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.dive-sticky.grain::after{z-index:1}
+#cup{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:1;touch-action:pan-y}
+.dive.past .hero-actions{visibility:hidden}
+.hello{font:italic 400 clamp(20px,2vw,28px)/1.2 var(--serif);color:var(--saffron);margin-bottom:2vh}
+.ch{display:inline-block;will-change:transform}
+html.js .ch{transform:translateY(112%) rotate(6deg);transform-origin:0 100%}
+html.js.ready .ch{transform:none;transition:transform 1.05s var(--ease);transition-delay:calc(var(--l,0)*140ms + var(--i,0)*42ms)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:16px 28px;border-radius:999px;font-weight:700;font-size:16px;line-height:1;border:1.5px solid transparent;transition:transform .35s var(--ease),background .3s,color .3s,border-color .3s}
+.btn-saffron{background:var(--saffron);color:var(--forest)}
+.btn-saffron:hover{background:var(--cream)}
+.btn-ghost{border-color:rgba(245,237,207,.45);color:var(--cream)}
+.btn-ghost:hover{background:var(--cream);color:var(--forest);border-color:var(--cream)}
+.btn-forest{background:var(--forest);color:var(--cream)}
+.btn-forest:hover{background:var(--deep)}
+.btn-line{border-color:rgba(16,61,43,.5);color:var(--forest)}
+.btn-line:hover{background:var(--forest);color:var(--cream)}
+.stage-hint{position:absolute;left:-10%;right:-10%;bottom:-5%;text-align:center;font:italic 400 17px var(--serif);color:rgba(245,237,207,.75);pointer-events:none;opacity:calc(1 - var(--q,0)*3)}
+.stamp{position:absolute;left:3%;bottom:9%;width:clamp(104px,11.5vw,166px);aspect-ratio:1;border-radius:50%;background:var(--saffron);color:var(--forest);display:grid;place-items:center;box-shadow:0 18px 40px -8px rgba(4,20,14,.7);transform:rotate(-8deg);scale:calc(1 + var(--q,0)*.5);opacity:calc(1 - var(--q,0)*2.4);z-index:2}
+.stamp svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 26s linear infinite}
+.stamp text{font:15px var(--display);fill:currentColor}
+.stamp img{width:34%;height:34%;mix-blend-mode:multiply}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cue{position:absolute;left:50%;bottom:2.6vh;translate:-50% 0;z-index:3;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:14px;font-weight:500;color:rgba(245,237,207,.85);pointer-events:none;opacity:calc(1 - var(--q,0)*5)}
+.cue i{width:2px;height:34px;background:linear-gradient(var(--saffron),transparent);transform-origin:top;animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0)}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+.dive-msg{position:absolute;inset:0;z-index:3;display:grid;place-content:center;justify-items:center;text-align:center;padding:0 var(--pad);pointer-events:none;opacity:var(--m,0);scale:calc(.9 + var(--m,0)*.1)}
+.dive-msg h2{font:italic 400 clamp(44px,8vw,128px)/1 var(--serif);letter-spacing:-.025em;color:var(--cream);text-shadow:0 6px 50px rgba(20,8,2,.7)}
+.dive-msg p{margin-top:20px;font:500 clamp(16px,1.6vw,20px)/1.4 var(--sans);color:var(--saffron);text-shadow:0 2px 20px rgba(20,8,2,.8)}
+
+/* ───────── marquee ───────── */
+.marquee{position:relative;z-index:2;background:var(--saffron);color:var(--forest);overflow:hidden;padding:15px 0;white-space:nowrap}
+.marquee-track{display:inline-flex;will-change:transform}
+.marquee-group{display:inline-flex;align-items:center;flex:none}
+.marquee-group span{font:clamp(22px,2.6vw,34px)/1 var(--display);padding:0 .1em}
+.marquee-group svg{width:34px;height:23px;margin:0 22px;flex:none}
+
+/* ───────── story ───────── */
+.story{position:relative;z-index:2;margin-top:-90px;border-radius:50% 50% 0 0 / 90px 90px 0 0;padding:calc(clamp(100px,13vw,190px) + 50px) var(--pad) clamp(100px,13vw,190px);background:var(--cream);overflow:hidden}
+.halo{position:absolute;right:-14vw;top:8%;width:52vw;aspect-ratio:1;border-radius:50%;border:1px solid rgba(154,116,37,.3);box-shadow:0 0 0 48px rgba(154,116,37,.045),0 0 0 110px rgba(154,116,37,.03);pointer-events:none}
+.bean.near{filter:blur(2.5px)}
+@media (max-width:700px){.bean.near{display:none}}
+.story-grid{position:relative;z-index:1;max-width:1400px;margin:0 auto;display:grid;grid-template-columns:5fr 7fr;gap:7vw;align-items:center}
+.story-pic{position:relative}
+.arch{position:relative;aspect-ratio:3/4;border-radius:999px 999px 10px 10px;overflow:hidden;background:var(--forest2)}
+.arch img{position:absolute;left:0;top:-9%;width:100%;height:118%;object-fit:cover;filter:saturate(.85) contrast(1.05);will-change:transform}
+.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(9,43,30,.4),transparent 45%)}
+.title-serif{font:500 clamp(44px,6.4vw,108px)/.98 var(--serif);letter-spacing:-.03em;color:var(--forest)}
+.title-serif .it{font-style:italic;font-weight:400;color:var(--brass)}
+.fill{margin-top:clamp(28px,4vw,56px);max-width:25em;font:400 clamp(21px,2.3vw,32px)/1.42 var(--serif);color:var(--forest)}
+.fill .w{opacity:.2;transition:opacity .5s}
+.fill .w.on{opacity:1}
+.taste{display:inline-block;margin-top:34px;font:italic 400 clamp(24px,2.4vw,34px)/1.2 var(--serif);color:var(--brass);position:relative}
+.taste svg{position:absolute;left:0;bottom:-12px;width:100%;height:14px;overflow:visible}
+.taste path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.4s var(--ease) .5s}
+.in .taste path,.taste.in path{stroke-dashoffset:0}
+.pic2{position:absolute;z-index:2;right:-13%;bottom:-7%;width:44%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:9px solid var(--cream);box-shadow:0 26px 44px -22px rgba(9,43,30,.6);background:var(--forest2)}
+.pic2 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 59%;scale:1.15}
+.badge{position:absolute;z-index:3;left:-9%;top:11%;width:clamp(96px,10.5vw,148px);aspect-ratio:1;border-radius:50%;background:var(--saffron);color:var(--forest);display:grid;place-items:center;box-shadow:0 16px 34px -10px rgba(9,43,30,.55)}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.badge text{font:italic 500 19px var(--serif);fill:currentColor}
+.badge img{width:33%;height:33%;mix-blend-mode:multiply}
+.bean{position:absolute;width:64px;height:43px;z-index:0;will-change:transform}
+.bean svg{width:100%;height:100%}
+
+/* mask-rise headings */
+.mask{display:block;overflow:hidden;padding:0 .2em .14em 0;margin:0 -.2em -.14em 0}
+.mask>span{display:block}
+html.js .mask>span{transform:translateY(108%)}
+html.js .in .mask>span{transform:none;transition:transform 1.1s var(--ease);transition-delay:var(--d,0ms)}
+
+/* ───────── menu ───────── */
+.menu{position:relative;background:var(--parch);padding:clamp(90px,11vw,160px) 0 clamp(70px,8vw,110px);overflow-x:clip}
+.section-head{max-width:1400px;margin:0 auto clamp(26px,3vw,40px);padding:0 var(--pad);display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.section-head p{max-width:34ch;color:var(--muted);font-size:17px}
+.text-link{display:inline-block;margin-top:20px;font-weight:700;font-size:15px;padding-bottom:5px;border-bottom:2px solid var(--saffron);color:var(--saffron)}
+.menu-note{max-width:1400px;margin:0 auto;padding:clamp(40px,5vw,70px) var(--pad) 0;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:15px}
+.menu-note a{position:relative;display:inline-flex;align-items:center;gap:10px;padding:13px 20px 13px 18px;border:1.5px solid var(--forest);border-radius:999px;font-weight:700;color:var(--forest);overflow:hidden;isolation:isolate;transition:color .35s}
+.menu-note a::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--forest);translate:-101% 0;transition:translate .55s var(--ease)}
+.menu-note a svg{width:18px;height:18px;flex:none;transition:transform .5s var(--ease)}
+.menu-note a:hover,.menu-note a:focus-visible{color:var(--cream)}
+.menu-note a:hover::before,.menu-note a:focus-visible::before{translate:0 0}
+.menu-note a:hover .ig,.menu-note a:focus-visible .ig{transform:rotate(-12deg) scale(1.12)}
+.menu-note a:hover .arr,.menu-note a:focus-visible .arr{transform:translate(3px,-3px)}
+.rail{position:relative;z-index:5;border-block:1px solid rgba(16,61,43,.14)}
+.rail-in{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:12px var(--pad);max-width:calc(1400px + 2*var(--pad));margin:0 auto}
+.rail-in::-webkit-scrollbar{display:none}
+.rail button{flex:none;padding:10px 20px;border-radius:999px;border:1.5px solid rgba(16,61,43,.24);font-weight:500;font-size:15px;line-height:1;color:var(--forest);transition:background .35s var(--ease),color .35s,border-color .35s,transform .35s var(--ease)}
+.rail button:hover{border-color:var(--forest);transform:translateY(-2px)}
+.rail button.on{background:var(--forest);border-color:var(--forest);color:var(--cream)}
+.chap[hidden]{display:none}
+.chap.enter .t{animation:cpIn 1s var(--ease) backwards;animation-delay:calc(var(--n,0)*90ms)}
+.chap.enter .cl{animation:clIn .9s var(--ease) .12s backwards}
+@keyframes cpIn{from{opacity:0;scale:.9}}
+@keyframes clIn{from{opacity:0;translate:0 34px}}
+.chap{position:relative;overflow:clip;padding:clamp(50px,6vw,90px) var(--pad) clamp(60px,7vw,100px);scroll-margin-top:60px}
+.chap-in{position:relative;z-index:1;max-width:1400px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
+.chap.rev .cm{order:2}
+.chap.full .chap-in,.chap.slim .chap-in{align-items:start}
+.chap.full .chap-in{grid-template-columns:minmax(0,1fr);gap:clamp(24px,3vw,44px)}
+.ghost{position:absolute;left:-3vw;top:5%;z-index:0;font:clamp(130px,25vw,430px)/.8 var(--display);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px rgba(16,61,43,.14);white-space:nowrap;pointer-events:none;user-select:none}
+.chap.rev .ghost{left:auto;right:-3vw}
+.dark .ghost{-webkit-text-stroke-color:rgba(245,237,207,.1)}
+.chap.dark{background:var(--forest);color:var(--cream);margin:clamp(28px,3vw,44px) calc(var(--pad)*.45) 0;border-radius:clamp(28px,4vw,56px)}
+.chap.dark.deep{background:var(--deep)}
+.chap.dark.grain::after{z-index:0}
+.cm{position:relative;width:100%}
+.mos{position:relative;z-index:1;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-template-rows:repeat(var(--rows),minmax(0,1fr));gap:clamp(5px,.6vw,9px);aspect-ratio:var(--ar);overflow:hidden;border-radius:clamp(110px,15vw,220px) clamp(110px,15vw,220px) 26px 26px;background:var(--parch);box-shadow:0 34px 60px -34px rgba(9,43,30,.6)}
+.mos.wide{border-radius:clamp(50px,7vw,110px) clamp(50px,7vw,110px) 26px 26px}
+.t{position:relative;grid-column:var(--c);grid-row:var(--r);margin:0;overflow:hidden;background:var(--forest2);border-radius:14px}
+.t img{position:absolute;left:0;top:-14%;width:100%;height:128%;object-fit:cover;filter:saturate(.94) contrast(1.03);will-change:transform}
+.t::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(233,223,185,.1),rgba(16,61,43,.12));mix-blend-mode:multiply;pointer-events:none}
+.t.zoom img{top:0;height:100%;scale:1.9;transform-origin:var(--to,50% 50%);object-position:var(--op,50% 50%)}
+.orb{position:absolute;z-index:0;aspect-ratio:1;border-radius:50%;border:1.5px solid rgba(154,116,37,.45);box-shadow:0 0 0 14px rgba(154,116,37,.06);will-change:transform}
+.pop{position:absolute;z-index:3;margin:0;width:var(--w);rotate:var(--rot,0deg);pointer-events:none}
+.pop.pr{right:var(--x)}.pop.pl{left:var(--x)}.pop.pt{top:var(--y)}.pop.pb{bottom:var(--y)}
+.pop img{display:block;width:100%;height:auto;filter:drop-shadow(0 2px 3px rgba(9,43,30,.35)) drop-shadow(0 22px 20px rgba(9,43,30,.26));animation:flBob 5.6s ease-in-out var(--dl,0s) infinite alternate}
+.chap.enter .pop{animation:popIn 1.1s var(--ease) .5s backwards}
+@keyframes popIn{from{opacity:0;scale:.82;translate:0 26px}}
+@media (max-width:1000px){
+  .chap-in{grid-template-columns:minmax(0,1fr);gap:46px}
+  .chap.rev .cm{order:0}
+  .cm{max-width:560px;margin:0 auto}
+  .cm:has(.wide){max-width:640px}
+  .mos.wide{grid-template-columns:repeat(var(--colsm,var(--cols)),minmax(0,1fr));grid-template-rows:repeat(var(--rowsm,var(--rows)),minmax(0,1fr));aspect-ratio:var(--arm,var(--ar))}
+  .mos.wide .t{grid-column:var(--cm,var(--c));grid-row:var(--rm,var(--r))}
+  .ml.grid2{grid-template-columns:1fr}
+  .story-pic{max-width:420px}
+  .pic2{right:-8%}.badge{left:-6%}
+}
+@media (max-width:700px){
+  .rail button{padding:9px 16px;font-size:14px}
+  .mh,.mr{grid-template-columns:minmax(0,1fr) 3.5em 3.5em;column-gap:6px}
+  .mh{font-size:12px}
+  .ghost{top:2%}
+  .fly.on .fi{width:var(--wm)}
+  .fly.on .fl-title{font-size:clamp(64px,22vw,130px)}
+}
+@media (prefers-reduced-motion:reduce){.pop img,.chap.enter .pop{animation:none}}
+@media (max-width:900px){.pop{width:var(--wm,var(--w))}.pop.pr{right:var(--xm)}.pop.pl{left:var(--xm)}.pop.pt{top:var(--ym)}.pop.pb{bottom:var(--ym)}}
+.shelf{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:clamp(10px,2.4vw,34px);margin-top:clamp(26px,3.4vw,50px);padding-bottom:20px}
+.shelf::after{content:"";position:absolute;left:4%;right:4%;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(245,237,207,.28),transparent)}
+.shelf.one{justify-content:flex-end;padding-right:6%}
+.shelf.one::before{content:"";position:absolute;right:calc(6% - 40px);bottom:30px;width:clamp(200px,24vw,330px);aspect-ratio:1;border-radius:50%;background:rgba(237,198,91,.14);box-shadow:0 0 0 1.5px rgba(237,198,91,.38),0 0 0 16px rgba(237,198,91,.05)}
+.shelf.one .sf img{-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 99%);mask-image:linear-gradient(180deg,#000 82%,transparent 99%)}
+.shelf.one .sf::after{display:none}
+.sf{position:relative;margin:0;flex:none}
+.sf img{display:block;height:calc(var(--k,1)*clamp(150px,17vw,250px));width:auto;rotate:var(--rot,0deg);transform-origin:50% 100%;filter:drop-shadow(0 2px 3px rgba(0,0,0,.4)) drop-shadow(0 20px 18px rgba(0,0,0,.32));animation:flBob 5.4s ease-in-out var(--dl,0s) infinite alternate;transition:scale .5s var(--ease),rotate .5s var(--ease)}
+.sf::after{content:"";position:absolute;left:50%;bottom:-13px;width:84%;height:20px;translate:-50% 0;background:radial-gradient(ellipse at center,rgba(0,0,0,.55) 0%,rgba(0,0,0,.2) 50%,transparent 74%);filter:blur(5px);z-index:-1;animation:flSh 5.4s ease-in-out var(--dl,0s) infinite alternate}
+@media (hover:hover){.sf:hover img{scale:1.07;rotate:calc(var(--rot,0deg)*-1.6)}}
+@media (prefers-reduced-motion:reduce){.sf img,.sf::after{animation:none}}
+@media (max-width:900px){.shelf,.shelf.one{justify-content:center;padding-right:0}.sf img{height:calc(var(--k,1)*clamp(120px,36vw,200px))}}
+.orb.fill{background:var(--saffron);border:0;box-shadow:none}
+.cl{min-width:0}
+.chead{margin-bottom:clamp(14px,2vw,26px)}
+.ct{font:500 clamp(42px,5.4vw,84px)/.98 var(--serif);letter-spacing:-.03em;color:var(--forest)}
+.ct.sm{font-size:clamp(36px,4.2vw,64px)}
+.dark .ct{color:var(--cream)}
+.ck{margin-top:14px;font:italic 400 clamp(19px,1.8vw,24px)/1.3 var(--serif);color:var(--brass);max-width:30ch}
+.dark .ck{color:var(--saffron)}
+.cl.wide .chead{margin-bottom:0}
+.ml{margin-top:clamp(8px,1.4vw,18px)}
+.ml.grid2{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(30px,5vw,80px);margin-top:clamp(20px,3vw,44px)}
+.sh{margin:clamp(30px,3.4vw,46px) 0 0;font:500 clamp(26px,2.4vw,34px)/1.1 var(--serif);letter-spacing:-.02em;color:var(--forest)}
+.sd{margin:8px 0 6px;max-width:54ch;font-size:15px;line-height:1.55;color:var(--muted)}
+.dark .sh{color:var(--cream)}.dark .sd{color:rgba(245,237,207,.72)}
+.mi{display:grid;grid-template-columns:auto minmax(16px,1fr) auto;align-items:baseline;column-gap:12px;padding:14px 0 13px;border-bottom:1px solid rgba(16,61,43,.16)}
+.mi .nm{font:500 clamp(19px,1.55vw,22px)/1.2 var(--serif);color:var(--forest)}
+.mi .ld{align-self:end;height:1px;border-bottom:2px dotted rgba(16,61,43,.3);transform:translateY(-5px)}
+.mi .pr{font:clamp(19px,1.6vw,23px)/1 var(--display);color:var(--forest);letter-spacing:.01em;white-space:nowrap}
+.pr small{font:700 .58em/1 var(--sans);color:var(--brass);margin-left:2px;letter-spacing:0}
+.mi p{grid-column:1/-1;margin-top:6px;font-size:15px;line-height:1.55;color:var(--muted);max-width:58ch}
+.dark .mi,.dark .mt .mr{border-color:rgba(245,237,207,.18)}
+.dark .mi .nm,.dark .mi .pr,.dark .mt b,.dark .mt .nm{color:var(--cream)}
+.dark .mi .ld{border-color:rgba(245,237,207,.3)}
+.dark .pr small{color:var(--saffron)}
+.dark .mi p{color:rgba(245,237,207,.74)}
+.mt{margin-top:clamp(8px,1.2vw,14px)}
+.mh,.mr{display:grid;grid-template-columns:minmax(0,1fr) 3.2em 3.2em;column-gap:10px;align-items:baseline}
+.mh{padding-bottom:6px;font-size:13px;font-weight:500;color:var(--muted);text-align:right}
+.dark .mh{color:rgba(245,237,207,.62)}
+.mh span:first-child{text-align:left}
+.mr{padding:12px 0 11px;border-bottom:1px solid rgba(16,61,43,.16)}
+.mr .nm{font:500 clamp(18px,1.45vw,21px)/1.2 var(--serif);color:var(--forest)}
+.mt.one .mr{grid-template-columns:minmax(0,1fr) auto}
+.mr b{font:clamp(18px,1.5vw,21px)/1 var(--display);color:var(--forest);text-align:right;letter-spacing:.01em}
+
+/* ───────── manifesto ───────── */
+.manifesto{position:relative;background:var(--forest);color:var(--cream);padding:clamp(100px,12vw,170px) var(--pad);overflow:hidden}
+.tunnel{position:absolute;left:50%;top:50%;width:min(170vw,1600px);translate:-50% -50%;pointer-events:none;z-index:0}
+.tunnel circle{fill:none;stroke:#f5edcf;stroke-opacity:.14;stroke-width:1.5;vector-effect:non-scaling-stroke;transform-origin:0 0}
+.manifesto::before{content:"S";translate:0 var(--sy,0px);position:absolute;right:-3vw;bottom:-18vw;font:62vw/.8 var(--display);color:rgba(255,255,255,.03);pointer-events:none}
+.manifesto-grid{position:relative;z-index:1;max-width:1400px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.display-xl{text-wrap:balance;font:clamp(50px,8vw,124px)/.84 var(--display);letter-spacing:-.04em;text-transform:uppercase}
+.display-xl .y{color:var(--saffron)}
+.manifesto p.lead{margin-top:34px;max-width:36ch;color:rgba(245,237,207,.86);font-size:18px}
+.manifesto .btn{margin-top:32px}
+.rings{display:flex;flex-direction:column;align-items:center;gap:18px}
+.rings-svg{width:min(100%,430px);height:auto;overflow:visible}
+.breath-wrap{transform-origin:center;transform-box:fill-box}
+.ring-a,.ring-b,.ring-c{transform-origin:0 0}
+.breathing .breath-wrap{animation:breathe 8s ease-in-out 3}
+@keyframes breathe{0%,100%{transform:scale(.9)}50%{transform:scale(1.13)}}
+.breath-text{min-height:2.4em;text-align:center;font:italic 400 clamp(22px,2.4vw,30px)/1.2 var(--serif);color:var(--saffron)}
+
+/* ───────── moments: terbang menembus kenangan ───────── */
+.fly{position:relative;background:var(--cream);color:var(--forest)}
+.fly-sticky{position:relative;padding:clamp(90px,11vw,150px) var(--pad) clamp(70px,8vw,110px);overflow:hidden}
+.fly-head{max-width:1400px;margin:0 auto}
+.fly-head p{margin-top:18px;max-width:36ch;color:var(--muted);font-size:17px}
+.fly-items{max-width:1400px;margin:clamp(30px,4vw,56px) auto 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px}
+.fi,.fb,.fl-title,.fl-end{margin:0}
+.fp{position:relative;aspect-ratio:var(--a,.75);overflow:hidden;background:var(--forest2);box-shadow:0 30px 54px -26px rgba(9,43,30,.7)}
+.fp img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.fp.arch{border-radius:999px 999px 14px 14px}.fp.round{border-radius:50%}.fp.tile{border-radius:16px}.fp.pill{border-radius:999px}
+.fi.cut{position:relative}
+.fi.cut img{display:block;width:100%;height:230px;object-fit:contain;filter:drop-shadow(0 2px 3px rgba(9,43,30,.35)) drop-shadow(0 18px 18px rgba(9,43,30,.22))}
+.fly.on .fi.cut img{height:auto;object-fit:fill;filter:drop-shadow(0 2px 3px rgba(9,43,30,.38)) drop-shadow(0 26px 24px rgba(9,43,30,.26));animation:flBob var(--d,5s) ease-in-out var(--dl,0s) infinite alternate}
+.fly.on .fi.cut::after{content:"";position:absolute;left:50%;bottom:-7%;width:74%;height:11%;translate:-50% 0;background:radial-gradient(ellipse at center,rgba(9,43,30,.42) 0%,rgba(9,43,30,.16) 48%,transparent 72%);filter:blur(7px);z-index:-1;animation:flSh var(--d,5s) ease-in-out var(--dl,0s) infinite alternate;pointer-events:none}
+@keyframes flBob{from{translate:0 4px}to{translate:0 -12px}}
+@keyframes flSh{from{scale:1;opacity:.95}to{scale:.84 .9;opacity:.62}}
+@media (prefers-reduced-motion:reduce){.fly.on .fi.cut img,.fly.on .fi.cut::after{animation:none}}
+.fi figcaption{padding:12px 6px 0;font:italic 400 19px/1.25 var(--serif);color:var(--forest)}
+.fb,.fl-title{display:none}
+.fl-end{grid-column:1/-1;text-align:center;padding:30px 0}
+.fl-end .it{font:italic 400 clamp(30px,5vw,56px)/1.1 var(--serif);color:var(--brass);margin-bottom:22px}
+.fly-cap{display:none}
+.fly.on .fl-end .it{color:var(--forest)}
+.visit-wave{display:block;position:relative;z-index:1;width:100%;height:clamp(56px,8vw,120px);margin-bottom:-1px;background:var(--cream)}
+.fly.on + .visit-wave{margin-top:-28vh;margin-top:-28svh;background:transparent}
+.fly + .visit-wave + .visit{padding-top:clamp(28px,4vw,56px)}
+.fl-under{display:none}
+.fly.on{height:1170vh;height:1170svh;margin-top:-100vh;margin-top:-100svh;background:transparent;pointer-events:none}
+.fly.on .fl-under{display:block;position:absolute;left:0;right:0;top:100vh;top:100svh;height:105vh;background:var(--forest)}
+.fly.on .fly-sticky{pointer-events:auto}
+.fl-wave{display:none;position:fixed;left:0;top:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.fly.on .fl-wave.run{display:block}
+.fly.on .fly-sticky.opening{z-index:3;pointer-events:none;-webkit-clip-path:var(--pour);clip-path:var(--pour)}
+.manifesto .mf-fade{position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(transparent,var(--forest) 92%);pointer-events:none}
+.fly.on .fly-sticky{position:sticky;top:0;height:100vh;height:100svh;padding:0;perspective:900px;perspective-origin:50% 50%;transition:perspective-origin 1s var(--ease);background:radial-gradient(ellipse 70% 62% at 50% 50%,var(--cream) 0%,var(--cream) 28%,var(--parch) 72%,#dccf9b 100%)}
+.fly.on .fly-head{position:absolute;left:var(--pad);right:var(--pad);top:calc(72px + 2.4vh);z-index:0;max-width:none;opacity:0;pointer-events:none}
+.fly.on .fly-items{position:absolute;inset:0;max-width:none;margin:0;display:block;transform-style:preserve-3d}
+.fly.on .fi,.fly.on .fb,.fly.on .fl-title,.fly.on .fl-end{display:block;position:absolute;left:50%;top:50%;translate:-50% -50%;will-change:transform,opacity;backface-visibility:hidden}
+.fly.on .fi{width:var(--w)}
+.fly.on .fi figcaption{display:none}
+.fly.on .fb{height:auto;aspect-ratio:3/2}
+.fly.on .fb svg{width:100%;height:100%}
+.fly.on .fl-title{width:max-content;text-align:center;font:500 clamp(70px,13vw,230px)/.9 var(--serif);letter-spacing:-.04em;color:var(--forest)}
+.fl-title span{display:block}
+.fl-title .it{font-style:italic;font-weight:400;color:var(--brass)}
+.fly.on .fl-end{width:min(86vw,720px);padding:0;grid-column:auto}
+.fly.on .fly-cap{display:flex;position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(22px,5vh,48px);z-index:5;justify-content:space-between;align-items:baseline;gap:20px;pointer-events:none;font:italic 400 clamp(20px,2.3vw,30px)/1.2 var(--serif);color:var(--forest);transition:opacity .4s}
+.fly-cap span{transition:opacity .35s}
+.fly-cap b{font:600 14px var(--sans);color:var(--muted);font-style:normal;letter-spacing:.04em;white-space:nowrap;flex:none}
+
+/* ───────── visit ───────── */
+.visit{position:relative;overflow:hidden;background:var(--saffron);color:var(--forest);padding:clamp(90px,10vw,150px) var(--pad)}
+.visit .ghost{top:auto;bottom:-3%;left:-2vw;-webkit-text-stroke-color:rgba(16,61,43,.16);font-size:clamp(110px,21vw,360px)}
+.visit .bean{z-index:0}
+.visit-grid{position:relative;z-index:1;max-width:1400px;margin:0 auto;display:grid;grid-template-columns:1fr 1.05fr;gap:6vw;align-items:center}
+.visit .display-xl{color:var(--forest);font-size:clamp(44px,6.8vw,112px)}
+.visit p.lead{margin-top:30px;max-width:36ch;font-size:18px;color:#34402c}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,auto));justify-content:start;gap:28px 54px;margin:36px 0}
+.facts dt{font-weight:700;font-size:15px;color:#6b5013;margin-bottom:6px}
+.facts dd{margin:0;font:500 clamp(22px,2vw,28px)/1.15 var(--serif)}
+.open-chip{white-space:nowrap;display:inline-flex;align-items:center;gap:9px;margin-top:10px;padding:6px 13px;border-radius:999px;background:var(--forest);color:var(--cream);font-size:14px;font-weight:500}
+.open-chip .dot{background:var(--saffron)}
+.is-closed .open-chip .dot{background:#9aa58f}
+.visit .btns{margin-top:6px}
+.map{position:relative;display:block;aspect-ratio:5/4;border-radius:200px 200px 18px 18px;overflow:hidden;background:#e4d7a6;box-shadow:0 30px 60px -30px rgba(16,61,43,.6)}
+.map svg{position:absolute;inset:-8% 0;width:100%;height:116%}
+.map .road{fill:none;stroke:#faf2d6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.2s var(--ease)}
+.in .map .road,.map.in .road{stroke-dashoffset:0}
+.pin{transform-box:fill-box;transform-origin:50% 100%}
+html.js .pin{transform:translateY(-150px);opacity:0}
+html.js .map.in .pin{transform:none;opacity:1;transition:transform 1s cubic-bezier(.3,1.6,.5,1) 1.2s,opacity .3s 1.2s}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.8s var(--ease) infinite;opacity:0}
+.pulse.p2{animation-delay:1.1s}
+@keyframes pulse{0%{transform:scale(.3);opacity:.6}100%{transform:scale(2.6);opacity:0}}
+.map-card{position:absolute;left:50%;bottom:12%;transform:translateX(-50%);background:var(--forest);color:var(--cream);padding:14px 22px;border-radius:14px;text-align:center;white-space:nowrap;box-shadow:0 14px 30px -10px rgba(16,61,43,.6);transition:transform .5s var(--ease)}
+.map:hover .map-card{transform:translateX(-50%) translateY(-6px)}
+.map-card b{display:block;font:20px/1.1 var(--display);letter-spacing:.02em}
+.map-card span{font-size:14px;opacity:.85}
+
+/* ───────── footer ───────── */
+html.curtain footer{position:fixed;left:0;right:0;bottom:0;z-index:0}
+html.curtain main{position:relative;z-index:1;background:var(--cream);margin-bottom:var(--fh,0px)}
+footer{background:var(--deep);color:var(--cream);padding:clamp(60px,8vw,100px) var(--pad) 28px;overflow:hidden}
+.footer-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;padding-bottom:30px}
+.footer-top p{font:italic 400 clamp(22px,2.4vw,32px)/1.2 var(--serif);color:var(--saffron)}
+.footer-links{display:flex;gap:26px;font-weight:500}
+.footer-links a{border-bottom:1.5px solid rgba(245,237,207,.4);padding-bottom:3px;transition:border-color .3s,color .3s}
+.footer-links a:hover{color:var(--saffron);border-color:var(--saffron)}
+.footer-name{display:flex;font:clamp(60px,16.4vw,260px)/.95 var(--display);letter-spacing:-.05em;color:var(--saffron);white-space:nowrap;margin:0 -.5vw;user-select:none}
+.footer-name{translate:0 calc((1 - var(--k,1))*50px)}
+.footer-name span{display:inline-block;will-change:transform;transition:transform .45s var(--ease)}
+.footer-bottom{position:relative;z-index:1;background:var(--deep);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:22px;border-top:1px solid rgba(245,237,207,.2);font-size:14px;color:rgba(245,237,207,.7)}
+.footer-bottom button{color:var(--cream);font-weight:500}
+.footer-bottom button:hover{color:var(--saffron)}
+.footer-bottom::before{content:"";position:absolute;left:0;top:-1px;height:2px;width:100%;background:var(--saffron);transform-origin:0 50%;transform:scaleX(var(--pull,0));pointer-events:none}
+.loop-msg{display:grid;justify-items:center}
+.loop-msg>span{grid-area:1/1;transition:opacity .6s var(--ease),translate .6s var(--ease)}
+.loop-msg .b{opacity:0;translate:0 8px;color:var(--saffron);font-style:italic}
+.loop-msg.hint .a{opacity:0;translate:0 -8px}
+.loop-msg.hint .b{opacity:1;translate:none}
+.loop-veil{position:fixed;inset:0;z-index:300;pointer-events:none;visibility:hidden;background:radial-gradient(circle at 50% 50%,#3d1f10 0,#2e160a 55%,#230f07 100%);clip-path:circle(0% at 50% 50%)}
+html.looping .dive-msg{display:none}
+
+/* ───────── intro ───────── */
+.intro{position:fixed;inset:0;z-index:200;background:var(--forest);color:var(--cream);display:grid;place-items:center;overflow:hidden;transition:opacity 1s var(--ease),transform 1.3s var(--ease),visibility 0s 1.3s}
+.intro.out{opacity:0;transform:scale(1.05);visibility:hidden;pointer-events:none}
+html:not(.js) .intro{display:none}
+.intro-orbit{position:absolute;left:50%;top:50%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(245,237,207,.16);translate:-50% -50%}
+.intro-orbit.a{width:min(72vw,680px);animation:breatheO 7s ease-in-out infinite}
+.intro-orbit.b{width:min(98vw,940px);border-style:dashed;animation:spin 60s linear infinite}
+@keyframes breatheO{50%{scale:1.05;opacity:.55}}
+.intro-core{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center}
+.intro-lock{width:min(72vw,520px);height:auto;clip-path:inset(0 100% 0 0);animation:wipe 1.5s var(--ease) .25s forwards}
+@keyframes wipe{to{clip-path:inset(0 0 0 0)}}
+.intro-cap{margin-top:8px;font:italic 400 clamp(18px,2.2vw,24px) var(--serif);color:var(--saffron);animation:fadeIn 1.2s ease 1.2s both}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.intro-line{width:170px;height:2px;margin-top:34px;background:rgba(245,237,207,.2);overflow:hidden}
+.intro-line i{display:block;height:100%;background:var(--saffron);transform:scaleX(0);transform-origin:left;animation:load 2.3s .3s cubic-bezier(.65,0,.25,1) forwards}
+@keyframes load{to{transform:scaleX(1)}}
+.intro-skip{position:absolute;right:4vw;bottom:4vh;padding:12px 18px;border:1px solid rgba(245,237,207,.4);border-radius:999px;font-size:14px;font-weight:500;transition:background .3s,color .3s}
+.intro-skip:hover{background:var(--cream);color:var(--forest)}
+
+/* ───────── responsive ───────── */
+@media (max-width:1000px){
+  .nav,.status-pill.desk{display:none}
+  .burger{display:block}
+  .site-header .status-pill{margin-left:auto}
+  .hello{margin-bottom:1vh}
+  .stage-hint{display:none}
+  .cue{left:auto;right:var(--pad);translate:0 0;bottom:3vh;width:52px;height:52px;border:1.5px solid rgba(245,237,207,.5);border-radius:50%;justify-content:center;gap:0}
+  .cue span{display:none}
+  .cue i{height:20px}
+  .story-grid{grid-template-columns:1fr;gap:56px}
+  .arch{max-width:420px}
+  .manifesto-grid,.visit-grid{grid-template-columns:1fr;gap:56px}
+  .section-head{flex-direction:column;align-items:flex-start;gap:20px}
+  .map{border-radius:120px 120px 18px 18px}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .site-header{height:64px}
+  html{scroll-padding-top:64px}
+  .site-header .status-pill{padding:8px 13px;font-size:13px}
+  .st-l{display:none}
+  .brand-lock{height:36px}
+  .stamp{left:0;bottom:2%;width:92px}
+  .facts{gap:22px 30px}
+  .map-card{padding:11px 16px}.map-card b{font-size:17px}
+  .footer-bottom{flex-direction:column;align-items:flex-start;gap:10px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+  html.js .ch,html.js .mask>span,html.js .pin{transform:none!important;opacity:1!important}
+  .fill .w{opacity:1}
+}
+@media (max-width:700px){
+.ml.grid2{grid-template-columns:minmax(0,1fr)}
+.mi{grid-template-columns:minmax(0,1fr) auto;column-gap:14px}
+.mi .ld{display:none}
+.mi .nm{overflow-wrap:anywhere}
+#story>.bean:not(.near),#menu .bean:not(.near),section:has(.manifesto-grid)>.bean:not(.near){display:none}
+.badge{left:2%}.pic2{right:0}
+.shelf.one::before{left:50%;right:auto;translate:-50% 0;bottom:34px;width:min(62vw,260px)}
+.shelf.one{padding-right:0;margin-top:52px}
+}
+html.lite .fi.cut img,html.lite .fly.on .fi.cut img,html.lite .pop img,html.lite .sf img{filter:none!important;animation:none!important}
+html.lite .fly.on .fi.cut::after,html.lite .sf::after{filter:none;animation:none}
+html.lite .pop::after{content:"";position:absolute;left:12%;right:12%;bottom:-2%;height:7%;background:radial-gradient(ellipse at center,rgba(9,43,30,.34),transparent 70%);z-index:-1}
+html.lite .bean.near{filter:none;opacity:.45}
+html.lite .site-header{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(16,61,43,.97)}
+html.lite .t::after{display:none}
+html.lite .ch{will-change:auto}
+html.lite .grain::after{display:none}
+@media (min-width:1001px) and (max-width:1300px){.cue{left:61%}}
+/* tombol WhatsApp di header */
+.wa-head{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px 0 13px;border-radius:999px;background:#25d366;color:#06281a;font-weight:700;font-size:14px;white-space:nowrap;flex:none;transition:background .3s}
+.wa-head:hover{background:#4be084}
+.wa-head svg{width:22px;height:22px}
+@media (max-width:1000px){.wa-head{margin-left:auto;width:40px;padding:0;justify-content:center}.wa-head span{display:none}.site-header{gap:12px}.site-header .wa-head+.status-pill{margin-left:0}}
+@media (max-width:700px){
+}
+/* HP: tampilan awal dibuat lega, tautan footer muat di layar */
+@media (max-width:700px){
+.stamp,.cue,.hero-actions .btns .btn[href*="google.com/maps"]{display:none}
+.footer-top{display:block}
+.footer-links{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;margin-top:24px}
+.footer-links a{padding:14px 0;white-space:nowrap}
+}
+/* tanpa animasi gulir: beri ruang supaya bagian Cerita tidak menutupi tombol */
+.dive:not(.on){background:var(--forest);padding-bottom:90px}
+
+/* ───────── hero: SHANKARA besar di belakang cangkir ───────── */
+.hero-title{position:absolute;z-index:0;left:0;right:0;top:var(--wt,110px);margin:0;color:var(--saffron);line-height:0;opacity:calc(1 - var(--q,0)*1.6);translate:0 calc(var(--q,0)*-140px)}
+.seo-h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hero-title svg{display:block;margin:0 auto;width:var(--hw,90vw);height:auto}
+.hero-title .atas,.hero-title .bawah{display:none}
+html.js .hero-title svg{clip-path:inset(-40% 101% -40% -12%)}
+html.js.ready .hero-title svg{clip-path:inset(-40% -12% -40% -12%);transition:clip-path 1.5s var(--ease) .15s}
+.hero-grid{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;text-align:center;padding:calc(72px + 1.5vh) var(--pad) 3.5vh;pointer-events:none}
+.hero-copy{opacity:calc(1 - var(--q,0)*1.5)}
+.hero-copy .hello{margin:0 0 1vh}
+.hero-anchor{position:relative;flex:1 1 0;min-height:0;width:100%;margin-top:var(--dip,60px);container-type:size}
+.hero-actions{display:flex;flex-direction:column;align-items:center;gap:14px;pointer-events:auto;opacity:calc(1 - var(--q,0)*2.2)}
+.dive.past .hero-actions{visibility:hidden}
+.hero-actions p.motto{font:italic 500 clamp(18px,1.9vw,27px)/1.3 var(--serif);color:var(--cream)}
+.hero-actions .btns{justify-content:center}
+.hero-actions .btn-ghost{background:rgba(16,61,43,.86)}
+.hero-anchor .stamp{left:max(0px,calc(50% - 76cqh));bottom:6%}
+.stage-hint{display:none}
+.cue{left:auto;right:var(--pad);translate:0 0}
+@media (max-width:1000px){.hero-grid{padding-top:calc(64px + 1.5vh)}.cue{display:none}}
+@media (max-width:700px){
+.hero-actions{width:100%;gap:12px}
+.hero-actions p.motto{font-size:clamp(16px,4.9vw,21px)}
+.hero-actions .btns{display:grid;grid-template-columns:1fr 1fr;width:100%}
+.hero-actions .btn{padding:15px 10px;white-space:nowrap;font-size:15px}
+}
+@media (max-width:700px) and (orientation:portrait){
+.hero-title .utuh{display:none}.hero-title .atas,.hero-title .bawah{display:block}
+.hero-title .atas{width:calc(var(--hw,90vw)*1.002)}
+.hero-title .bawah{margin-top:4px}
+html.js.ready .hero-title .bawah{transition-delay:.55s}
+}
+@media (orientation:landscape) and (max-height:520px){
+.dive-sticky{min-height:320px}
+.hero-grid{padding-bottom:12px}
+.hero-copy,.hero-actions p.motto,.hero-anchor .stamp,.cue{display:none}
+.hero-actions .btn{padding:11px 16px;font-size:14px}
+}
+/* Kunjungi: info dalam baris bergaris, tombol dalam kotak 2 x 2 */
+.visit{padding-bottom:clamp(130px,16vw,280px)}
+.visit .facts{grid-template-columns:1fr 1fr;gap:0 24px;max-width:540px;margin:36px 0 26px;border-block:1.5px solid rgba(16,61,43,.22)}
+.visit .facts>div{padding:18px 0}
+.visit .facts dd{font-size:clamp(20px,1.8vw,26px)}
+.visit .facts [data-jam]{white-space:nowrap}
+.visit .btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:540px;margin:0}
+.visit .btns .btn{min-height:54px;padding:12px 10px;text-align:center;white-space:nowrap;border-width:1.5px}
+.visit .btns .btn-line{background:var(--saffron)}
+.visit .btns .btn-line:hover{background:var(--forest)}
+@media (max-width:700px){
+.visit .facts{grid-template-columns:1fr;gap:0}
+.visit .facts>div{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:16px;padding:16px 0}
+.visit .facts>div+div{border-top:1.5px solid rgba(16,61,43,.22)}
+.visit .facts dt{margin:0;grid-column:1;grid-row:1}
+.visit .facts dd{grid-column:2;grid-row:1;text-align:right;font-size:19px}
+.visit .facts br{display:none}
+.visit .open-chip{grid-column:2;grid-row:2;justify-self:end}
+.visit .btns{gap:10px}
+.visit .btns .btn{font-size:14.5px}
+}
+/* ───────── navigasi: logo bundar + kapsul krem melayang ───────── */
+.site-header,html.lite .site-header{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;pointer-events:none;padding-top:8px}
+.site-header.hide{transform:translateY(-120%)}
+.site-header .brand,.site-header .dock{pointer-events:auto}
+.site-header .brand{justify-content:center;width:52px;height:52px;border-radius:50%;background:var(--forest);box-shadow:0 0 0 1.5px rgba(245,237,207,.28),0 10px 24px -10px rgba(9,43,30,.55)}
+.site-header .brand-lock{height:32px;width:32px}
+.dock{display:flex;align-items:center;gap:6px;margin-left:auto;padding:5px;border-radius:999px;background:var(--cream);color:var(--forest);box-shadow:0 0 0 1px rgba(16,61,43,.14),0 12px 30px -12px rgba(9,43,30,.5)}
+.site-header .dock :focus-visible{outline-color:var(--forest)}
+.dock .nav{position:relative;gap:2px;margin:0}
+.dock .nav a{z-index:1;padding:9px 18px;border-radius:999px;line-height:1.4;transition:color .3s}
+.dock .nav a::after{display:none}
+.nav .ink{position:absolute;z-index:0;left:0;top:0;bottom:0;width:0;border-radius:999px;background:var(--saffron);opacity:0;transition:translate .5s var(--ease),width .5s var(--ease),opacity .25s}
+.dock .wa-head{margin:0;background:var(--forest);color:var(--cream)}
+.dock .wa-head:hover{background:var(--forest2)}
+.dock .burger{width:40px;height:40px;border-radius:50%}
+.dock .burger i{background:var(--forest);left:10px;right:10px}
+.dock .burger i:nth-child(1){top:15px}.dock .burger i:nth-child(2){top:23px}
+.menu-open .dock .burger i:nth-child(1),.menu-open .dock .burger i:nth-child(2){top:19px}
+/* HP posisi miring: peta tidak lebih tinggi dari layar */
+@media (orientation:landscape) and (max-height:520px){.map{width:100%;max-width:420px;justify-self:center;margin-inline:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <symbol id="bean" viewBox="0 0 60 40"><ellipse cx="30" cy="20" rx="28" ry="17" fill="#4a2414"/><ellipse cx="21" cy="12" rx="12" ry="3.6" fill="#fff" opacity=".16" transform="rotate(-14 21 12)"/><path d="M5 21C20 8 32 33 55 19" fill="none" stroke="#1d0a04" stroke-width="3" stroke-linecap="round"/></symbol>
+</defs></svg>
+
+<div class="intro" id="intro" role="dialog" aria-label="Pembuka Shankara">
+  <div class="intro-orbit a"></div><div class="intro-orbit b"></div>
+  <div class="intro-core">
+    <img class="intro-lock" src="assets/shankara-wordmark-cream.webp" alt="Shankara" width="520" height="132">
+    <div class="intro-cap">A taste of peace &amp; past</div>
+    <div class="intro-line"><i></i></div>
+  </div>
+  <button class="intro-skip" id="introSkip" type="button">Lewati</button>
+</div>
+<script>try{if(sessionStorage.getItem('shk-intro')==='1'){var i=document.getElementById('intro');i&&i.remove()}}catch(e){}</script>
+
+<div class="progress" id="progress"></div>
+
+<header class="site-header" id="header">
+  <a class="brand" href="#home" aria-label="Shankara, ke atas"><img class="brand-lock" src="assets/shankara-ikon-cream.webp" alt="Shankara" width="40" height="40"></a>
+  <div class="dock">
+  <nav class="nav" aria-label="Navigasi utama">
+    <a href="#story">Cerita</a><a href="#menu">Menu</a><a href="#visit">Kunjungi</a>
+  </nav>
+  <a class="wa-head" href="https://wa.me/6283890095758?text=Halo%20Shankara%2C%20saya%20mau%20bertanya." target="_blank" rel="noreferrer" aria-label="Chat WhatsApp Shankara"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path fill="currentColor" d="M8.9 7.6c.3 0 .5 0 .7.5l.8 1.9c.1.2 0 .4-.1.5l-.6.8c.8 1.5 1.9 2.5 3.4 3.2l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.3.3.3.5-.1 1.1-1 1.8-2 1.8-3.2 0-6.9-3.7-6.9-6.6 0-1 .6-2.6 1.3-2.6Z"/></svg><span>WhatsApp</span></a>
+  <button class="burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer"><i></i><i></i></button>
+  </div>
+</header>
+<div class="drawer" id="drawer">
+  <a href="#story">Cerita</a><a href="#menu">Menu</a><a href="#visit">Kunjungi</a>
+  <small>A taste of peace &amp; past.</small>
+</div>
+
+<main>
+<!-- HERO: menyelam ke dalam cangkir -->
+<section class="dive" id="dive">
+  <div class="dive-sticky grain dark" id="diveSticky">
+    <!-- huruf dijiplak dari logo Shankara -->
+    <h1 class="hero-title"><span class="seo-h1">Shankara, kafe di Batulicin, Tanah Bumbu</span><svg class="utuh" viewBox="0.2 -0.3 1097.7 177.2" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M1021.0 92.3C1022.5 93.0 1023.8 94.2 1024.8 95.5C1025.4 96.2 1025.3 97.3 1025.3 98.2C1025.3 100.6 1025.4 103.0 1024.8 105.3C1023.9 109.2 1022.5 113.0 1020.8 116.7C1019.2 120.2 1017.1 123.6 1014.8 126.8C1012.9 129.4 1010.7 131.8 1008.3 134.0C1006.7 135.5 1005.0 136.8 1003.0 137.7C1001.2 138.5 999.1 138.8 997.2 138.8C995.6 138.8 994.0 138.3 992.5 137.7C991.4 137.2 990.4 136.6 989.5 135.8C987.9 134.5 986.5 133.1 985.2 131.5C984.4 130.6 983.7 129.6 983.3 128.5C982.4 125.5 981.6 122.4 981.2 119.3C980.9 117.8 981.1 116.3 981.3 114.8C981.7 112.5 982.1 110.1 983.0 107.8C984.2 104.8 985.5 101.8 987.3 99.2C989.1 96.6 991.5 94.4 993.8 92.3C995.0 91.3 996.4 90.6 997.8 90.0C999.3 89.3 1000.8 88.7 1002.3 88.5C1004.2 88.3 1006.1 88.3 1008.0 88.7C1012.4 89.6 1016.8 90.6 1021.0 92.3ZM758.5 92.5C759.5 92.9 760.4 93.6 761.2 94.3C761.8 95.0 762.4 95.8 762.5 96.7C762.8 98.9 762.9 101.3 762.5 103.5C761.7 107.5 760.5 111.4 758.8 115.2C757.1 119.1 754.9 122.8 752.5 126.3C750.6 129.1 748.3 131.6 745.8 133.8C744.1 135.4 742.1 137.0 739.8 137.8C737.8 138.6 735.5 138.7 733.3 138.7C732.1 138.6 730.9 138.2 729.8 137.7C728.6 137.1 727.3 136.4 726.3 135.5C724.5 133.8 722.7 131.9 721.3 129.8C720.4 128.4 719.8 126.8 719.3 125.2C718.9 123.8 718.7 122.3 718.7 120.8C718.7 117.5 718.8 114.1 719.3 110.8C719.6 108.9 720.3 107.1 721.2 105.3C722.3 102.8 723.6 100.3 725.3 98.2C727.2 95.9 729.4 93.9 731.7 92.0C732.7 91.2 733.8 90.5 735.0 90.0C736.8 89.3 738.6 88.7 740.5 88.3C741.5 88.1 742.5 88.2 743.5 88.3C745.9 88.7 748.2 89.2 750.5 89.8C753.2 90.6 755.9 91.4 758.5 92.5ZM350.5 92.5C351.6 93.0 352.6 93.9 353.5 94.8C353.9 95.3 354.3 95.9 354.3 96.5C354.6 98.7 354.9 101.0 354.5 103.2C353.6 107.5 352.3 111.8 350.5 115.8C349.0 119.4 346.9 122.8 344.7 126.0C342.7 128.8 340.5 131.4 338.0 133.7C336.2 135.3 334.1 136.9 331.8 137.8C329.8 138.6 327.5 138.7 325.3 138.7C324.2 138.7 323.2 138.3 322.2 137.8C320.8 137.2 319.4 136.5 318.3 135.5C316.4 133.8 314.6 131.8 313.2 129.7C312.3 128.4 311.8 126.8 311.3 125.3C310.9 124.0 310.7 122.7 310.7 121.3C310.7 117.8 310.8 114.2 311.3 110.7C311.6 108.8 312.3 106.9 313.2 105.2C314.3 102.8 315.5 100.4 317.2 98.3C319.1 95.9 321.5 93.9 323.8 91.8C324.6 91.1 325.5 90.6 326.5 90.2C328.4 89.4 330.3 88.7 332.3 88.3C333.4 88.1 334.5 88.2 335.5 88.3C338.1 88.7 340.6 89.3 343.2 90.0C345.7 90.7 348.2 91.4 350.5 92.5ZM138.7 9.2C138.4 59.7 138.6 110.2 138.7 160.7C138.7 161.3 138.7 161.9 139.0 162.5C139.2 163.0 139.6 163.4 140.0 163.7C141.3 164.5 142.6 165.2 144.0 165.7C145.6 166.2 147.2 166.4 148.8 166.5C152.9 166.8 156.9 167.0 161.0 166.8C163.4 166.7 165.9 166.5 168.2 165.7C169.3 165.3 170.5 164.4 171.0 163.3C172.0 161.1 172.2 158.5 172.5 156.0C173.6 146.9 173.9 137.7 175.3 128.7C176.2 122.9 177.6 117.2 179.3 111.7C180.2 108.7 181.7 105.9 183.2 103.2C184.3 101.1 185.7 99.3 187.2 97.5C188.7 95.7 190.3 93.9 192.2 92.5C194.4 90.8 196.8 89.2 199.3 88.2C200.0 87.9 200.7 88.4 201.3 88.7C202.5 89.3 203.6 89.9 204.5 90.8C205.4 91.8 206.1 93.1 206.7 94.3C207.4 96.2 208.0 98.2 208.3 100.2C208.7 102.3 209.0 104.5 209.0 106.7C209.1 116.9 208.3 127.2 208.8 137.5C209.0 140.5 210.1 143.3 211.0 146.2C211.6 148.1 212.5 149.9 213.5 151.7C214.7 153.7 216.0 155.8 217.7 157.5C219.8 159.8 222.2 161.9 224.8 163.7C227.2 165.3 229.8 166.6 232.5 167.5C236.0 168.6 239.7 169.3 243.3 169.7C246.7 170.0 250.0 169.7 253.3 169.3C256.0 169.0 258.6 168.3 261.2 167.5C262.9 167.0 264.6 166.4 266.2 165.5C269.6 163.6 272.9 161.7 276.0 159.3C278.2 157.6 279.8 155.2 282.0 153.5C282.4 153.2 283.2 153.3 283.7 153.7C286.7 156.0 289.2 159.1 292.3 161.3C294.7 163.1 297.5 164.4 300.2 165.7C301.7 166.4 303.3 167.1 305.0 167.5C308.2 168.3 311.4 169.2 314.7 169.5C317.9 169.8 321.2 169.9 324.5 169.5C328.0 169.1 331.4 168.1 334.8 167.2C336.5 166.7 338.1 166.0 339.7 165.2C341.9 164.0 344.2 162.9 346.2 161.3C349.3 159.0 351.7 155.9 354.8 153.5C355.2 153.2 355.8 153.4 356.2 153.7C358.9 156.1 360.9 159.2 363.7 161.7C365.3 163.1 367.3 164.2 369.2 165.3C370.5 166.1 371.9 166.8 373.3 167.3C375.9 168.2 378.5 169.2 381.2 169.5C385.3 170.0 389.4 170.0 393.5 169.7C396.7 169.4 399.9 168.5 403.0 167.5C406.2 166.4 409.2 164.9 412.2 163.3C414.3 162.1 416.1 160.3 418.3 159.2C418.8 158.9 419.5 159.2 419.8 159.5C421.1 160.7 421.9 162.4 423.2 163.7C423.8 164.3 424.7 164.7 425.5 165.0C427.8 165.8 430.1 166.7 432.5 167.0C435.6 167.4 438.8 167.6 442.0 167.3C444.7 167.1 447.3 166.4 449.8 165.5C450.8 165.2 451.6 164.5 452.3 163.8C453.0 163.2 453.7 162.5 454.0 161.7C455.0 159.0 456.0 156.3 456.3 153.5C457.7 143.0 458.1 132.4 459.3 121.8C459.7 118.5 460.5 115.2 461.3 112.0C461.8 110.1 462.4 108.1 463.3 106.3C465.0 103.0 466.9 99.8 469.2 96.8C470.6 95.0 472.3 93.5 474.2 92.2C476.4 90.6 479.0 89.3 481.5 88.2C481.9 88.0 482.4 88.1 482.8 88.3C484.1 89.0 485.4 89.7 486.5 90.7C487.4 91.5 488.1 92.7 488.7 93.8C489.4 95.5 490.0 97.2 490.3 99.0C490.9 102.5 491.3 106.1 491.3 109.7C491.5 119.0 490.7 128.3 491.2 137.7C491.3 140.4 492.2 143.1 493.0 145.7C493.6 147.7 494.4 149.7 495.5 151.5C497.1 154.2 499.0 156.7 501.2 159.0C502.8 160.7 504.7 162.2 506.7 163.5C509.1 165.0 511.8 166.4 514.5 167.3C517.3 168.3 520.2 169.0 523.2 169.3C526.3 169.7 529.5 169.8 532.7 169.5C536.3 169.2 539.9 168.5 543.3 167.5C546.7 166.5 550.0 165.0 553.2 163.3C555.4 162.2 557.4 160.6 559.5 159.2C559.9 159.4 560.4 159.5 560.7 159.8C561.2 160.6 561.2 161.7 561.8 162.5C562.7 163.6 563.6 164.6 564.8 165.2C566.9 166.2 569.2 166.9 571.5 167.2C574.8 167.6 578.2 167.7 581.5 167.3C584.4 167.0 587.3 166.5 590.0 165.3C591.2 164.8 591.9 163.6 592.5 162.5C593.4 161.0 594.1 159.4 594.5 157.7C595.4 153.9 596.0 150.1 596.3 146.3C596.9 139.6 596.2 132.8 597.2 126.2C597.9 121.1 599.5 116.2 601.2 111.3C602.2 108.4 603.7 105.5 605.3 102.8C606.6 100.7 608.1 98.7 609.8 96.8C611.5 95.0 613.4 93.5 615.3 92.0C616.3 91.2 617.5 90.6 618.7 90.2C619.9 89.7 621.2 89.5 622.5 89.3C623.7 89.2 624.9 89.2 626.0 89.5C627.0 89.7 627.9 90.2 628.7 90.8C629.5 91.6 630.4 92.5 630.7 93.7C631.0 95.2 630.8 96.8 630.3 98.3C629.9 99.8 629.1 101.1 628.2 102.3C626.7 104.3 624.9 106.1 623.2 107.8C621.8 109.2 620.3 110.4 618.7 111.5C615.1 113.9 611.1 115.6 607.8 118.3C606.8 119.2 606.2 120.8 606.2 122.2C606.1 123.8 606.7 125.4 607.3 126.8C609.8 132.4 612.5 138.0 615.5 143.3C617.3 146.4 619.4 149.2 621.7 152.0C623.3 154.1 625.2 156.0 627.2 157.8C628.5 159.1 630.0 160.4 631.5 161.5C633.6 163.0 635.8 164.3 638.0 165.5C639.5 166.3 641.2 167.0 642.8 167.5C645.5 168.3 648.1 169.0 650.8 169.3C654.4 169.7 658.1 169.8 661.7 169.5C665.0 169.2 668.3 168.7 671.5 167.7C674.4 166.7 677.0 164.9 679.7 163.3C683.3 161.2 686.6 158.5 690.2 156.3C690.8 155.9 691.6 155.7 692.3 155.7C693.2 155.7 694.1 155.9 694.8 156.3C698.4 158.6 701.5 161.4 705.0 163.7C707.2 165.1 709.5 166.6 712.0 167.5C714.9 168.5 717.9 169.1 721.0 169.3C725.1 169.7 729.2 169.7 733.3 169.3C736.3 169.1 739.2 168.4 742.0 167.5C745.1 166.5 748.1 165.1 751.0 163.5C753.0 162.4 754.9 161.0 756.7 159.5C758.9 157.6 760.6 155.3 762.8 153.5C763.2 153.2 763.8 153.2 764.2 153.5C766.4 155.3 768.0 157.7 770.2 159.5C772.8 161.7 775.5 163.8 778.5 165.3C781.8 167.1 785.3 168.5 789.0 169.3C792.6 170.1 796.3 170.0 800.0 170.0C801.8 170.0 803.6 169.7 805.3 169.3C807.4 168.9 809.5 168.3 811.5 167.5C814.4 166.3 817.3 165.0 820.0 163.3C822.8 161.6 825.5 159.7 828.0 157.5C831.0 154.9 833.9 152.1 836.5 149.0C839.4 145.5 842.1 141.9 844.5 138.0C846.8 134.2 848.9 130.2 850.7 126.2C852.1 122.8 853.3 119.3 854.3 115.8C855.3 112.5 856.0 109.1 856.5 105.7C857.0 102.0 857.1 98.2 857.3 94.5C858.0 94.2 858.6 93.8 859.3 93.7C866.8 92.8 874.2 92.1 881.7 91.5C882.3 91.4 883.0 91.6 883.7 91.7C883.9 92.3 884.5 92.9 884.3 93.5C882.4 99.1 879.5 104.3 877.3 109.8C875.9 113.4 874.5 117.0 873.5 120.7C872.6 123.8 871.8 127.1 871.5 130.3C871.2 133.5 871.3 136.8 871.7 140.0C872.0 142.4 872.7 144.7 873.5 147.0C874.0 148.5 874.7 150.0 875.5 151.3C876.6 153.3 877.8 155.3 879.3 157.0C881.6 159.4 884.0 161.7 886.8 163.5C889.6 165.3 892.7 166.5 895.8 167.5C898.4 168.4 901.0 168.8 903.7 169.2C905.7 169.5 907.8 169.6 909.8 169.7C912.7 169.7 915.5 169.7 918.3 169.3C921.4 169.0 924.5 168.5 927.5 167.7C931.6 166.5 935.6 165.1 939.5 163.3C941.8 162.3 944.0 161.0 946.0 159.5C948.3 157.8 950.1 155.5 952.3 153.8C952.8 153.5 953.5 153.2 954.0 153.5C957.4 155.8 960.0 159.1 963.3 161.5C965.5 163.1 968.0 164.3 970.5 165.5C972.2 166.3 974.0 167.0 975.8 167.5C978.6 168.3 981.3 169.0 984.2 169.3C987.8 169.7 991.5 169.8 995.2 169.5C998.4 169.2 1001.5 168.4 1004.7 167.5C1006.6 167.0 1008.4 166.2 1010.2 165.3C1012.4 164.2 1014.7 163.0 1016.7 161.5C1020.0 159.0 1022.9 156.1 1026.0 153.3C1028.9 156.1 1031.5 159.1 1034.7 161.5C1037.8 163.9 1041.2 165.9 1044.8 167.5C1047.5 168.7 1050.3 169.4 1053.2 169.7C1057.0 170.1 1060.9 170.1 1064.7 169.7C1067.9 169.3 1071.0 168.4 1074.0 167.3C1077.0 166.3 1079.8 164.9 1082.5 163.3C1085.4 161.7 1088.1 159.7 1090.7 157.7C1092.9 155.9 1096.0 154.7 1096.8 152.0C1098.2 147.5 1096.8 142.6 1096.8 137.8C1096.4 137.5 1095.8 137.3 1095.5 136.8C1094.7 135.5 1094.7 133.8 1093.8 132.5C1092.8 130.9 1091.5 129.2 1089.8 128.2C1088.5 127.3 1086.8 127.1 1085.2 126.8C1084.7 126.7 1084.0 126.6 1083.7 127.0C1080.9 129.7 1078.8 133.0 1076.2 135.8C1075.4 136.7 1074.4 137.3 1073.3 137.8C1072.2 138.4 1070.9 138.9 1069.7 138.8C1067.7 138.8 1065.8 138.3 1064.0 137.5C1062.9 137.0 1062.0 136.0 1061.3 135.0C1060.4 133.7 1059.7 132.3 1059.3 130.8C1058.5 127.7 1058.2 124.5 1057.8 121.3C1057.6 118.9 1057.4 116.4 1057.5 114.0C1058.2 101.8 1059.7 89.6 1060.3 77.3C1060.6 73.1 1060.7 68.9 1060.2 64.7C1060.0 63.7 1059.3 62.7 1058.5 62.2C1057.1 61.2 1055.4 60.5 1053.7 60.3C1046.0 59.8 1038.3 59.7 1030.7 60.2C1029.6 60.2 1028.7 61.1 1028.0 62.0C1027.2 63.1 1026.9 64.6 1026.3 65.8C1025.7 65.9 1025.0 66.4 1024.3 66.2C1020.2 64.5 1016.4 62.1 1012.3 60.3C1010.4 59.5 1008.4 58.9 1006.3 58.5C1004.3 58.1 1002.2 57.9 1000.2 57.8C996.2 57.8 992.2 57.7 988.3 58.2C985.0 58.6 981.6 59.3 978.5 60.5C974.4 62.0 970.5 63.9 966.8 66.3C963.4 68.6 960.4 71.6 957.5 74.5C955.8 76.2 954.4 78.2 953.2 80.2C951.7 82.6 950.3 85.1 949.2 87.7C948.4 89.4 947.7 91.3 947.3 93.2C945.6 101.7 944.8 110.5 942.7 119.0C941.8 122.6 940.5 126.1 938.5 129.2C936.8 131.8 934.4 133.8 932.0 135.8C931.0 136.7 929.6 137.3 928.3 137.7C926.3 138.2 924.2 138.6 922.2 138.7C919.3 138.7 916.4 138.6 913.7 138.0C912.3 137.7 911.0 136.8 910.0 135.8C908.8 134.6 907.7 133.0 907.2 131.3C906.6 129.5 906.6 127.4 906.8 125.5C907.3 121.9 908.2 118.3 909.3 114.8C910.3 111.7 911.6 108.7 913.0 105.7C916.0 99.0 919.5 92.5 922.5 85.8C923.3 84.1 923.8 82.3 924.2 80.5C924.3 79.8 924.4 79.0 924.2 78.3C923.8 76.9 923.2 75.6 922.5 74.3C921.3 72.3 919.9 70.3 918.3 68.5C916.5 66.4 914.6 64.3 912.5 62.5C910.6 60.9 908.6 58.9 906.2 58.3C902.5 57.5 898.7 57.9 895.0 58.3C889.4 59.0 884.1 61.1 878.5 61.8C873.3 62.6 868.1 62.8 862.8 62.8C860.5 62.8 858.1 62.4 855.8 61.8C854.0 61.4 852.1 60.8 850.5 59.8C847.4 58.0 845.0 54.9 841.7 53.5C840.4 53.0 838.7 53.7 837.7 54.5C834.6 56.9 832.0 60.0 829.5 63.0C827.9 64.9 826.6 67.1 825.5 69.3C824.6 71.1 823.6 73.0 823.3 75.0C823.2 76.2 823.5 77.6 824.2 78.7C826.0 81.6 828.8 83.8 830.7 86.7C831.6 88.1 831.9 89.8 832.2 91.5C832.4 93.3 832.3 95.2 832.2 97.0C832.0 99.0 831.6 101.0 831.2 103.0C830.4 106.2 829.7 109.4 828.5 112.5C826.9 116.5 825.0 120.3 822.8 124.0C821.2 126.8 819.1 129.3 817.0 131.7C815.7 133.2 814.1 134.5 812.5 135.7C811.3 136.6 809.9 137.3 808.5 137.8C807.4 138.3 806.2 138.5 805.0 138.5C803.9 138.5 802.7 138.2 801.7 137.7C800.7 137.1 799.8 136.3 799.2 135.3C798.3 134.2 797.6 132.9 797.2 131.5C796.3 128.6 795.6 125.7 795.3 122.7C794.9 116.5 794.9 110.3 795.2 104.2C795.6 94.0 796.9 83.8 797.5 73.7C797.7 71.1 797.8 68.5 797.5 66.0C797.3 64.7 797.0 63.2 796.0 62.3C794.7 61.2 792.9 60.5 791.2 60.3C783.5 59.7 775.7 59.7 768.0 60.2C767.0 60.2 766.0 61.0 765.3 61.8C764.5 62.9 764.2 64.4 763.7 65.7C762.9 65.8 762.2 66.4 761.5 66.2C757.4 64.6 753.7 62.1 749.7 60.3C747.7 59.5 745.7 58.9 743.7 58.5C741.6 58.1 739.5 57.8 737.3 57.8C732.7 57.8 728.1 58.0 723.5 58.5C721.1 58.8 718.7 59.5 716.3 60.3C713.2 61.4 710.2 62.8 707.3 64.3C705.1 65.5 703.1 66.9 701.2 68.5C698.5 70.8 696.0 73.2 693.7 75.8C692.0 77.7 690.6 79.7 689.3 81.8C687.8 84.5 686.4 87.3 685.3 90.2C684.4 92.9 683.8 95.7 683.3 98.5C682.2 105.1 681.8 111.8 680.7 118.3C680.2 120.8 679.4 123.3 678.5 125.7C678.0 127.1 677.4 128.5 676.5 129.7C675.0 131.8 673.3 133.8 671.3 135.5C670.2 136.5 668.8 137.2 667.3 137.7C665.8 138.2 664.1 138.5 662.5 138.5C660.4 138.5 658.3 138.6 656.3 137.8C653.8 136.9 651.6 135.3 649.5 133.7C647.1 131.8 644.9 129.6 642.8 127.3C642.6 127.0 642.5 126.5 642.7 126.2C642.8 125.6 643.2 125.0 643.7 124.7C645.1 123.5 646.8 122.8 648.2 121.7C651.1 119.2 653.9 116.6 656.5 113.8C658.0 112.3 659.3 110.5 660.5 108.7C662.0 106.3 663.3 103.9 664.3 101.3C665.3 98.9 665.9 96.3 666.3 93.7C666.7 91.4 666.8 89.1 666.5 86.8C666.2 84.1 665.5 81.4 664.7 78.8C664.1 77.0 663.2 75.3 662.2 73.7C661.1 71.9 660.0 70.1 658.5 68.7C656.2 66.3 653.7 64.1 650.8 62.3C648.0 60.6 644.9 59.3 641.7 58.3C638.8 57.5 635.8 57.2 632.8 57.2C629.0 57.1 625.2 57.5 621.5 58.2C619.1 58.6 616.9 59.4 614.7 60.3C612.0 61.5 609.3 62.8 606.8 64.3C604.1 66.0 601.5 68.0 599.0 70.0C598.1 70.7 597.6 71.9 596.7 72.5C596.2 72.8 595.4 72.7 594.8 72.8C594.7 72.6 594.3 72.3 594.3 72.0C594.2 51.1 594.7 30.1 594.5 9.2C594.5 8.7 594.2 8.3 593.8 8.0C593.0 7.4 592.0 6.7 591.0 6.5C587.1 5.6 583.0 4.7 579.0 4.7C574.4 4.6 569.9 5.4 565.3 6.2C564.0 6.4 562.8 6.8 561.7 7.5C561.2 7.8 560.7 8.4 560.7 9.0C560.3 44.6 561.3 80.2 560.7 115.8C560.6 117.4 559.5 118.7 558.7 120.0C556.6 123.1 554.4 126.0 552.0 128.8C550.5 130.6 548.8 132.2 547.0 133.7C545.1 135.2 543.1 136.6 540.8 137.5C539.4 138.1 537.8 138.3 536.3 138.0C534.9 137.7 533.5 136.9 532.5 135.8C531.1 134.4 530.0 132.6 529.2 130.8C528.3 129.1 527.7 127.2 527.5 125.3C527.0 121.4 526.9 117.4 527.2 113.5C527.3 110.5 528.4 107.5 528.7 104.5C529.1 100.0 529.5 95.5 529.5 91.0C529.5 88.1 529.2 85.3 528.5 82.5C527.6 79.0 526.0 75.8 524.5 72.5C524.0 71.4 523.3 70.4 522.5 69.5C520.9 67.7 519.4 65.8 517.5 64.3C515.5 62.7 513.2 61.2 510.8 60.2C508.4 59.1 505.8 58.2 503.2 57.8C499.2 57.2 495.2 57.0 491.2 57.2C488.0 57.3 484.8 57.7 481.7 58.5C478.2 59.4 474.8 60.7 471.5 62.2C468.9 63.3 466.4 64.7 464.0 66.3C461.2 68.2 458.8 70.4 456.2 72.5C455.8 72.2 455.3 72.0 455.2 71.5C455.0 70.5 455.5 69.4 455.3 68.3C455.2 67.4 454.9 66.4 454.3 65.7C453.3 64.3 452.0 63.1 450.5 62.2C449.1 61.3 447.5 60.7 445.8 60.3C444.0 59.9 442.1 59.7 440.2 59.7C437.7 59.6 435.2 59.7 432.7 59.8C431.3 59.9 429.9 60.1 428.5 60.5C426.9 61.0 425.2 61.4 423.8 62.3C422.7 63.2 421.3 64.2 421.2 65.7C420.4 77.2 421.3 88.9 421.2 100.5C421.1 103.3 421.0 106.2 420.5 109.0C420.0 112.1 419.4 115.2 418.3 118.2C417.4 120.8 416.1 123.4 414.7 125.8C413.6 127.7 412.2 129.4 410.7 130.8C408.0 133.3 405.2 135.6 402.2 137.5C400.9 138.3 399.3 138.8 397.8 138.8C396.4 138.9 394.9 138.5 393.7 137.8C392.6 137.2 391.8 136.2 391.2 135.2C390.3 133.8 389.6 132.3 389.2 130.7C388.4 127.7 387.9 124.7 387.7 121.7C387.3 115.7 387.1 109.7 387.3 103.7C387.7 93.3 388.9 83.0 389.5 72.7C389.6 70.2 389.8 67.8 389.5 65.3C389.4 64.4 389.2 63.2 388.3 62.8C385.1 61.4 381.7 60.5 378.2 60.2C372.4 59.6 366.5 59.5 360.7 60.2C359.2 60.3 358.0 61.4 357.0 62.5C356.2 63.4 356.3 64.8 355.5 65.7C355.0 66.2 354.0 66.4 353.3 66.2C349.0 64.5 345.1 61.9 340.8 60.2C338.7 59.3 336.5 58.4 334.2 58.2C329.7 57.6 325.2 57.8 320.7 57.8C318.8 57.9 317.0 58.1 315.2 58.5C312.7 59.0 310.2 59.6 307.8 60.5C304.9 61.6 302.0 63.0 299.2 64.5C297.2 65.6 295.3 66.9 293.5 68.3C291.9 69.6 290.3 71.0 288.8 72.5C286.9 74.6 285.0 76.7 283.3 79.0C281.8 81.2 280.3 83.5 279.2 86.0C277.7 89.3 276.2 92.6 275.5 96.2C274.0 103.9 274.0 111.9 272.7 119.7C272.2 122.1 271.4 124.6 270.3 126.8C269.5 128.6 268.3 130.3 267.0 131.8C265.6 133.4 263.9 134.7 262.2 135.8C260.8 136.7 259.3 137.4 257.7 137.8C256.1 138.2 254.4 138.4 252.8 138.2C251.8 138.0 250.8 137.2 250.0 136.5C249.0 135.6 248.0 134.5 247.5 133.2C246.5 130.6 245.9 127.8 245.7 125.0C245.3 120.9 245.3 116.8 245.5 112.7C245.8 106.8 246.8 101.0 247.0 95.2C247.1 91.1 247.2 87.0 246.3 83.0C245.6 79.4 244.0 76.0 242.3 72.7C241.3 70.7 239.9 68.9 238.3 67.3C236.6 65.5 234.7 63.7 232.5 62.3C229.9 60.7 227.1 59.4 224.2 58.5C221.4 57.7 218.4 57.4 215.5 57.2C213.3 57.0 211.2 57.0 209.0 57.2C205.8 57.4 202.6 57.7 199.5 58.5C196.0 59.4 192.5 60.7 189.2 62.2C186.5 63.4 183.9 64.8 181.5 66.5C179.0 68.3 177.0 70.7 174.5 72.5C174.0 72.8 173.4 72.7 172.8 72.8C172.6 72.4 172.2 72.0 172.2 71.5C171.9 50.5 172.2 29.5 172.2 8.5C170.9 7.8 169.8 6.6 168.3 6.3C163.6 5.3 158.8 4.7 154.0 4.7C150.1 4.7 146.3 5.5 142.5 6.3C141.4 6.6 140.4 7.0 139.5 7.7C139.0 8.0 138.7 8.6 138.7 9.2ZM68.2 0.8C66.0 0.6 63.8 0.5 61.7 0.7C58.2 0.9 54.7 1.2 51.3 1.8C47.8 2.5 44.4 3.2 41.0 4.3C37.7 5.4 34.5 6.8 31.5 8.5C28.4 10.2 25.5 12.2 22.8 14.5C20.2 16.7 17.9 19.3 15.8 22.0C14.0 24.4 12.6 27.0 11.3 29.7C10.5 31.4 10.0 33.2 9.5 35.0C9.1 36.6 8.7 38.3 8.7 40.0C8.5 44.6 8.3 49.1 8.8 53.7C9.2 56.7 10.2 59.7 11.2 62.7C11.7 64.2 12.5 65.7 13.3 67.2C14.6 69.3 15.9 71.3 17.5 73.2C19.4 75.3 21.4 77.4 23.7 79.2C27.7 82.2 32.0 85.1 36.5 87.5C46.5 92.8 57.0 96.9 67.0 102.2C70.0 103.7 72.7 105.9 75.3 108.0C77.2 109.5 78.9 111.2 80.5 113.0C81.9 114.7 83.3 116.4 84.3 118.3C85.2 120.0 85.9 121.8 86.3 123.7C86.7 125.2 86.8 126.8 86.5 128.3C86.2 130.0 85.7 131.8 84.7 133.2C83.0 135.5 80.9 137.6 78.7 139.5C77.5 140.5 76.1 141.2 74.7 141.8C72.9 142.6 71.1 143.5 69.2 143.8C65.5 144.5 61.7 144.9 58.0 144.8C55.6 144.8 53.2 144.3 50.8 143.7C49.2 143.2 47.6 142.4 46.2 141.5C44.5 140.5 43.1 139.2 41.7 137.8C40.8 137.0 40.1 136.1 39.5 135.2C38.6 133.7 37.6 132.2 37.2 130.5C36.4 127.7 36.0 124.7 36.0 121.8C36.0 120.5 36.5 119.2 37.0 118.0C38.0 115.7 39.6 113.7 40.5 111.3C40.9 110.3 40.9 109.2 40.8 108.2C40.8 107.5 40.6 106.7 40.2 106.2C38.3 104.0 36.2 102.2 34.0 100.3C32.3 98.9 30.4 97.5 28.5 96.3C26.2 94.9 23.8 93.5 21.3 92.3C20.4 91.9 19.4 91.7 18.3 91.7C16.7 91.6 14.7 91.3 13.3 92.2C11.5 93.4 10.4 95.6 9.3 97.5C7.2 101.4 5.1 105.4 3.7 109.7C2.4 113.2 1.7 116.9 1.3 120.7C0.9 124.7 1.0 128.8 1.3 132.8C1.7 136.5 2.3 140.2 3.3 143.7C4.2 146.6 5.6 149.3 7.2 152.0C8.3 153.9 9.7 155.7 11.2 157.3C13.2 159.6 15.4 161.7 17.8 163.5C21.1 165.8 24.5 167.9 28.2 169.5C32.1 171.2 36.2 172.5 40.3 173.5C44.9 174.6 49.5 175.4 54.2 175.8C57.3 176.1 60.5 176.2 63.7 175.8C68.7 175.3 73.7 174.5 78.7 173.3C82.9 172.4 87.0 171.2 91.0 169.5C95.2 167.8 99.2 165.7 103.0 163.2C106.5 160.8 109.7 158.0 112.7 155.0C114.9 152.7 116.8 150.1 118.5 147.3C120.1 144.6 121.5 141.7 122.5 138.7C123.5 135.4 124.2 132.1 124.5 128.7C124.8 125.7 124.7 122.8 124.3 119.8C124.0 117.1 123.3 114.4 122.3 111.8C121.4 109.3 120.1 106.9 118.7 104.7C116.7 101.8 114.6 99.0 112.2 96.5C109.1 93.4 105.7 90.8 102.3 88.2C99.6 86.1 96.8 84.2 93.8 82.5C81.2 75.3 68.1 69.1 55.7 61.7C53.1 60.2 51.1 57.9 49.0 55.8C48.2 55.0 47.3 54.0 47.0 52.8C46.3 50.2 46.1 47.4 46.2 44.7C46.2 43.0 46.6 41.3 47.2 39.7C47.6 38.4 48.3 37.3 49.2 36.3C50.4 34.9 51.8 33.6 53.3 32.5C54.7 31.6 56.2 30.8 57.8 30.5C60.5 30.0 63.2 29.8 65.8 30.2C67.6 30.4 69.3 31.2 70.8 32.2C72.2 33.0 73.4 34.2 74.5 35.5C75.4 36.5 76.1 37.7 76.5 39.0C77.0 40.7 77.2 42.6 77.0 44.3C76.7 46.8 75.5 49.1 75.0 51.5C74.7 52.9 74.7 54.4 74.8 55.8C74.9 56.4 75.1 57.0 75.5 57.5C76.1 58.3 76.8 59.1 77.7 59.7C82.8 63.1 88.1 66.4 93.5 69.3C94.6 69.9 95.9 70.2 97.2 70.2C99.0 70.1 100.9 70.0 102.5 69.2C104.1 68.4 105.2 67.0 106.3 65.7C107.2 64.6 107.9 63.3 108.5 62.0C109.3 60.0 110.0 57.9 110.5 55.8C110.9 54.2 111.1 52.5 111.2 50.8C111.3 46.7 111.4 42.6 111.2 38.5C111.1 36.4 110.8 34.3 110.3 32.2C109.9 30.2 109.4 28.2 108.7 26.3C107.6 23.6 106.5 20.8 104.8 18.3C103.4 16.1 101.6 14.0 99.5 12.3C96.6 10.0 93.5 7.8 90.2 6.2C86.7 4.5 82.9 3.2 79.2 2.3C75.6 1.5 71.9 1.2 68.2 0.8Z"/></svg><svg class="atas" viewBox="0.2 -0.3 539.2 177.2" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M350.5 92.5C351.6 93.0 352.6 93.9 353.5 94.8C353.9 95.3 354.3 95.9 354.3 96.5C354.6 98.7 354.9 101.0 354.5 103.2C353.6 107.5 352.3 111.8 350.5 115.8C349.0 119.4 346.9 122.8 344.7 126.0C342.7 128.8 340.5 131.4 338.0 133.7C336.2 135.3 334.1 136.9 331.8 137.8C329.8 138.6 327.5 138.7 325.3 138.7C324.2 138.7 323.2 138.3 322.2 137.8C320.8 137.2 319.4 136.5 318.3 135.5C316.4 133.8 314.6 131.8 313.2 129.7C312.3 128.4 311.8 126.8 311.3 125.3C310.9 124.0 310.7 122.7 310.7 121.3C310.7 117.8 310.8 114.2 311.3 110.7C311.6 108.8 312.3 106.9 313.2 105.2C314.3 102.8 315.5 100.4 317.2 98.3C319.1 95.9 321.5 93.9 323.8 91.8C324.6 91.1 325.5 90.6 326.5 90.2C328.4 89.4 330.3 88.7 332.3 88.3C333.4 88.1 334.5 88.2 335.5 88.3C338.1 88.7 340.6 89.3 343.2 90.0C345.7 90.7 348.2 91.4 350.5 92.5ZM138.8 8.7C138.4 59.3 138.6 110.0 138.7 160.7C138.7 161.4 138.7 162.3 139.2 162.8C140.2 164.0 141.5 164.9 143.0 165.3C146.1 166.3 149.4 166.7 152.7 167.0C155.0 167.2 157.3 167.2 159.7 167.0C162.5 166.8 165.4 166.5 168.2 165.7C169.2 165.4 170.2 164.8 170.7 163.8C171.8 161.4 172.1 158.7 172.5 156.0C173.7 146.9 173.9 137.7 175.3 128.7C176.2 122.9 177.6 117.2 179.3 111.7C180.2 108.7 181.7 105.9 183.2 103.2C184.3 101.1 185.7 99.3 187.2 97.5C188.7 95.7 190.3 93.9 192.2 92.5C194.4 90.8 196.8 89.2 199.3 88.2C200.0 87.9 200.7 88.4 201.3 88.7C202.5 89.3 203.6 89.9 204.5 90.8C205.4 91.8 206.1 93.1 206.7 94.3C207.4 96.2 208.0 98.2 208.3 100.2C208.7 102.3 209.0 104.5 209.0 106.7C209.1 116.3 208.6 126.0 208.7 135.7C208.7 137.4 208.9 139.1 209.3 140.8C209.9 143.2 210.5 145.5 211.5 147.7C212.6 150.2 214.0 152.7 215.7 155.0C217.5 157.4 219.5 159.6 221.8 161.5C223.8 163.2 226.1 164.4 228.3 165.7C229.7 166.4 231.1 167.0 232.5 167.5C234.7 168.2 236.9 168.9 239.2 169.2C242.8 169.6 246.4 169.9 250.0 169.7C253.8 169.4 257.5 168.5 261.2 167.5C263.0 167.0 264.8 166.2 266.5 165.3C268.9 164.1 271.2 162.9 273.3 161.3C276.4 159.0 278.9 155.8 282.0 153.5C282.4 153.2 283.2 153.3 283.7 153.7C286.7 156.0 289.2 159.1 292.3 161.3C294.7 163.1 297.5 164.4 300.2 165.7C301.7 166.4 303.3 167.1 305.0 167.5C308.2 168.3 311.4 169.2 314.7 169.5C317.9 169.8 321.2 169.9 324.5 169.5C328.0 169.1 331.4 168.1 334.8 167.2C336.5 166.7 338.1 166.0 339.7 165.2C341.9 164.0 344.2 162.9 346.2 161.3C349.3 159.0 351.7 155.9 354.8 153.5C355.2 153.2 355.8 153.4 356.2 153.7C358.9 156.1 360.9 159.2 363.7 161.7C365.3 163.1 367.3 164.2 369.2 165.3C370.5 166.1 371.9 166.8 373.3 167.3C375.9 168.2 378.5 169.2 381.2 169.5C385.3 170.0 389.4 170.0 393.5 169.7C396.7 169.4 399.9 168.5 403.0 167.5C406.2 166.4 409.2 164.9 412.2 163.3C414.3 162.1 416.1 160.3 418.3 159.2C418.8 158.9 419.5 159.2 419.8 159.5C421.1 160.7 421.9 162.4 423.2 163.7C423.8 164.3 424.7 164.7 425.5 165.0C427.8 165.8 430.1 166.7 432.5 167.0C435.6 167.4 438.8 167.6 442.0 167.3C444.7 167.1 447.3 166.4 449.8 165.5C450.8 165.2 451.6 164.5 452.3 163.8C453.0 163.2 453.7 162.5 454.0 161.7C455.0 159.0 456.0 156.3 456.3 153.5C457.7 143.0 458.1 132.4 459.3 121.8C459.7 118.5 460.5 115.2 461.3 112.0C461.8 110.1 462.4 108.1 463.3 106.3C465.0 103.0 466.9 99.8 469.2 96.8C470.6 95.0 472.3 93.5 474.2 92.2C476.4 90.6 479.0 89.3 481.5 88.2C481.9 88.0 482.4 88.1 482.8 88.3C484.1 89.0 485.4 89.7 486.5 90.7C487.4 91.5 488.1 92.7 488.7 93.8C489.4 95.5 490.0 97.2 490.3 99.0C490.9 102.5 491.2 106.1 491.3 109.7C491.6 119.5 490.8 129.3 491.3 139.2C491.5 141.9 492.5 144.6 493.5 147.2C494.5 149.8 495.9 152.3 497.5 154.7C498.7 156.4 500.1 158.0 501.7 159.5C503.2 161.0 504.8 162.4 506.7 163.5C509.2 165.0 511.9 166.3 514.7 167.3C517.1 168.2 519.6 168.8 522.2 169.2C524.4 169.5 526.7 169.7 529.0 169.7C530.2 169.6 531.4 169.4 532.5 169.0C533.6 168.6 534.7 168.0 535.5 167.2C536.5 166.2 537.2 165.0 537.8 163.8C538.1 163.3 538.3 162.7 538.3 162.2C538.4 155.6 538.8 149.0 538.2 142.5C538.0 141.0 537.0 139.8 536.0 138.7C534.5 137.0 532.5 135.9 531.0 134.2C530.2 133.2 529.6 132.0 529.2 130.8C528.4 128.7 527.6 126.5 527.3 124.2C526.9 120.4 527.0 116.5 527.3 112.7C527.8 107.1 529.0 101.6 529.5 96.0C529.7 94.0 529.7 91.9 529.5 89.8C529.3 87.2 528.9 84.6 528.3 82.0C527.9 80.1 527.3 78.2 526.5 76.5C525.2 73.9 523.8 71.3 522.0 69.0C520.8 67.4 519.3 66.0 517.7 64.8C516.9 64.2 515.9 63.9 515.0 63.7C514.2 63.5 513.3 63.6 512.5 63.5C512.4 62.7 512.7 61.9 512.3 61.2C512.1 60.6 511.4 60.4 510.8 60.2C509.2 59.5 507.6 58.7 505.8 58.3C503.2 57.7 500.5 57.4 497.8 57.2C495.6 57.0 493.4 57.0 491.2 57.2C488.0 57.4 484.8 57.9 481.7 58.5C479.7 58.9 477.7 59.6 475.8 60.3C472.8 61.6 469.8 62.8 467.0 64.5C463.2 66.9 459.8 69.8 456.2 72.5C455.8 72.2 455.3 72.0 455.2 71.5C455.0 70.5 455.5 69.4 455.3 68.3C455.2 67.4 454.9 66.4 454.3 65.7C453.3 64.3 452.0 63.1 450.5 62.2C449.1 61.3 447.5 60.7 445.8 60.3C444.0 59.9 442.1 59.7 440.2 59.7C437.7 59.6 435.2 59.7 432.7 59.8C431.3 59.9 429.9 60.1 428.5 60.5C426.9 61.0 425.2 61.4 423.8 62.3C422.7 63.2 421.3 64.2 421.2 65.7C420.4 77.2 421.3 88.9 421.2 100.5C421.1 103.3 421.0 106.2 420.5 109.0C420.0 112.1 419.4 115.2 418.3 118.2C417.4 120.8 416.1 123.4 414.7 125.8C413.6 127.7 412.2 129.4 410.7 130.8C408.0 133.3 405.2 135.6 402.2 137.5C400.9 138.3 399.3 138.8 397.8 138.8C396.4 138.9 394.9 138.5 393.7 137.8C392.6 137.2 391.8 136.2 391.2 135.2C390.3 133.8 389.6 132.3 389.2 130.7C388.4 127.7 387.9 124.7 387.7 121.7C387.3 115.7 387.1 109.7 387.3 103.7C387.7 93.3 388.9 83.0 389.5 72.7C389.6 70.2 389.8 67.8 389.5 65.3C389.4 64.4 389.2 63.2 388.3 62.8C385.1 61.4 381.7 60.5 378.2 60.2C372.4 59.6 366.5 59.5 360.7 60.2C359.2 60.3 358.0 61.4 357.0 62.5C356.2 63.4 356.3 64.8 355.5 65.7C355.0 66.2 354.0 66.4 353.3 66.2C349.0 64.5 345.1 61.9 340.8 60.2C338.7 59.3 336.5 58.4 334.2 58.2C329.7 57.6 325.2 57.5 320.7 57.8C316.7 58.1 312.7 59.0 308.8 60.2C305.5 61.2 302.3 62.8 299.2 64.5C297.2 65.6 295.3 66.9 293.5 68.3C291.9 69.6 290.3 71.0 288.8 72.5C286.9 74.6 285.0 76.7 283.3 79.0C281.8 81.2 280.3 83.5 279.2 86.0C277.7 89.3 276.2 92.6 275.5 96.2C274.0 103.9 274.0 111.9 272.7 119.7C272.2 122.1 271.4 124.6 270.3 126.8C269.5 128.6 268.3 130.3 267.0 131.8C265.6 133.4 263.9 134.7 262.2 135.8C260.8 136.7 259.3 137.4 257.7 137.8C256.1 138.2 254.4 138.4 252.8 138.2C251.8 138.0 250.8 137.2 250.0 136.5C249.0 135.6 248.0 134.5 247.5 133.2C246.5 130.6 245.9 127.8 245.7 125.0C245.3 120.9 245.3 116.8 245.5 112.7C245.8 106.8 246.8 101.0 247.0 95.2C247.1 91.1 247.2 87.0 246.3 83.0C245.6 79.4 244.0 76.0 242.3 72.7C241.3 70.7 239.9 68.9 238.3 67.3C236.6 65.5 234.7 63.7 232.5 62.3C229.9 60.7 227.1 59.4 224.2 58.5C221.4 57.7 218.4 57.4 215.5 57.2C213.3 57.0 211.2 57.0 209.0 57.2C205.8 57.4 202.6 57.7 199.5 58.5C196.0 59.4 192.5 60.7 189.2 62.2C186.5 63.4 183.9 64.8 181.5 66.5C179.0 68.3 177.0 70.7 174.5 72.5C174.0 72.8 173.4 72.7 172.8 72.8C172.6 72.4 172.2 72.0 172.2 71.5C171.9 50.5 172.2 29.5 172.2 8.5C170.9 7.8 169.8 6.6 168.3 6.3C163.6 5.3 158.8 4.7 154.0 4.7C150.1 4.7 146.3 5.6 142.5 6.3C141.6 6.5 140.8 6.9 140.0 7.3C139.5 7.7 138.8 8.1 138.8 8.7ZM68.2 0.8C66.0 0.6 63.8 0.5 61.7 0.7C58.2 0.9 54.7 1.2 51.3 1.8C47.8 2.5 44.4 3.2 41.0 4.3C37.7 5.4 34.5 6.8 31.5 8.5C28.4 10.2 25.5 12.2 22.8 14.5C20.2 16.7 17.9 19.3 15.8 22.0C14.0 24.4 12.6 27.0 11.3 29.7C10.5 31.4 10.0 33.2 9.5 35.0C9.1 36.6 8.7 38.3 8.7 40.0C8.5 44.6 8.3 49.1 8.8 53.7C9.2 56.7 10.2 59.7 11.2 62.7C11.7 64.2 12.5 65.7 13.3 67.2C14.6 69.3 15.9 71.3 17.5 73.2C19.4 75.3 21.4 77.4 23.7 79.2C27.7 82.2 32.0 85.1 36.5 87.5C46.5 92.8 57.0 96.9 67.0 102.2C70.0 103.7 72.7 105.9 75.3 108.0C77.2 109.5 78.9 111.2 80.5 113.0C81.9 114.7 83.3 116.4 84.3 118.3C85.2 120.0 85.9 121.8 86.3 123.7C86.7 125.2 86.8 126.8 86.5 128.3C86.2 130.0 85.7 131.8 84.7 133.2C83.0 135.5 80.9 137.6 78.7 139.5C77.5 140.5 76.1 141.2 74.7 141.8C72.9 142.6 71.1 143.5 69.2 143.8C65.5 144.5 61.7 144.9 58.0 144.8C55.6 144.8 53.2 144.3 50.8 143.7C49.2 143.2 47.6 142.4 46.2 141.5C44.5 140.5 43.1 139.2 41.7 137.8C40.8 137.0 40.1 136.1 39.5 135.2C38.6 133.7 37.6 132.2 37.2 130.5C36.4 127.7 36.0 124.7 36.0 121.8C36.0 120.5 36.5 119.2 37.0 118.0C38.0 115.7 39.6 113.7 40.5 111.3C40.9 110.3 40.9 109.2 40.8 108.2C40.8 107.5 40.6 106.7 40.2 106.2C38.3 104.0 36.2 102.2 34.0 100.3C32.3 98.9 30.4 97.5 28.5 96.3C26.2 94.9 23.8 93.5 21.3 92.3C20.4 91.9 19.4 91.7 18.3 91.7C16.7 91.6 14.7 91.3 13.3 92.2C11.5 93.4 10.4 95.6 9.3 97.5C7.2 101.4 5.1 105.4 3.7 109.7C2.4 113.2 1.7 116.9 1.3 120.7C0.9 124.7 1.0 128.8 1.3 132.8C1.7 136.5 2.3 140.2 3.3 143.7C4.2 146.6 5.6 149.3 7.2 152.0C8.3 153.9 9.7 155.7 11.2 157.3C13.2 159.6 15.4 161.7 17.8 163.5C21.1 165.8 24.5 167.9 28.2 169.5C32.1 171.2 36.2 172.5 40.3 173.5C44.9 174.6 49.5 175.4 54.2 175.8C57.3 176.1 60.5 176.2 63.7 175.8C68.7 175.3 73.7 174.5 78.7 173.3C82.9 172.4 87.0 171.2 91.0 169.5C95.2 167.8 99.2 165.7 103.0 163.2C106.5 160.8 109.7 158.0 112.7 155.0C114.9 152.7 116.8 150.1 118.5 147.3C120.1 144.6 121.5 141.7 122.5 138.7C123.5 135.4 124.2 132.1 124.5 128.7C124.8 125.7 124.7 122.8 124.3 119.8C124.0 117.1 123.3 114.4 122.3 111.8C121.4 109.3 120.1 106.9 118.7 104.7C116.7 101.8 114.6 99.0 112.2 96.5C109.1 93.4 105.7 90.8 102.3 88.2C99.6 86.1 96.8 84.2 93.8 82.5C81.2 75.3 68.1 69.1 55.7 61.7C53.1 60.2 51.1 57.9 49.0 55.8C48.2 55.0 47.3 54.0 47.0 52.8C46.3 50.2 46.1 47.4 46.2 44.7C46.2 43.0 46.6 41.3 47.2 39.7C47.6 38.4 48.3 37.3 49.2 36.3C50.4 34.9 51.8 33.6 53.3 32.5C54.7 31.6 56.2 30.8 57.8 30.5C60.5 30.0 63.2 29.8 65.8 30.2C67.6 30.4 69.3 31.2 70.8 32.2C72.2 33.0 73.4 34.2 74.5 35.5C75.4 36.5 76.1 37.7 76.5 39.0C77.0 40.7 77.2 42.6 77.0 44.3C76.7 46.8 75.5 49.1 75.0 51.5C74.7 52.9 74.7 54.4 74.8 55.8C74.9 56.4 75.1 57.0 75.5 57.5C76.1 58.3 76.8 59.1 77.7 59.7C82.8 63.1 88.1 66.4 93.5 69.3C94.6 69.9 95.9 70.2 97.2 70.2C99.0 70.1 100.9 70.0 102.5 69.2C104.1 68.4 105.2 67.0 106.3 65.7C107.2 64.6 107.9 63.3 108.5 62.0C109.3 60.0 110.0 57.9 110.5 55.8C110.9 54.2 111.1 52.5 111.2 50.8C111.3 46.7 111.4 42.6 111.2 38.5C111.1 36.4 110.8 34.3 110.3 32.2C109.9 30.2 109.4 28.2 108.7 26.3C107.6 23.6 106.5 20.8 104.8 18.3C103.4 16.1 101.6 14.0 99.5 12.3C96.6 10.0 93.5 7.8 90.2 6.2C86.7 4.5 82.9 3.2 79.2 2.3C75.6 1.5 71.9 1.2 68.2 0.8Z"/></svg><svg class="bawah" viewBox="559.7 3.7 538.2 167.3" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M1021.0 92.3C1022.5 93.0 1023.8 94.2 1024.8 95.5C1025.4 96.2 1025.3 97.3 1025.3 98.2C1025.3 100.6 1025.4 103.0 1024.8 105.3C1023.9 109.2 1022.5 113.0 1020.8 116.7C1019.2 120.2 1017.1 123.6 1014.8 126.8C1012.9 129.4 1010.7 131.8 1008.3 134.0C1006.7 135.5 1005.0 136.8 1003.0 137.7C1001.2 138.5 999.1 138.8 997.2 138.8C995.6 138.8 994.0 138.3 992.5 137.7C991.4 137.2 990.4 136.6 989.5 135.8C987.9 134.5 986.5 133.1 985.2 131.5C984.4 130.6 983.7 129.6 983.3 128.5C982.4 125.5 981.6 122.4 981.2 119.3C980.9 117.8 981.1 116.3 981.3 114.8C981.7 112.5 982.1 110.1 983.0 107.8C984.2 104.8 985.5 101.8 987.3 99.2C989.1 96.6 991.5 94.4 993.8 92.3C995.0 91.3 996.4 90.6 997.8 90.0C999.3 89.3 1000.8 88.7 1002.3 88.5C1004.2 88.3 1006.1 88.3 1008.0 88.7C1012.4 89.6 1016.8 90.6 1021.0 92.3ZM758.5 92.5C759.5 92.9 760.4 93.6 761.2 94.3C761.8 95.0 762.4 95.8 762.5 96.7C762.8 98.9 762.9 101.3 762.5 103.5C761.7 107.5 760.5 111.4 758.8 115.2C757.1 119.1 754.9 122.8 752.5 126.3C750.6 129.1 748.3 131.6 745.8 133.8C744.1 135.4 742.1 137.0 739.8 137.8C737.8 138.6 735.5 138.7 733.3 138.7C732.1 138.6 730.9 138.2 729.8 137.7C728.6 137.1 727.3 136.4 726.3 135.5C724.5 133.8 722.7 131.9 721.3 129.8C720.4 128.4 719.8 126.8 719.3 125.2C718.9 123.8 718.7 122.3 718.7 120.8C718.7 117.5 718.8 114.1 719.3 110.8C719.6 108.9 720.3 107.1 721.2 105.3C722.3 102.8 723.6 100.3 725.3 98.2C727.2 95.9 729.4 93.9 731.7 92.0C732.7 91.2 733.8 90.5 735.0 90.0C736.8 89.3 738.6 88.7 740.5 88.3C741.5 88.1 742.5 88.2 743.5 88.3C745.9 88.7 748.2 89.2 750.5 89.8C753.2 90.6 755.9 91.4 758.5 92.5ZM560.7 9.0C560.3 59.3 559.8 109.7 560.7 160.0C560.7 161.6 562.2 162.9 563.3 164.0C564.3 164.9 565.6 165.5 566.8 166.0C568.7 166.7 570.7 167.2 572.7 167.3C576.0 167.6 579.5 167.5 582.8 167.2C584.9 167.0 587.1 166.7 589.0 165.8C590.5 165.1 591.6 163.8 592.5 162.5C593.5 161.1 594.1 159.4 594.5 157.7C595.3 154.4 595.9 151.1 596.2 147.8C596.8 140.3 596.3 132.7 597.3 125.2C598.0 120.4 599.6 115.8 601.2 111.3C602.2 108.4 603.7 105.5 605.3 102.8C606.6 100.7 608.1 98.7 609.8 96.8C611.5 95.0 613.4 93.5 615.3 92.0C616.3 91.2 617.5 90.6 618.7 90.2C619.9 89.7 621.2 89.5 622.5 89.3C623.7 89.2 624.9 89.2 626.0 89.5C627.0 89.7 627.9 90.2 628.7 90.8C629.5 91.6 630.4 92.5 630.7 93.7C631.0 95.2 630.8 96.8 630.3 98.3C629.9 99.8 629.1 101.1 628.2 102.3C626.7 104.3 624.9 106.1 623.2 107.8C621.8 109.2 620.3 110.4 618.7 111.5C615.1 113.9 611.1 115.6 607.8 118.3C606.8 119.2 606.2 120.8 606.2 122.2C606.1 123.8 606.7 125.4 607.3 126.8C609.8 132.4 612.5 138.0 615.5 143.3C617.3 146.4 619.4 149.2 621.7 152.0C623.3 154.1 625.2 156.0 627.2 157.8C628.5 159.1 630.0 160.4 631.5 161.5C633.6 163.0 635.8 164.3 638.0 165.5C639.5 166.3 641.2 167.0 642.8 167.5C645.5 168.3 648.1 169.0 650.8 169.3C654.4 169.7 658.1 169.8 661.7 169.5C665.0 169.2 668.3 168.7 671.5 167.7C674.4 166.7 677.0 164.9 679.7 163.3C683.3 161.2 686.6 158.5 690.2 156.3C690.8 155.9 691.6 155.7 692.3 155.7C693.2 155.7 694.1 155.9 694.8 156.3C698.4 158.6 701.5 161.4 705.0 163.7C707.2 165.1 709.5 166.6 712.0 167.5C714.9 168.5 717.9 169.1 721.0 169.3C725.1 169.7 729.2 169.7 733.3 169.3C736.3 169.1 739.2 168.4 742.0 167.5C745.1 166.5 748.1 165.1 751.0 163.5C753.0 162.4 754.9 161.0 756.7 159.5C758.9 157.6 760.6 155.3 762.8 153.5C763.2 153.2 763.8 153.2 764.2 153.5C766.4 155.3 768.0 157.7 770.2 159.5C772.8 161.7 775.5 163.8 778.5 165.3C781.8 167.1 785.3 168.5 789.0 169.3C792.6 170.1 796.3 170.0 800.0 170.0C801.8 170.0 803.6 169.7 805.3 169.3C807.4 168.9 809.5 168.3 811.5 167.5C814.4 166.3 817.3 165.0 820.0 163.3C822.8 161.6 825.5 159.7 828.0 157.5C831.0 154.9 833.9 152.1 836.5 149.0C839.4 145.5 842.1 141.9 844.5 138.0C846.8 134.2 848.9 130.2 850.7 126.2C852.1 122.8 853.3 119.3 854.3 115.8C855.3 112.5 856.0 109.1 856.5 105.7C857.0 102.0 857.1 98.2 857.3 94.5C858.0 94.2 858.6 93.8 859.3 93.7C866.8 92.8 874.2 92.1 881.7 91.5C882.3 91.4 883.0 91.6 883.7 91.7C883.9 92.3 884.5 92.9 884.3 93.5C882.4 99.1 879.5 104.3 877.3 109.8C875.9 113.4 874.5 117.0 873.5 120.7C872.6 123.8 871.8 127.1 871.5 130.3C871.2 133.5 871.3 136.8 871.7 140.0C872.0 142.4 872.7 144.7 873.5 147.0C874.0 148.5 874.7 150.0 875.5 151.3C876.6 153.3 877.8 155.3 879.3 157.0C881.6 159.4 884.0 161.7 886.8 163.5C889.6 165.3 892.7 166.5 895.8 167.5C898.4 168.4 901.0 168.8 903.7 169.2C905.7 169.5 907.8 169.6 909.8 169.7C912.7 169.7 915.5 169.7 918.3 169.3C921.4 169.0 924.5 168.5 927.5 167.7C931.6 166.5 935.6 165.1 939.5 163.3C941.8 162.3 944.0 161.0 946.0 159.5C948.3 157.8 950.1 155.5 952.3 153.8C952.8 153.5 953.5 153.2 954.0 153.5C957.4 155.8 960.0 159.1 963.3 161.5C965.5 163.1 968.0 164.3 970.5 165.5C972.2 166.3 974.0 167.0 975.8 167.5C978.6 168.3 981.3 169.0 984.2 169.3C987.8 169.7 991.5 169.8 995.2 169.5C998.4 169.2 1001.5 168.4 1004.7 167.5C1006.6 167.0 1008.4 166.2 1010.2 165.3C1012.4 164.2 1014.7 163.0 1016.7 161.5C1020.0 159.0 1022.9 156.1 1026.0 153.3C1028.9 156.1 1031.5 159.1 1034.7 161.5C1037.8 163.9 1041.2 165.9 1044.8 167.5C1047.5 168.7 1050.3 169.4 1053.2 169.7C1057.0 170.1 1060.9 170.1 1064.7 169.7C1067.9 169.3 1071.0 168.4 1074.0 167.3C1077.0 166.3 1079.8 164.9 1082.5 163.3C1085.4 161.7 1088.1 159.7 1090.7 157.7C1092.9 155.9 1096.0 154.7 1096.8 152.0C1098.2 147.5 1096.8 142.6 1096.8 137.8C1096.4 137.5 1095.8 137.3 1095.5 136.8C1094.7 135.5 1094.7 133.8 1093.8 132.5C1092.8 130.9 1091.5 129.2 1089.8 128.2C1088.5 127.3 1086.8 127.1 1085.2 126.8C1084.7 126.7 1084.0 126.6 1083.7 127.0C1080.9 129.7 1078.8 133.0 1076.2 135.8C1075.4 136.7 1074.4 137.3 1073.3 137.8C1072.2 138.4 1070.9 138.9 1069.7 138.8C1067.7 138.8 1065.8 138.3 1064.0 137.5C1062.9 137.0 1062.0 136.0 1061.3 135.0C1060.4 133.7 1059.7 132.3 1059.3 130.8C1058.5 127.7 1058.2 124.5 1057.8 121.3C1057.6 118.9 1057.4 116.4 1057.5 114.0C1058.2 101.8 1059.7 89.6 1060.3 77.3C1060.6 73.1 1060.7 68.9 1060.2 64.7C1060.0 63.7 1059.3 62.7 1058.5 62.2C1057.1 61.2 1055.4 60.5 1053.7 60.3C1046.0 59.8 1038.3 59.7 1030.7 60.2C1029.6 60.2 1028.7 61.1 1028.0 62.0C1027.2 63.1 1026.9 64.6 1026.3 65.8C1025.7 65.9 1025.0 66.4 1024.3 66.2C1020.2 64.5 1016.4 62.1 1012.3 60.3C1010.4 59.5 1008.4 58.9 1006.3 58.5C1004.3 58.1 1002.2 57.9 1000.2 57.8C996.2 57.8 992.2 57.7 988.3 58.2C985.0 58.6 981.6 59.3 978.5 60.5C974.4 62.0 970.5 63.9 966.8 66.3C963.4 68.6 960.4 71.6 957.5 74.5C955.8 76.2 954.4 78.2 953.2 80.2C951.7 82.6 950.3 85.1 949.2 87.7C948.4 89.4 947.7 91.3 947.3 93.2C945.6 101.7 944.8 110.5 942.7 119.0C941.8 122.6 940.5 126.1 938.5 129.2C936.8 131.8 934.4 133.8 932.0 135.8C931.0 136.7 929.6 137.3 928.3 137.7C926.3 138.2 924.2 138.6 922.2 138.7C919.3 138.7 916.4 138.6 913.7 138.0C912.3 137.7 911.0 136.8 910.0 135.8C908.8 134.6 907.7 133.0 907.2 131.3C906.6 129.5 906.6 127.4 906.8 125.5C907.3 121.9 908.2 118.3 909.3 114.8C910.3 111.7 911.6 108.7 913.0 105.7C916.0 99.0 919.5 92.5 922.5 85.8C923.3 84.1 923.8 82.3 924.2 80.5C924.3 79.8 924.4 79.0 924.2 78.3C923.8 76.9 923.2 75.6 922.5 74.3C921.3 72.3 919.9 70.3 918.3 68.5C916.5 66.4 914.6 64.3 912.5 62.5C910.6 60.9 908.6 58.9 906.2 58.3C902.5 57.5 898.7 57.9 895.0 58.3C889.4 59.0 884.1 61.1 878.5 61.8C873.3 62.6 868.1 62.8 862.8 62.8C860.5 62.8 858.1 62.4 855.8 61.8C854.0 61.4 852.1 60.8 850.5 59.8C847.4 58.0 845.0 54.9 841.7 53.5C840.4 53.0 838.7 53.7 837.7 54.5C834.6 56.9 832.0 60.0 829.5 63.0C827.9 64.9 826.6 67.1 825.5 69.3C824.6 71.1 823.6 73.0 823.3 75.0C823.2 76.2 823.5 77.6 824.2 78.7C826.0 81.6 828.8 83.8 830.7 86.7C831.6 88.1 831.9 89.8 832.2 91.5C832.4 93.3 832.3 95.2 832.2 97.0C832.0 99.0 831.6 101.0 831.2 103.0C830.4 106.2 829.7 109.4 828.5 112.5C826.9 116.5 825.0 120.3 822.8 124.0C821.2 126.8 819.1 129.3 817.0 131.7C815.7 133.2 814.1 134.5 812.5 135.7C811.3 136.6 809.9 137.3 808.5 137.8C807.4 138.3 806.2 138.5 805.0 138.5C803.9 138.5 802.7 138.2 801.7 137.7C800.7 137.1 799.8 136.3 799.2 135.3C798.3 134.2 797.6 132.9 797.2 131.5C796.3 128.6 795.6 125.7 795.3 122.7C794.9 116.5 794.9 110.3 795.2 104.2C795.6 94.0 796.9 83.8 797.5 73.7C797.7 71.1 797.8 68.5 797.5 66.0C797.3 64.7 797.0 63.2 796.0 62.3C794.7 61.2 792.9 60.5 791.2 60.3C783.5 59.7 775.7 59.7 768.0 60.2C767.0 60.2 766.0 61.0 765.3 61.8C764.5 62.9 764.2 64.4 763.7 65.7C762.9 65.8 762.2 66.4 761.5 66.2C757.4 64.6 753.7 62.1 749.7 60.3C747.7 59.5 745.7 58.9 743.7 58.5C741.6 58.1 739.5 57.8 737.3 57.8C732.7 57.8 728.1 58.0 723.5 58.5C721.1 58.8 718.7 59.5 716.3 60.3C713.2 61.4 710.2 62.8 707.3 64.3C705.1 65.5 703.1 66.9 701.2 68.5C698.5 70.8 696.0 73.2 693.7 75.8C692.0 77.7 690.6 79.7 689.3 81.8C687.8 84.5 686.4 87.3 685.3 90.2C684.4 92.9 683.8 95.7 683.3 98.5C682.2 105.1 681.8 111.8 680.7 118.3C680.2 120.8 679.4 123.3 678.5 125.7C678.0 127.1 677.4 128.5 676.5 129.7C675.0 131.8 673.3 133.8 671.3 135.5C670.2 136.5 668.8 137.2 667.3 137.7C665.8 138.2 664.1 138.5 662.5 138.5C660.4 138.5 658.3 138.6 656.3 137.8C653.8 136.9 651.6 135.3 649.5 133.7C647.1 131.8 644.9 129.6 642.8 127.3C642.6 127.0 642.5 126.5 642.7 126.2C642.8 125.6 643.2 125.1 643.7 124.7C646.6 122.2 650.0 120.2 652.8 117.7C654.9 115.9 656.7 113.8 658.3 111.7C659.8 109.8 661.0 107.9 662.2 105.8C663.2 103.9 664.2 101.9 664.8 99.8C665.6 97.3 666.2 94.8 666.5 92.2C666.7 89.8 666.7 87.5 666.3 85.2C666.0 82.7 665.3 80.2 664.3 77.8C663.3 75.5 662.1 73.2 660.5 71.2C658.6 68.7 656.4 66.4 654.0 64.5C651.8 62.7 649.3 61.4 646.8 60.2C645.0 59.3 643.0 58.5 641.0 58.2C637.4 57.5 633.8 57.1 630.2 57.2C627.0 57.2 623.8 57.7 620.7 58.3C618.6 58.8 616.6 59.5 614.7 60.3C612.0 61.5 609.3 62.8 606.8 64.3C604.1 66.0 601.5 68.0 599.0 70.0C598.1 70.7 597.6 71.9 596.7 72.5C596.2 72.8 595.4 72.7 594.8 72.8C594.7 72.6 594.3 72.3 594.3 72.0C594.1 50.8 594.2 29.6 594.2 8.3C592.9 7.7 591.7 6.6 590.3 6.3C585.7 5.4 580.9 4.6 576.2 4.7C572.1 4.7 568.0 5.7 564.0 6.5C563.2 6.7 562.3 7.0 561.7 7.5C561.2 7.9 560.7 8.4 560.7 9.0Z"/></svg></h1>
+    <canvas id="cup" role="img" aria-label="Secangkir kopi dilihat dari atas dengan latte art spiral. Gerakkan kursor atau usap layar untuk mengaduknya. Gulir untuk masuk ke dalam cangkir."></canvas>
+    <div class="hero-grid" id="home">
+      <div class="hero-copy"><p class="hello" id="hello">Kafe di Karang Jawa, Batulicin.</p></div>
+      <div class="hero-anchor" id="anchor">
+        <p class="stage-hint" id="hint">Aduk kopinya dengan kursor, lalu gulir untuk masuk</p>
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><defs><path id="ringPath" d="M100,100 m-79,0 a79,79 0 1,1 158,0 a79,79 0 1,1 -158,0"/></defs><text><textPath href="#ringPath" textLength="490" lengthAdjust="spacing">COFFEE • EAT • BAKE • TAKE YOUR TIME •</textPath></text></svg>
+          <img data-logo class="logo-img" src="assets/shankara-logo.webp" alt="">
+        </div>
+      </div>
+      <div class="hero-actions">
+        <p class="motto">Ngopi, makan, santai. Pagi sampai malam.</p>
+        <div class="btns">
+          <a class="btn btn-saffron" href="#menu" data-magnet>Lihat menu</a>
+          <a class="btn btn-ghost" href="reservasi.html" data-magnet>Reservasi meja</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Shankara+Batulicin+Karang+Jawa" target="_blank" rel="noreferrer" data-magnet>Cari arah</a>
+        </div>
+      </div>
+    </div>
+    <div class="cue" aria-hidden="true"><span>Gulir untuk masuk</span><i></i></div>
+    <div class="dive-msg" id="diveMsg"><h2>Selamat masuk.</h2><p>Gulir terus, ceritanya ada di bawah.</p></div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="halo" data-speed=".1" aria-hidden="true"></div>
+  <div class="bean" style="left:3%;top:16%;rotate:-24deg" data-speed=".14"><svg><use href="#bean"/></svg></div>
+  <div class="bean" style="right:5%;top:58%;rotate:38deg;width:46px;height:31px" data-speed="-.12"><svg><use href="#bean"/></svg></div>
+  <div class="bean near" style="left:-1%;top:72%;rotate:18deg;width:130px;height:88px" data-speed=".32"><svg><use href="#bean"/></svg></div>
+  <div class="story-grid">
+    <div class="story-pic">
+      <div class="arch" data-speed=".05"><img data-speed=".07" data-zoom=".3" src="assets/menu/cheers.webp" alt="Dua gelas minuman bersulang di Shankara" width="735" height="1100" loading="lazy" decoding="async"></div>
+      <div class="pic2" data-speed="-.12"><img src="assets/menu/croissant-icecream.webp" alt="Croissant dengan es krim dalam cup Shankara" width="619" height="1100" loading="lazy" decoding="async"></div>
+      <div class="badge" data-speed=".16" aria-hidden="true"><svg viewBox="0 0 200 200" data-rot=".28"><defs><path id="badgePath" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text><textPath href="#badgePath" textLength="496" lengthAdjust="spacing">Coffee, eat, bake, take your time, </textPath></text></svg><img data-logo class="logo-img" src="assets/shankara-logo.webp" alt=""></div>
+    </div>
+    <div>
+      <h2 class="title-serif" data-mask data-speed="-.03"><span class="mask"><span>Pagi untuk croissant.</span></span><span class="mask"><span class="it" style="--d:140ms">Malam untuk matcha.</span></span></h2>
+      <p class="fill" id="fill">Kami buka dari <span data-jam>08.00 sampai 24.00</span>. Ambil kopi dan pastry sebelum kerja, makan nasi iga bakar saat siang, atau duduk lama setelah gelap.</p>
+      <p class="taste" id="taste" data-speed="-.05">A taste of peace &amp; past.<svg viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8 C40 2 70 13 105 7 S170 3 198 8" pathLength="1" fill="none" stroke="#edc65b" stroke-width="3" stroke-linecap="round"/></svg></p>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="mq">
+  <div class="marquee-group"><span>COFFEE</span><svg><use href="#bean"/></svg><span>EAT</span><svg><use href="#bean"/></svg><span>BAKE</span><svg><use href="#bean"/></svg><span>TAKE YOUR TIME</span><svg><use href="#bean"/></svg><span>COFFEE</span><svg><use href="#bean"/></svg><span>EAT</span><svg><use href="#bean"/></svg><span>BAKE</span><svg><use href="#bean"/></svg><span>TAKE YOUR TIME</span><svg><use href="#bean"/></svg></div>
+</div></div>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <div class="section-head">
+    <h2 class="title-serif" data-mask data-speed=".04"><span class="mask"><span>Mau pesan</span></span><span class="mask"><span class="it" style="--d:120ms">apa hari ini?</span></span></h2>
+    <p data-speed="-.04">Dari kopi sampai ricebowl dan pastry panggang. Harga dalam ribuan rupiah, jadi 28k berarti Rp28.000.</p>
+  </div>
+  <div class="rail" id="rail" role="tablist" aria-label="Kategori menu"><div class="rail-in"><button type="button" role="tab" id="t-pastry" aria-controls="c-pastry" aria-selected="true" tabindex="0" data-chip="pastry" class="on">Pastry</button><button type="button" role="tab" id="t-signature" aria-controls="c-signature" aria-selected="false" tabindex="-1" data-chip="signature" class="">Signature</button><button type="button" role="tab" id="t-main" aria-controls="c-main" aria-selected="false" tabindex="-1" data-chip="main" class="">Maincourse</button><button type="button" role="tab" id="t-bowl" aria-controls="c-bowl" aria-selected="false" tabindex="-1" data-chip="bowl" class="">Ricebowl</button><button type="button" role="tab" id="t-snack" aria-controls="c-snack" aria-selected="false" tabindex="-1" data-chip="snack" class="">Snack</button><button type="button" role="tab" id="t-mock" aria-controls="c-mock" aria-selected="false" tabindex="-1" data-chip="mock" class="">Mocktail</button><button type="button" role="tab" id="t-cloudy" aria-controls="c-cloudy" aria-selected="false" tabindex="-1" data-chip="cloudy" class="">Cloudy</button><button type="button" role="tab" id="t-coffee" aria-controls="c-coffee" aria-selected="false" tabindex="-1" data-chip="coffee" class="">Coffee</button><button type="button" role="tab" id="t-ps" aria-controls="c-ps" aria-selected="false" tabindex="-1" data-chip="ps" class="">PS Box</button></div></div>
+  <article class="chap " id="c-pastry" data-chip="pastry" role="tabpanel" aria-labelledby="t-pastry"><div class="ghost" data-hx="-.1" aria-hidden="true">Pastry</div><div class="chap-in"><div class="cm" data-speed=".035"><div class="mos " style="--cols:3;--rows:6;--ar:0.5814;"><figure class="t " style="--n:0;--c:1/3;--r:1/4;"><img data-speed="0.05" src="assets/menu/pain-au-chocolat.webp" alt="Pain au chocolat" width="619" height="1100" loading="lazy" decoding="async"></figure><figure class="t " style="--n:1;--c:3/4;--r:1/3;"><img data-speed="-0.05" src="assets/menu/croissant.webp" alt="Butter croissant di loyang" width="734" height="1100" loading="lazy" decoding="async"></figure><figure class="t " style="--n:2;--c:3/4;--r:3/5;"><img data-speed="0.05" src="assets/menu/croissant-icecream.webp" alt="Croissant dengan es krim dalam cup Shankara" width="619" height="1100" loading="lazy" decoding="async"></figure><figure class="t " style="--n:3;--c:1/3;--r:4/6;"><img data-speed="-0.04" src="assets/menu/sourdough.webp" alt="Sourdough dengan saus jamur" width="1100" height="735" loading="lazy" decoding="async"></figure><figure class="t " style="--n:4;--c:3/4;--r:5/7;"><img data-speed="0.05" src="assets/menu/donat.webp" alt="Empat donat dengan topping berbeda" width="648" height="970" loading="lazy" decoding="async"></figure><figure class="t " style="--n:5;--c:1/2;--r:6/7;"><img data-speed="-0.05" src="assets/menu/burnt-cheesecake.webp" alt="Burnt cheesecake" width="648" height="970" loading="lazy" decoding="async"></figure><figure class="t " style="--n:6;--c:2/3;--r:6/7;"><img data-speed="0.05" src="assets/menu/puding-caramel.webp" alt="Puding caramel dengan hiasan sarang madu" width="1100" height="735" loading="lazy" decoding="async"></figure></div><span class="orb" style="right:-7%;top:-4%;width:30%" data-speed="-.09" aria-hidden="true"></span><figure class="pop pr pb" style="--x:-9%;--y:1.5%;--w:42%;--xm:-3%;--ym:-3%;--wm:38%;--rot:3deg;--dl:-0s" data-speed="-0.05"><img src="assets/cut/flan.webp" alt="Puding caramel dengan hiasan sarang madu" width="820" height="579" loading="lazy" decoding="async"></figure></div><div class="cl"><header class="chead"><h3 class="ct " data-mask><span class="mask"><span data-m="pastry.judul" data-mk="x">Pastry Club</span></span></h3><p class="ck" data-m="pastry.tagline" data-mk="x">Dipanggang untuk menemani kopimu.</p></header><div class="ml" data-m="pastry.daftar" data-mk="l"><div class="mi"><span class="nm">Pain Au Chocolatte</span><i class="ld" aria-hidden="true"></i><b class="pr">28<small>k</small></b></div><div class="mi"><span class="nm">Butter Croissant</span><i class="ld" aria-hidden="true"></i><b class="pr">25<small>k</small></b></div><div class="mi"><span class="nm">Sourdough W/ Mushroom Sauce</span><i class="ld" aria-hidden="true"></i><b class="pr">28<small>k</small></b></div><div class="mi"><span class="nm">Croissant with Ice Cream</span><i class="ld" aria-hidden="true"></i><b class="pr">30<small>k</small></b></div></div><h4 class="sh" data-m="pastry.subjudul" data-mk="x">Puding, cheesecake, dan donat</h4><div class="ml" data-m="pastry.daftar2" data-mk="l"><div class="mi"><span class="nm">Puding Caramel</span><i class="ld" aria-hidden="true"></i><b class="pr">20<small>k</small></b></div><div class="mi"><span class="nm">Burnt Cheesecake</span><i class="ld" aria-hidden="true"></i><b class="pr">30<small>k</small></b></div><div class="mi"><span class="nm">Double Choco Cheesecake</span><i class="ld" aria-hidden="true"></i><b class="pr">32<small>k</small></b></div><div class="mi"><span class="nm">Donat Gula</span><i class="ld" aria-hidden="true"></i><b class="pr">9<small>k</small></b></div><div class="mi"><span class="nm">Donat Tiramisu</span><i class="ld" aria-hidden="true"></i><b class="pr">12<small>k</small></b></div><div class="mi"><span class="nm">Donat Oreo</span><i class="ld" aria-hidden="true"></i><b class="pr">12<small>k</small></b></div><div class="mi"><span class="nm">Donat Redvelvet</span><i class="ld" aria-hidden="true"></i><b class="pr">12<small>k</small></b></div></div></div></div></article>
+  <article class="chap " id="c-signature" data-chip="signature" role="tabpanel" aria-labelledby="t-signature" hidden><div class="ghost" data-hx="-.1" aria-hidden="true">Nasi</div><div class="chap-in"><div class="cm" data-speed=".035"><div class="mos " style="--cols:1;--rows:2;--ar:0.8621;"><figure class="t " style="--n:0;--c:1/2;--r:1/2;"><img data-speed="0.04" src="assets/menu/nasi-kribo.webp" alt="Nasi telur kribo, bacem, dan sambal di atas meja kayu" width="1100" height="735" loading="lazy" decoding="async"></figure><figure class="t " style="--n:1;--c:1/2;--r:2/3;"><img data-speed="-0.04" src="assets/menu/baceman.webp" alt="Ayam, tempe, dan tahu bacem di piring motif" width="1100" height="619" loading="lazy" decoding="async"></figure></div><span class="orb fill" style="left:-8%;bottom:-5%;width:28%" data-speed="-.09" aria-hidden="true"></span><figure class="pop pr pb" style="--x:3%;--y:-17%;--w:50%;--xm:-2%;--ym:-12%;--wm:52%;--rot:-2deg;--dl:-1.3s" data-speed="-0.06"><img src="assets/cut/grill.webp" alt="Ayam, tempe, dan sate bacem di tiga piring motif" width="820" height="526" loading="lazy" decoding="async"></figure></div><div class="cl"><header class="chead"><h3 class="ct " data-mask><span class="mask"><span data-m="signature.judul" data-mk="x">Shankara Signature</span></span></h3><p class="ck" data-m="signature.tagline" data-mk="x">Telur kribo yang renyah dan bacem khas Jawa.</p></header><div class="ml" data-m="signature.daftar" data-mk="l"><div class="mi"><span class="nm">Nasi Putih Telur Kribo</span><i class="ld" aria-hidden="true"></i><b class="pr">18<small>k</small></b><p>Perpaduan nasi hangat dengan telur dadar yang digoreng garing hingga keriting (kribo) yang dicampur dengan bawang putih dan daun bawang, menciptakan tekstur renyah di luar namun tetap lembut di dalam dan rasa yang gurih.</p></div><div class="mi"><span class="nm">Nasi Daun Jeruk Telur Kribo</span><i class="ld" aria-hidden="true"></i><b class="pr">20<small>k</small></b><p>Nasi gurih beraroma harum segar dari irisan daun jeruk purut pilihan, ditumis dengan margarin dan bawang putih. Perpaduan sempurna antara rasa gurih, wangi segar, dan tekstur pulen.</p></div><div class="mi"><span class="nm">Nasi Garlic Butter Telur Kribo</span><i class="ld" aria-hidden="true"></i><b class="pr">20<small>k</small></b><p>Nasi goreng mentega dengan aroma bawang putih yang sedap dan gurih.</p></div></div><h4 class="sh" data-m="signature.subjudul" data-mk="x">Baceman</h4><p class="sd" data-m="signature.keterangan" data-mk="x">Bacem (ayam, kulit, usus, hati ampela, tahu, tempe) khas tradisional Jawa yang diungkep dengan gula merah, kecap manis, dan rempah aromatik, lalu digoreng hingga kecokelatan. Rasanya manis gurih meresap sampai ke dalam, dengan tekstur renyah di luar namun lembut di dalam.</p><div class="ml" data-m="signature.daftar2" data-mk="l"><div class="mi"><span class="nm">Ayam Bacem</span><i class="ld" aria-hidden="true"></i><b class="pr">10<small>k</small></b></div><div class="mi"><span class="nm">Kulit Ayam Bacem</span><i class="ld" aria-hidden="true"></i><b class="pr">6<small>k</small></b></div><div class="mi"><span class="nm">Hati Ampela Bacem</span><i class="ld" aria-hidden="true"></i><b class="pr">6<small>k</small></b></div><div class="mi"><span class="nm">Usus Bacem</span><i class="ld" aria-hidden="true"></i><b class="pr">5<small>k</small></b></div><div class="mi"><span class="nm">Tahu Bacem</span><i class="ld" aria-hidden="true"></i><b class="pr">3<small>k</small></b></div><div class="mi"><span class="nm">Tempe Bacem</span><i class="ld" aria-hidden="true"></i><b class="pr">3<small>k</small></b></div></div><h4 class="sh" data-m="signature.subjudul2" data-mk="x">Pelengkap</h4><div class="ml" data-m="signature.daftar3" data-mk="l"><div class="mi"><span class="nm">Sambal Korek</span><i class="ld" aria-hidden="true"></i><b class="pr">6<small>k</small></b><p>Sensasi pedas dari cabai rawit segar yang diulek kasar (tidak halus), menghasilkan tekstur renyah dengan aroma bawang putih yang wangi. Disiram minyak panas, sambal ini menghadirkan rasa gurih asli nusantara.</p></div></div></div></div></article>
+  <article class="chap rev" id="c-main" data-chip="main" role="tabpanel" aria-labelledby="t-main" hidden><div class="ghost" data-hx=".1" aria-hidden="true">Mains</div><div class="chap-in"><div class="cm" data-speed=".035"><div class="mos " style="--cols:2;--rows:3;--ar:0.6061;"><figure class="t " style="--n:0;--c:1/2;--r:1/3;"><img data-speed="0.05" src="assets/menu/soto-betawi.webp" alt="Soto Betawi daging iga" width="619" height="1100" loading="lazy" decoding="async"></figure><figure class="t " style="--n:1;--c:2/3;--r:1/3;"><img data-speed="-0.05" src="assets/menu/sup-iga.webp" alt="Sup iga dalam mangkuk motif" width="619" height="1100" loading="lazy" decoding="async"></figure><figure class="t " style="--n:2;--c:1/2;--r:3/4;"><img data-speed="-0.04" src="assets/menu/nasi-iga-bakar.webp" alt="Nasi goreng rempah iga bakar dengan emping" width="825" height="1100" loading="lazy" decoding="async"></figure><figure class="t " style="--n:3;--c:2/3;--r:3/4;"><img data-speed="0.05" src="assets/menu/nasi-goreng-shankara.webp" alt="Nasi goreng Shankara dengan telur ceplok" width="1100" height="735" loading="lazy" decoding="async"></figure></div><span class="orb" style="left:-6%;top:-5%;width:26%" data-speed="-.09" aria-hidden="true"></span><figure class="pop pl pb" style="--x:-21%;--y:-7%;--w:50%;--xm:-3%;--ym:-8%;--wm:46%;--rot:3deg;--dl:-0.6s" data-speed="-0.07"><img src="assets/cut/goreng.webp" alt="Nasi goreng Shankara dengan telur ceplok dan sambal" width="820" height="490" loading="lazy" decoding="async"></figure></div><div class="cl"><header class="chead"><h3 class="ct " data-mask><span class="mask"><span data-m="main.judul" data-mk="x">Maincourse</span></span></h3><p class="ck" data-m="main.tagline" data-mk="x">Iga bakar, soto, dan nasi goreng.</p></header><div class="ml" data-m="main.daftar" data-mk="l"><div class="mi"><span class="nm">Soto Betawi Daging Iga</span><i class="ld" aria-hidden="true"></i><b class="pr">60<small>k</small></b><p>Hidangan sup tradisional khas Jakarta yang kaya rempah, dengan iga sapi empuk dalam kuah santan yang gurih dan kental. Disajikan dengan potongan tomat, wortel, kentang, taburan bawang goreng, daun bawang serta pelengkap emping, jeruk nipis dan sambal bawang.</p></div><div class="mi"><span class="nm">Sup Iga</span><i class="ld" aria-hidden="true"></i><b class="pr">60<small>k</small></b><p>Iga sapi empuk, kuah kaldu sapi asli yang gurih, rempah wangi, wortel, kentang, tomat, bawang goreng, daun sop dan taburan daun bawang. Disajikan dengan sambal bawang, emping dan jeruk nipis.</p></div><div class="mi"><span class="nm">Nasi Goreng Rempah Iga Bakar</span><i class="ld" aria-hidden="true"></i><b class="pr">60<small>k</small></b><p>Nasi goreng yang dimasak dengan racikan bumbu rempah, menghasilkan aroma harum dan cita rasa gurih. Disajikan dengan potongan iga sapi yang dibakar, dibalut bumbu karamel manis, dilengkapi dengan acar, emping dan sambal bawang.</p></div><div class="mi"><span class="nm">Nasi Goreng Shankara</span><i class="ld" aria-hidden="true"></i><b class="pr">28<small>k</small></b><p>Nasi goreng bumbu merah dengan rasa yang gurih yang dilengkapi dengan sosis, telur, daun bawang yang tercampur di dalam nasinya, disajikan dengan telur ceplok, kerupuk, dan sambal bawang.</p></div></div></div></div></article>
+  <article class="chap " id="c-bowl" data-chip="bowl" role="tabpanel" aria-labelledby="t-bowl" hidden><div class="ghost" data-hx="-.1" aria-hidden="true">Bowl</div><div class="chap-in"><div class="cm" data-speed=".035"><div class="mos " style="--cols:1;--rows:1;--ar:0.8929;"><figure class="t " style="--n:0;--c:1/2;--r:1/2;--op:50% 55%;"><img data-speed="0.05" src="assets/menu/ricebowl.webp" alt="Tiga ricebowl chicken katsu di meja kayu" width="735" height="1100" loading="lazy" decoding="async"></figure></div><span class="orb fill" style="right:-7%;top:-5%;width:30%" data-speed="-.09" aria-hidden="true"></span></div><div class="cl"><header class="chead"><h3 class="ct " data-mask><span class="mask"><span data-m="bowl.judul" data-mk="x">Ricebowl</span></span></h3><p class="ck" data-m="bowl.tagline" data-mk="x">Chicken katsu dengan tiga pilihan saus.</p></header><div class="ml" data-m="bowl.daftar" data-mk="l"><div class="mi"><span class="nm">Chicken Katsu Creamy Garlic</span><i class="ld" aria-hidden="true"></i><b class="pr">28<small>k</small></b><p>Perpaduan rasa yang mempertemukan kerenyahan chicken katsu ala Jepang dengan saus creamy garlic yang gurih dan creamy. Disajikan dengan kentang mustofa dan salad sayur mayo.</p></div><div class="mi"><span class="nm">Chicken Salted Egg</span><i class="ld" aria-hidden="true"></i><b class="pr">28<small>k</small></b><p>Perpaduan rasa yang mempertemukan kerenyahan chicken katsu ala Jepang dengan saus kuning telur asin (salted egg) yang gurih dan creamy. Disajikan dengan kentang mustofa dan salad sayur mayo.</p></div><div class="mi"><span class="nm">Chicken Katsu Rendang</span><i class="ld" aria-hidden="true"></i><b class="pr">30<small>k</small></b><p>Perpaduan rasa yang mempertemukan kerenyahan chicken katsu ala Jepang dengan saus rendang. Disajikan dengan kentang mustofa dan salad sayur mayo.</p></div></div></div></div></article>
+  <article class="chap dark grain" id="c-snack" data-chip="snack" role="tabpanel" aria-labelledby="t-snack" hidden><div class="ghost" data-hx="-.14" aria-hidden="true">Snack</div><div class="bean " style="left:3%;top:12%;rotate:-24deg" data-speed=".16" aria-hidden="true"><svg><use href="#bean"/></svg></div><div class="bean " style="right:4%;top:46%;rotate:38deg;width:46px;height:31px" data-speed="-.12" aria-hidden="true"><svg><use href="#bean"/></svg></div><div class="bean near" style="left:46%;bottom:5%;rotate:12deg;width:120px;height:80px" data-speed=".34" aria-hidden="true"><svg><use href="#bean"/></svg></div><div class="chap-in"><div class="cl" data-speed=".025"><header class="chead"><h3 class="ct " data-mask><span class="mask"><span data-m="snack.judul" data-mk="x">Snack and Share</span></span></h3><p class="ck" data-m="snack.tagline" data-mk="x">Teman ngobrol yang enak dibagi.</p></header><div class="ml" data-m="snack.daftar" data-mk="l"><div class="mi"><span class="nm">Tahu Bakso</span><i class="ld" aria-hidden="true"></i><b class="pr">27<small>k</small></b><p>Tahu goreng yang dibalut adonan berbumbu gurih dan isian daging sapi dan ayam pilihan. Kenyal, gurih, padat isiannya! Disajikan dengan sambal rujak, taburan daun bawang dan cabe rawit.</p></div><div class="mi"><span class="nm">Sampler</span><i class="ld" aria-hidden="true"></i><b class="pr">30<small>k</small></b><p>Pilihan cemilan yang gurih, 4 kombinasi renyah dari lumpia mini (isi ayam cincang dengan bumbu yang gurih), sosis sapi, bola tahu ayam, dan kentang goreng. Dilengkapi 3 saus cocolan.</p></div><div class="mi"><span class="nm">Tempe Mendoan</span><i class="ld" aria-hidden="true"></i><b class="pr">25<small>k</small></b><p>Tempe tipis khas yang dibalut adonan tepung berbumbu gurih dan daun bawang, digoreng setengah matang (mendo). Menghasilkan tekstur lembut di dalam namun gurih di luar. Disajikan hangat dengan sambal rujak, taburan daun bawang dan cabe rawit.</p></div><div class="mi"><span class="nm">French Fries</span><i class="ld" aria-hidden="true"></i><b class="pr">25<small>k</small></b><p>Kentang goreng berbentuk panjang khas renyah dan gurih. Dilengkapi dengan 2 saus cocolan.</p></div></div></div><div class="cl" data-speed="-.06"><header class="chead"><h3 class="ct " data-mask><span class="mask"><span data-m="snack.judul2" data-mk="x">Ice Cream</span></span></h3><p class="ck" data-m="snack.tagline2" data-mk="x">Dingin dan manis, pas untuk penutup.</p></header><div class="ml" data-m="snack.daftar2" data-mk="l"><div class="mi"><span class="nm">Affogato</span><i class="ld" aria-hidden="true"></i><b class="pr">18<small>k</small></b></div><div class="mi"><span class="nm">Ice Cream Topping Chocolatte</span><i class="ld" aria-hidden="true"></i><b class="pr">15<small>k</small></b></div><div class="mi"><span class="nm">Ice Cream Topping Salted Caramel</span><i class="ld" aria-hidden="true"></i><b class="pr">15<small>k</small></b></div><div class="mi"><span class="nm">Ice Cream Topping Butterscotch</span><i class="ld" aria-hidden="true"></i><b class="pr">15<small>k</small></b></div></div><div class="shelf one" aria-hidden="false"><figure class="sf" style="--k:1.5;--rot:-3deg;--dl:-0s" data-speed="0"><img src="assets/cut/softserve.webp" alt="Es krim soft serve di dalam croissant, cup Shankara" width="435" height="820" loading="lazy" decoding="async"></figure></div></div></div></article>
+  <article class="chap rev" id="c-mock" data-chip="mock" role="tabpanel" aria-labelledby="t-mock" hidden><div class="ghost" data-hx=".1" aria-hidden="true">Mocktail</div><div class="chap-in"><div class="cm" data-speed=".035"><div class="mos " style="--cols:2;--rows:3;--ar:0.5797;"><figure class="t " style="--n:0;--c:1/2;--r:1/3;"><img data-speed="0.05" src="assets/menu/cheers.webp" alt="Dua gelas mocktail bersulang" width="735" height="1100" loading="lazy" decoding="async"></figure><figure class="t " style="--n:1;--c:2/3;--r:1/2;"><img data-speed="-0.05" src="assets/menu/raichicano.webp" alt="Raichicano, espresso dengan sirup leci" width="675" height="900" loading="lazy" decoding="async"></figure><figure class="t " style="--n:2;--c:2/3;--r:2/4;"><img data-speed="0.05" src="assets/menu/summer-splash.webp" alt="Summer Splash dalam gelas flute" width="508" height="901" loading="lazy" decoding="async"></figure><figure class="t " style="--n:3;--c:1/2;--r:3/4;"><img data-speed="-0.04" src="assets/menu/indicano.webp" alt="Indicano, espresso dengan sirup mangga dan lemon" width="675" height="900" loading="lazy" decoding="async"></figure></div><span class="orb" style="right:-6%;bottom:-5%;width:28%" data-speed="-.09" aria-hidden="true"></span><figure class="pop pl pb" style="--x:-15%;--y:-6%;--w:30%;--xm:-2%;--ym:-6%;--wm:28%;--rot:-3deg;--dl:-2.1s" data-speed="-0.07"><img src="assets/cut/orange.webp" alt="Raichicano, kopi berlapis dengan irisan bunga kering" width="607" height="820" loading="lazy" decoding="async"></figure></div><div class="cl"><header class="chead"><h3 class="ct " data-mask><span class="mask"><span data-m="mocktail.judul" data-mk="x">Mocktail Club</span></span></h3><p class="ck" data-m="mocktail.tagline" data-mk="x">Kopi dan buah, berani dicoba.</p></header><div class="ml" data-m="mocktail.daftar" data-mk="l"><div class="mi"><span class="nm">Raichicano</span><i class="ld" aria-hidden="true"></i><b class="pr">28<small>k</small></b><p>Kombinasi espresso premium dan manis lembut sirup leci yang menghasilkan cita rasa ringan, harum, dan menyegarkan. Pilihan sempurna bagi pecinta kopi yang ingin mencoba sesuatu yang berbeda.</p></div><div class="mi"><span class="nm">Indicano</span><i class="ld" aria-hidden="true"></i><b class="pr">28<small>k</small></b><p>Perpaduan espresso yang bold dengan manis segar sirup mangga. Menghadirkan sensasi tropical yang unik, dengan aroma kopi yang tetap dominan dan sentuhan fruity yang menyegarkan di setiap tegukan.</p></div><div class="mi"><span class="nm">Summer Splash</span><i class="ld" aria-hidden="true"></i><b class="pr">25<small>k</small></b><p>Minuman menyegarkan berbahan dasar konsentrat mangga pilihan yang dipadukan dengan soda berkarbonasi. Menghasilkan rasa manis, segar, dan tropical yang cocok menemani hari-hari panas.</p></div><div class="mi"><span class="nm">Lady Mirror</span><i class="ld" aria-hidden="true"></i><b class="pr">25<small>k</small></b><p>Coba tanya aja sama baristanya.</p></div><div class="mi"><span class="nm">Scarecrow</span><i class="ld" aria-hidden="true"></i><b class="pr">25<small>k</small></b><p>Mixberry yang segar berpadu dengan susu creamy, whip cream lembut, dan aroma manis bubblegum yang fun. Dilengkapi tuile renyah untuk sensasi minum yang lebih playful.</p></div></div></div></div></article>
+  <article class="chap full" id="c-cloudy" data-chip="cloudy" role="tabpanel" aria-labelledby="t-cloudy" hidden><div class="ghost" data-hx="-.16" aria-hidden="true">Cloudy</div><div class="chap-in"><div class="cl wide"><header class="chead"><h3 class="ct " data-mask><span class="mask"><span data-m="cloudy.judul" data-mk="x">Cloudy Series</span></span></h3><p class="ck" data-m="cloudy.tagline" data-mk="x">Espresso dan matcha dengan foam yang lembut.</p></header></div><div class="cm" data-speed=".035"><div class="mos wide" style="--cols:4;--rows:1;--ar:2.2857;--colsm:2;--rowsm:2;--arm:0.6667;"><figure class="t " style="--n:0;--c:1/2;--r:1/2;--cm:1/2;--rm:1/2;"><img data-speed="0.05" src="assets/menu/tiger-bomb.webp" alt="Tiger Bomb, espresso creamy di gelas bertekstur" width="619" height="1100" loading="lazy" decoding="async"></figure><figure class="t " style="--n:1;--c:2/3;--r:1/2;--cm:2/3;--rm:1/2;"><img data-speed="-0.05" src="assets/menu/sakura-matcha.webp" alt="Sakura Matcha dengan taburan kelopak" width="619" height="1100" loading="lazy" decoding="async"></figure><figure class="t " style="--n:2;--c:3/4;--r:1/2;--cm:1/2;--rm:2/3;"><img data-speed="0.05" src="assets/menu/butterscotch-sea-salt.webp" alt="Butterscotch Sea Salt dengan saus karamel" width="619" height="1100" loading="lazy" decoding="async"></figure><figure class="t " style="--n:3;--c:4/5;--r:1/2;--cm:2/3;--rm:2/3;"><img data-speed="-0.05" src="assets/menu/tiramisu-sea-salt.webp" alt="Tiramisu Sea Salt dengan taburan kakao" width="619" height="1100" loading="lazy" decoding="async"></figure></div><figure class="pop pr pt" style="--x:17%;--y:-40%;--w:11.5%;--xm:5%;--ym:-26%;--wm:19%;--rot:3deg;--dl:-0.8s" data-speed="-0.09"><img src="assets/cut/crumb.webp" alt="Latte karamel dengan remah manis" width="435" height="820" loading="lazy" decoding="async"></figure><figure class="pop pr pt" style="--x:4%;--y:-34%;--w:11%;--xm:-1%;--ym:-22%;--wm:18%;--rot:-3deg;--dl:-2.2s" data-speed="-0.06"><img src="assets/cut/cocoa.webp" alt="Latte dingin dengan taburan kakao" width="467" height="820" loading="lazy" decoding="async"></figure></div><div class="cl wide"><div class="ml grid2" data-m="cloudy.daftar" data-mk="l"><div class="mi"><span class="nm">Tiger Bomb</span><i class="ld" aria-hidden="true"></i><b class="pr">32<small>k</small></b><p>Perpaduan espresso yang kuat dengan sensasi creamy dan manis yang seimbang, menciptakan ledakan rasa yang berani dan energik. Karakter kopi yang intens berpadu dengan tekstur lembut untuk pengalaman minum yang tak terlupakan.</p></div><div class="mi"><span class="nm">Sakura Matcha</span><i class="ld" aria-hidden="true"></i><b class="pr">30<small>k</small></b><p>Harmoni matcha premium yang earthy dengan sentuhan manis floral dari sakura, disempurnakan lapisan creamy foam yang lembut. Perpaduan rasa yang ringan, elegan, dan menyegarkan dalam setiap tegukan.</p></div><div class="mi"><span class="nm">Butterscotch Sea Salt</span><i class="ld" aria-hidden="true"></i><b class="pr">30<small>k</small></b><p>Perpaduan espresso pilihan dengan manisnya butterscotch yang lembut, dipadukan foam sea salt yang creamy dan gurih. Menghasilkan rasa yang kaya, seimbang, dan meninggalkan sensasi velvety di setiap tegukan.</p></div><div class="mi"><span class="nm">Tiramisu Sea Salt</span><i class="ld" aria-hidden="true"></i><b class="pr">30<small>k</small></b><p>Inspirasi dessert klasik dalam segelas minuman. Perpaduan espresso, aroma khas tiramisu yang lembut, dan creamy sea salt foam menciptakan cita rasa manis, creamy, dengan sentuhan gurih yang memanjakan.</p></div></div></div></div></article>
+  <article class="chap dark deep grain" id="c-coffee" data-chip="coffee" role="tabpanel" aria-labelledby="t-coffee" hidden><div class="ghost" data-hx="-.12" aria-hidden="true">Coffee</div><div class="bean " style="right:6%;top:9%;rotate:30deg" data-speed=".15" aria-hidden="true"><svg><use href="#bean"/></svg></div><div class="bean " style="left:2%;bottom:14%;rotate:-18deg;width:46px;height:31px" data-speed="-.12" aria-hidden="true"><svg><use href="#bean"/></svg></div><div class="chap-in"><div class="cl" data-speed=".03"><header class="chead"><h3 class="ct " data-mask><span class="mask"><span data-m="coffee.judul" data-mk="x">Coffee</span></span></h3><p class="ck" data-m="coffee.tagline" data-mk="x">Dari espresso sampai susu rasa.</p></header><div class="mt one" data-m="coffee.tabel" data-mk="t"><div class="mr"><span class="nm">Espresso</span><b>20</b></div><div class="mr"><span class="nm">Americano</span><b>25</b></div><div class="mr"><span class="nm">Caffe Latte</span><b>28</b></div><div class="mr"><span class="nm">Vietnam Drip</span><b>23</b></div></div><h4 class="sh" data-m="coffee.subjudul" data-mk="x">Coffee Milk Flavour</h4><div class="mt" data-m="coffee.tabel2" data-mk="t"><div class="mh"><span></span><span>Reguler</span><span>Upsize</span></div><div class="mr"><span class="nm">Butterscotch Latte</span><b>26</b><b>32</b></div><div class="mr"><span class="nm">Salted Caramel Latte</span><b>26</b><b>32</b></div><div class="mr"><span class="nm">Hazelnut Latte</span><b>26</b><b>32</b></div><div class="mr"><span class="nm">Pandan Latte</span><b>25</b><b>31</b></div></div><h4 class="sh" data-m="coffee.subjudul2" data-mk="x">Shankara Signature</h4><div class="mt" data-m="coffee.tabel3" data-mk="t"><div class="mh"><span></span><span>Reguler</span><span>Upsize</span></div><div class="mr"><span class="nm">Kopi Susu Klasik</span><b>20</b><b>26</b></div><div class="mr"><span class="nm">Shankara Signature</span><b>20</b><b>26</b></div></div></div><div class="cl" data-speed="-.05"><h3 class="ct sm" data-mask><span class="mask"><span data-m="coffee.judul2" data-mk="x">Non Coffee</span></span></h3><p class="ck" data-m="coffee.tagline2" data-mk="x">Cokelat, matcha, teh, dan lainnya.</p><div class="mt" data-m="coffee.tabel4" data-mk="t"><div class="mh"><span></span><span>Reguler</span><span>Upsize</span></div><div class="mr"><span class="nm">Chocolatte</span><b>24</b><b>31</b></div><div class="mr"><span class="nm">Salted Caramel Choco</span><b>27</b><b>33</b></div><div class="mr"><span class="nm">Butterscotch Choco</span><b>27</b><b>33</b></div><div class="mr"><span class="nm">Hazelnut Choco</span><b>27</b><b>32</b></div><div class="mr"><span class="nm">Tiramisu Choco</span><b>27</b><b>32</b></div><div class="mr"><span class="nm">Pandan Choco</span><b>26</b><b>32</b></div><div class="mr"><span class="nm">Red Velvet</span><b>26</b><b>31</b></div><div class="mr"><span class="nm">Matcha</span><b>24</b><b>33</b></div><div class="mr"><span class="nm">Matcha Salted Caramel</span><b>27</b><b>30</b></div><div class="mr"><span class="nm">Lychee Tea</span><b>23</b><b>29</b></div><div class="mr"><span class="nm">Lemon Tea</span><b>23</b><b>29</b></div><div class="mr"><span class="nm">Mineral Water</span><b>6</b><b></b></div></div><div class="shelf " aria-hidden="false"><figure class="sf" style="--k:1.0;--rot:-2deg;--dl:-1.2s" data-speed="0"><img src="assets/cut/crumb.webp" alt="Latte karamel dengan remah manis di gelas bergaris" width="435" height="820" loading="lazy" decoding="async"></figure><figure class="sf" style="--k:0.94;--rot:2deg;--dl:-0.4s" data-speed="0"><img src="assets/cut/cocoa.webp" alt="Latte dingin dengan taburan kakao" width="467" height="820" loading="lazy" decoding="async"></figure><figure class="sf" style="--k:0.78;--rot:-3deg;--dl:-2.1s" data-speed="0"><img src="assets/cut/lemon.webp" alt="Kopi dingin dengan irisan lemon" width="627" height="820" loading="lazy" decoding="async"></figure></div></div></div></article>
+  <article class="chap slim" id="c-ps" data-chip="ps" role="tabpanel" aria-labelledby="t-ps" hidden><div class="ghost" data-hx=".1" aria-hidden="true">Play</div><div class="chap-in"><div class="cm" data-speed=".035"><div class="mos " style="--cols:1;--rows:1;--ar:1.5625;"><figure class="t " style="--n:0;--c:1/2;--r:1/2;"><img data-speed="0.04" src="assets/menu/psbox.webp" alt="Anak muda bermain EA FC 26 di PS Box" width="1100" height="619" loading="lazy" decoding="async"></figure></div><span class="orb" style="right:-6%;bottom:-8%;width:26%" data-speed="-.09" aria-hidden="true"></span></div><div class="cl"><header class="chead"><h3 class="ct " data-mask><span class="mask"><span data-m="psbox.judul" data-mk="x">PS Box</span></span></h3><p class="ck" data-m="psbox.tagline" data-mk="x">by Ranen Gaming, main bareng sambil ngopi.</p></header><div class="ml" data-m="psbox.daftar" data-mk="l"><div class="mi"><span class="nm">1 jam</span><i class="ld" aria-hidden="true"></i><b class="pr">15<small>k</small></b></div><div class="mi"><span class="nm">2 jam</span><i class="ld" aria-hidden="true"></i><b class="pr">26<small>k</small></b></div><div class="mi"><span class="nm">3 jam</span><i class="ld" aria-hidden="true"></i><b class="pr">35<small>k</small></b></div></div></div></div></article>
+  <div class="menu-note"><span>Pilihan menu bisa berubah setiap hari.</span><a href="https://www.instagram.com/shankara.batulicin/" target="_blank" rel="noreferrer"><svg class="ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg><span>Menu terbaru ada di Instagram</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="manifesto grain dark" id="pause">
+  <svg class="tunnel" viewBox="-500 -500 1000 1000" aria-hidden="true"><g id="tunnel"><circle r="60"/><circle r="120"/><circle r="190"/><circle r="270"/><circle r="360"/><circle r="460"/></g></svg>
+  <div class="bean" style="left:6%;top:14%;rotate:-20deg;width:50px;height:34px" data-speed=".18" aria-hidden="true"><svg><use href="#bean"/></svg></div>
+  <div class="bean" style="right:8%;top:70%;rotate:32deg" data-speed="-.14" aria-hidden="true"><svg><use href="#bean"/></svg></div>
+  <div class="bean near" style="left:44%;bottom:-3%;rotate:8deg;width:130px;height:88px" data-speed=".36" aria-hidden="true"><svg><use href="#bean"/></svg></div>
+  <div class="mf-fade" aria-hidden="true"></div>
+  <div class="manifesto-grid">
+    <div>
+      <h2 class="display-xl" data-mask data-speed=".04"><span class="mask"><span>Duduk dulu.</span></span><span class="mask"><span class="y" style="--d:140ms">Pesan nanti.</span></span></h2>
+      <p class="lead">Ada timer napas 24 detik di bawah ini. Tekan tombolnya, ikuti lingkarannya, lalu pesan kopimu.</p>
+      <button class="btn btn-saffron" id="pauseBtn" type="button" aria-pressed="false" data-magnet>Mulai jeda 24 detik</button>
+    </div>
+    <div class="rings" id="rings" data-speed="-.05">
+      <svg class="rings-svg" viewBox="-200 -200 400 400" aria-hidden="true">
+        <g class="breath-wrap">
+          <circle r="170" fill="none" stroke="#edc65b" stroke-opacity=".12" stroke-width="18"/>
+          <circle r="112" fill="none" stroke="#f5edcf" stroke-opacity=".1" stroke-width="17"/>
+          <circle r="58" fill="none" stroke="#edc65b" stroke-opacity=".12" stroke-width="14"/>
+          <g class="ring-a" id="ringA"><circle r="170" fill="none" stroke="#edc65b" stroke-width="18" stroke-linecap="round" stroke-dasharray="720 348"/></g>
+          <g class="ring-b" id="ringB"><circle r="112" fill="none" stroke="#f5edcf" stroke-width="17" stroke-linecap="round" stroke-dasharray="500 204"/></g>
+          <g class="ring-c" id="ringC"><circle r="58" fill="none" stroke="#edc65b" stroke-width="14" stroke-linecap="round" stroke-dasharray="250 114"/></g>
+          <circle r="7" fill="#f5edcf"/>
+        </g>
+      </svg>
+      <p class="breath-text" id="breathText" aria-live="polite">Napas dulu, baru kopi.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LITTLE MOMENTS: terbang menembus foto -->
+<section class="fly" id="moments" aria-labelledby="momentsTitle">
+  <div class="fl-under grain" aria-hidden="true"></div>
+  <svg class="fl-wave" id="flyWave" aria-hidden="true" focusable="false"><path fill="#edc65b"/><path fill="#b9813f"/></svg>
+  <div class="fly-sticky" id="flyStage">
+        <header class="fly-head"><h2 class="title-serif" id="momentsTitle">Little <span class="it">moments.</span></h2><p>Potongan kecil dari meja Shankara.</p></header>
+    <div class="fly-items">
+      <div class="fl-title" data-title="1" data-z="0" data-x="0" data-y="0" data-xm="0" data-ym="0" data-r="0" aria-hidden="true"><span>Little</span><span class="it">moments.</span></div>
+      <figure class="fi cut" style="--w:clamp(270px,36vw,540px);--d:4.4s;--dl:-1s" data-z="-1100" data-x="-13" data-y="-5" data-xm="-4" data-ym="-9" data-r="-3" data-cap="Cheers, untuk hari ini."><img src="assets/cut/cheers.webp" alt="Dua gelas minuman bersulang" width="820" height="436" loading="lazy" decoding="async"><figcaption>Cheers, untuk hari ini.</figcaption></figure>
+      <figure class="fi cut" style="--w:clamp(230px,30vw,440px);--d:4.4s;--dl:-3s" data-z="-1820" data-x="-12" data-y="13" data-xm="-9" data-ym="15" data-r="4" data-cap="Nasi goreng, telur mata sapi di atasnya."><img src="assets/cut/goreng.webp" alt="Nasi goreng Shankara dengan telur ceplok dan sambal" width="820" height="490" loading="lazy" decoding="async"><figcaption>Nasi goreng, telur mata sapi di atasnya.</figcaption></figure>
+      <figure class="fi cut" style="--w:clamp(165px,19vw,280px);--d:4.4s;--dl:-0s" data-z="-2540" data-x="17" data-y="4" data-xm="15" data-ym="6" data-r="3" data-cap="Croissant bertemu es krim."><img src="assets/cut/softserve.webp" alt="Es krim soft serve di dalam croissant" width="435" height="820" loading="lazy" decoding="async"><figcaption>Croissant bertemu es krim.</figcaption></figure>
+      <figure class="fi cut" style="--w:clamp(165px,19vw,280px);--d:4.4s;--dl:-2s" data-z="-3260" data-x="14" data-y="-12" data-xm="13" data-ym="-13" data-r="-2" data-cap="Matcha untuk malam yang pelan."><img src="assets/cut/matcha.webp" alt="Matcha dengan foam dan taburan kelopak" width="417" height="820" loading="lazy" decoding="async"><figcaption>Matcha untuk malam yang pelan.</figcaption></figure>
+      <figure class="fi cut" style="--w:clamp(230px,30vw,440px);--d:4.4s;--dl:-4s" data-z="-3980" data-x="-19" data-y="-6" data-xm="-12" data-ym="-12" data-r="-5" data-cap="Donat, pilih warnamu."><img src="assets/cut/donat.webp" alt="Empat donat dengan topping berbeda" width="820" height="678" loading="lazy" decoding="async"><figcaption>Donat, pilih warnamu.</figcaption></figure>
+      <figure class="fi cut" style="--w:clamp(165px,19vw,280px);--d:4.4s;--dl:-2s" data-z="-4700" data-x="18" data-y="7" data-xm="14" data-ym="10" data-r="3" data-cap="Dingin, lembut, sedikit kakao."><img src="assets/cut/cocoa.webp" alt="Latte dingin dengan taburan kakao" width="467" height="820" loading="lazy" decoding="async"><figcaption>Dingin, lembut, sedikit kakao.</figcaption></figure>
+      <figure class="fi cut" style="--w:clamp(270px,36vw,540px);--d:4.4s;--dl:-4s" data-z="-5420" data-x="-16" data-y="9" data-xm="-5" data-ym="13" data-r="-2" data-cap="Baceman hangat untuk dibagi."><img src="assets/cut/grill.webp" alt="Ayam, tempe, dan sate bacem di tiga piring motif" width="820" height="526" loading="lazy" decoding="async"><figcaption>Baceman hangat untuk dibagi.</figcaption></figure>
+      <figure class="fi cut" style="--w:clamp(230px,30vw,440px);--d:4.4s;--dl:-1s" data-z="-6140" data-x="18" data-y="-8" data-xm="10" data-ym="-11" data-r="4" data-cap="Satu potong manis, pelan-pelan."><img src="assets/cut/cheesecake.webp" alt="Cheesecake cokelat dengan hiasan sarang madu" width="820" height="720" loading="lazy" decoding="async"><figcaption>Satu potong manis, pelan-pelan.</figcaption></figure>
+      <figure class="fi cut" style="--w:clamp(165px,19vw,280px);--d:4.4s;--dl:-3s" data-z="-6860" data-x="-18" data-y="3" data-xm="-14" data-ym="6" data-r="-3" data-cap="Segar di teguk pertama."><img src="assets/cut/orange.webp" alt="Kopi berlapis dengan irisan buah kering" width="607" height="820" loading="lazy" decoding="async"><figcaption>Segar di teguk pertama.</figcaption></figure>
+      <figure class="fi cut" style="--w:clamp(270px,36vw,540px);--d:4.4s;--dl:-0s" data-z="-7580" data-x="15" data-y="10" data-xm="4" data-ym="13" data-r="3" data-cap="Ricebowl untuk perut yang lapar."><img src="assets/cut/ricebowl.webp" alt="Tiga ricebowl chicken katsu" width="820" height="546" loading="lazy" decoding="async"><figcaption>Ricebowl untuk perut yang lapar.</figcaption></figure>
+      <figure class="fi cut" style="--w:clamp(165px,19vw,280px);--d:4.4s;--dl:-3s" data-z="-8300" data-x="-16" data-y="-7" data-xm="-14" data-ym="-9" data-r="-4" data-cap="Karamel dan remah renyah."><img src="assets/cut/crumb.webp" alt="Latte karamel dengan remah manis" width="435" height="820" loading="lazy" decoding="async"><figcaption>Karamel dan remah renyah.</figcaption></figure>
+      <figure class="fi cut" style="--w:clamp(230px,30vw,440px);--d:4.4s;--dl:-0s" data-z="-9020" data-x="17" data-y="5" data-xm="9" data-ym="9" data-r="2" data-cap="Puding karamel, goyang sedikit."><img src="assets/cut/flan.webp" alt="Puding karamel dengan hiasan sarang madu" width="820" height="579" loading="lazy" decoding="async"><figcaption>Puding karamel, goyang sedikit.</figcaption></figure>
+      <figure class="fi cut" style="--w:clamp(165px,19vw,280px);--d:4.4s;--dl:-2s" data-z="-9740" data-x="-15" data-y="8" data-xm="-12" data-ym="10" data-r="3" data-cap="Kopi ketemu lemon."><img src="assets/cut/lemon.webp" alt="Kopi dingin dengan irisan lemon" width="627" height="820" loading="lazy" decoding="async"><figcaption>Kopi ketemu lemon.</figcaption></figure>
+      <figure class="fi cut" style="--w:clamp(230px,30vw,440px);--d:4.4s;--dl:-4s" data-z="-10460" data-x="13" data-y="-4" data-xm="5" data-ym="-7" data-r="-3" data-cap="Pastry hangat, bagi berdua."><img src="assets/cut/pastry.webp" alt="Pastry bertabur gula dengan saus krim" width="820" height="730" loading="lazy" decoding="async"><figcaption>Pastry hangat, bagi berdua.</figcaption></figure>
+      <div class="fb" style="width:30px" data-z="-700" data-x="-28" data-y="-20" data-xm="-33" data-ym="-20" data-r="-40" aria-hidden="true"><svg><use href="#bean"/></svg></div>
+      <div class="fb" style="width:22px" data-z="-1900" data-x="24" data-y="22" data-xm="28" data-ym="22" data-r="7" aria-hidden="true"><svg><use href="#bean"/></svg></div>
+      <div class="fb" style="width:38px" data-z="-2900" data-x="-6" data-y="-26" data-xm="-7" data-ym="-26" data-r="-26" aria-hidden="true"><svg><use href="#bean"/></svg></div>
+      <div class="fb" style="width:26px" data-z="-4100" data-x="30" data-y="-18" data-xm="36" data-ym="-18" data-r="21" aria-hidden="true"><svg><use href="#bean"/></svg></div>
+      <div class="fb" style="width:34px" data-z="-5200" data-x="-30" data-y="20" data-xm="-36" data-ym="20" data-r="-12" aria-hidden="true"><svg><use href="#bean"/></svg></div>
+      <div class="fb" style="width:24px" data-z="-6500" data-x="8" data-y="28" data-xm="9" data-ym="28" data-r="35" aria-hidden="true"><svg><use href="#bean"/></svg></div>
+      <div class="fb" style="width:30px" data-z="-7700" data-x="-26" data-y="-22" data-xm="-31" data-ym="-22" data-r="2" aria-hidden="true"><svg><use href="#bean"/></svg></div>
+      <div class="fb" style="width:36px" data-z="-8900" data-x="28" data-y="16" data-xm="33" data-ym="16" data-r="-31" aria-hidden="true"><svg><use href="#bean"/></svg></div>
+      <div class="fb" style="width:26px" data-z="-10000" data-x="-10" data-y="26" data-xm="-12" data-ym="26" data-r="16" aria-hidden="true"><svg><use href="#bean"/></svg></div>
+      <div class="fl-end" data-keep="1" data-z="-11860" data-x="0" data-y="0" data-xm="0" data-ym="0" data-r="0"><p class="it">Momen berikutnya, giliranmu.</p><a class="btn btn-forest" href="reservasi.html">Reservasi meja</a></div>
+    </div>
+    <div class="fly-cap" aria-hidden="true"><span id="flyCapText">Cheers, untuk hari ini.</span><b id="flyCount">01 / 14</b></div>
+  </div>
+</section>
+<svg class="visit-wave" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#b9813f" d="M0 52C190 4 370 10 590 46S990 86 1200 30V120H0Z"/><path fill="#edc65b" d="M0 80C210 38 400 50 610 76S1000 100 1200 62V120H0Z"/></svg>
+<!-- VISIT -->
+<section class="visit" id="visit">
+  <div class="ghost" data-hx=".1" aria-hidden="true">Batulicin</div>
+  <div class="bean near" style="right:-1%;bottom:4%;rotate:-14deg;width:120px;height:80px" data-speed=".34" aria-hidden="true"><svg><use href="#bean"/></svg></div>
+  <div class="visit-grid">
+    <div>
+      <h2 class="display-xl" data-mask data-speed=".04"><span class="mask"><span>See you at</span></span><span class="mask"><span style="--d:140ms">Shankara.</span></span></h2>
+      <p class="lead">Kami ada di Karang Jawa, Batulicin. Tanya menu atau tempat lewat WhatsApp, atau langsung datang.</p>
+      <dl class="facts">
+        <div><dt>Alamat</dt><dd>Karang Jawa, <br>Batulicin, Tanah&nbsp;Bumbu</dd></div>
+        <div><dt>Jam buka</dt><dd data-jam>08.00 sampai 24.00</dd><span class="open-chip" id="openChip"><i class="dot"></i><span id="openChipText">Cek status</span></span></div>
+      </dl>
+      <div class="btns">
+        <a class="btn btn-forest" href="reservasi.html" data-magnet>Reservasi meja</a>
+        <a class="btn btn-line" href="https://wa.me/6283890095758?text=Halo%20Shankara%2C%20saya%20mau%20bertanya." target="_blank" rel="noreferrer" data-magnet>Chat WhatsApp</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Shankara+Batulicin+Karang+Jawa" target="_blank" rel="noreferrer" data-magnet>Google Maps</a>
+        <a class="btn btn-line" href="https://www.instagram.com/shankara.batulicin/" target="_blank" rel="noreferrer" data-magnet>Instagram</a>
+      </div>
+    </div>
+    <a class="map" id="map" href="https://www.google.com/maps/search/?api=1&query=Shankara+Batulicin+Karang+Jawa" target="_blank" rel="noreferrer" aria-label="Buka lokasi Shankara Batulicin di Google Maps">
+      <svg viewBox="0 0 600 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-speed="-.06">
+        <rect width="600" height="480" fill="#e4d7a6"/>
+        <g fill="#d8c98f"><rect x="40" y="60" width="150" height="90" rx="10"/><rect x="230" y="30" width="120" height="110" rx="10"/><rect x="410" y="70" width="150" height="80" rx="10"/><rect x="60" y="300" width="130" height="120" rx="10"/><rect x="420" y="320" width="140" height="110" rx="10"/><rect x="250" y="350" width="110" height="90" rx="10"/></g>
+        <ellipse cx="500" cy="230" rx="70" ry="42" fill="#a9b77c" opacity=".55"/>
+        <g class="roads" stroke-width="20"><path class="road" pathLength="1" d="M-20 210 C150 190 300 260 620 220"/><path class="road" pathLength="1" d="M300 -20 C280 150 330 300 310 500" stroke-width="16"/><path class="road" pathLength="1" d="M-20 410 C200 380 380 440 620 400" stroke-width="12"/><path class="road" pathLength="1" d="M150 -20 C170 120 120 280 150 500" stroke-width="10"/></g>
+        <g transform="translate(305 235)"><circle class="pulse" r="22" fill="#103d2b"/><circle class="pulse p2" r="22" fill="#103d2b"/>
+          <g class="pin"><path d="M0 0 C-26 -34 -30 -50 -30 -62 a30 30 0 1 1 60 0 C30 -50 26 -34 0 0Z" fill="#103d2b"/><circle cx="0" cy="-62" r="12" fill="#edc65b"/></g></g>
+      </svg>
+      <span class="map-card" data-speed=".05"><b>SHANKARA</b><span>Karang Jawa, Batulicin</span></span>
+    </a>
+  </div>
+</section>
+</main>
+
+<footer class="dark">
+  <div class="footer-top">
+    <p>A taste of peace &amp; past.</p>
+    <div class="footer-links"><a href="reservasi.html">Reservasi</a><a href="https://wa.me/6283890095758?text=Halo%20Shankara%2C%20saya%20mau%20bertanya." target="_blank" rel="noreferrer">WhatsApp</a><a href="https://www.instagram.com/shankara.batulicin/" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.google.com/maps/search/?api=1&query=Shankara+Batulicin+Karang+Jawa" target="_blank" rel="noreferrer">Google Maps</a></div>
+  </div>
+  <div class="footer-name" id="footerName" aria-label="Shankara">SHANKARA.</div>
+  <div class="footer-bottom"><span>© 2026 Shankara. Coffee, eat, bake di Batulicin.</span><span class="loop-msg" id="loopMsg"><span class="a">Terima kasih sudah mampir.</span><span class="b" id="loopMsgB">Gulir lagi, kita mulai dari cangkir pertama.</span></span></div>
+</footer>
+<div class="loop-veil" id="loopVeil" aria-hidden="true"></div>
+
+<!-- Daftar menu dibaca dari menu-data.js. Isi menu di atas hanya cadangan kalau berkas itu hilang. -->
+<script src="menu-data.js"></script>
+<script>
+(()=>{const M=window.MENU;if(!M)return;
+if(M['jam.buka']!=null&&M['jam.tutup']!=null){const a=+M['jam.buka'],b=+M['jam.tutup'],z=n=>String(n).padStart(2,'0')+'.00';if(a>=0&&b>a&&b<=24){window.SK_HOURS=[a,b];document.querySelectorAll('[data-jam]').forEach(e=>e.textContent=z(a)+' sampai '+z(b))}}
+const E=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const R=t=>String(t).split('\n').map(l=>l.trim()).filter(l=>l&&l.slice(0,2)!=='//');
+const P=v=>/^\d+$/.test(v)?v+'<small>k</small>':E(v);
+document.querySelectorAll('[data-m]').forEach(el=>{
+  const v=M[el.dataset.m];if(v==null)return;const k=el.dataset.mk;
+  if(k==='x'){el.textContent=v;return}
+  const rows=R(v).map(l=>l.split('|').map(x=>x.trim()));
+  if(k==='l'){el.innerHTML=rows.map(r=>{const d=r.slice(2).join(' | ');return '<div class="mi"><span class="nm">'+E(r[0])+'</span><i class="ld" aria-hidden="true"></i><b class="pr">'+P(r[1]||'')+'</b>'+(d?'<p>'+E(d)+'</p>':'')+'</div>'}).join('')}
+  else if(k==='t'){const one=el.classList.contains('one');let h='';
+    if(rows[0]&&rows[0][0].charAt(0)==='#'){const hd=rows.shift();h='<div class="mh"><span></span><span>'+E(hd[0].slice(1).trim())+'</span><span>'+E(hd[1]||'')+'</span></div>'}
+    el.innerHTML=h+rows.map(r=>'<div class="mr"><span class="nm">'+E(r[0])+'</span><b>'+E(r[1]||'')+'</b>'+(one?'':'<b>'+E(r[2]||'')+'</b>')+'</div>').join('')}
+});})();
+</script>
+
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const root=document.documentElement, body=document.body;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* pantau kelancaran saat menggulir; kalau patah-patah, pindah ke mode ringan */
+(()=>{
+  const d=document.documentElement; if(d.classList.contains('lite')||reduce||/[?&]lite=0/.test(location.search))return;
+  let last=0,sc=0,n=0,bad=0,total=0;
+  addEventListener('scroll',()=>{sc=performance.now()},{passive:true});
+  function f(ts){
+    if(d.classList.contains('lite'))return;
+    if(last&&performance.now()-sc<160){const dt=ts-last;if(dt<400){n++;total++;if(dt>50)bad++}
+      if(n>=60){if(bad/n>.5){d.classList.add('lite');try{sessionStorage.setItem('sk-lite','1')}catch(e){}dispatchEvent(new Event('resize'));return}n=0;bad=0}}
+    last=ts; if(total<900)requestAnimationFrame(f)
+  }
+  requestAnimationFrame(f);
+})();
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const TAU=Math.PI*2;
+
+/* ── logo fallback (hanya dipakai bila assets/shankara-logo.webp belum ada) ── */
+const FALLBACK='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><g fill="none" stroke="#103d2b" stroke-width="7" stroke-linecap="round"><circle cx="50" cy="50" r="42"/><path d="M50 50a5 5 0 1 1 5 5a13 13 0 1 1-13-13a22 22 0 1 1 22 22"/></g></svg>');
+$$('img[data-logo]').forEach(img=>{
+  const fix=()=>{if(img.src!==FALLBACK)img.src=FALLBACK};
+  img.addEventListener('error',fix,{once:true});
+  if(img.complete&&img.naturalWidth===0)fix();
+});
+
+/* ── waktu & status buka (WITA) ── */
+const OPEN=(window.SK_HOURS||[8,24])[0], CLOSE=(window.SK_HOURS||[8,24])[1];
+function nowWITA(){
+  const p=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Makassar',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+  return {h:(+p.find(x=>x.type==='hour').value)%24, m:+p.find(x=>x.type==='minute').value};
+}
+const pad=n=>String(n).padStart(2,'0');
+function paintStatus(){
+  const {h,m}=nowWITA(), open=h>=OPEN&&h<CLOSE;
+  const part=h<4||h>=18?'malam':h<11?'pagi':h<15?'siang':'sore';
+  $('#hello').textContent=`Selamat ${part}, Batulicin.`;
+  $('#openChipText').textContent=open?`Buka sekarang`:`Tutup, buka lagi ${pad(OPEN)}.00`;
+  $('#openChip').classList.toggle('is-closed',!open);
+  $('#openChip').parentElement.classList.toggle('is-closed',!open);
+}
+paintStatus(); setInterval(paintStatus,30000);
+
+/* ── pecah huruf judul hero ── */
+$$('[data-split]').forEach((el,l)=>{
+  const t=el.textContent; el.textContent='';
+  [...t].forEach((c,i)=>{const s=document.createElement('span');s.className='ch';s.style.setProperty('--i',i);s.style.setProperty('--l',l);s.textContent=c;el.appendChild(s)});
+});
+
+/* ── intro ── */
+const intro=$('#intro');
+const begin=()=>root.classList.add('ready');
+if(!intro||reduce){intro&&intro.remove();requestAnimationFrame(begin)}
+else{
+  let closed=false;
+  const close=()=>{if(closed)return;closed=true;intro.classList.add('out');try{sessionStorage.setItem('shk-intro','1')}catch(e){}setTimeout(begin,420);setTimeout(()=>intro.remove(),1500)};
+  $('#introSkip').addEventListener('click',close);
+  addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+  const fonts=document.fonts?document.fonts.ready:Promise.resolve();
+  Promise.all([new Promise(r=>setTimeout(r,2700)),Promise.race([fonts,new Promise(r=>setTimeout(r,3600))])]).then(close);
+}
+if(!document.getElementById('intro'))requestAnimationFrame(begin);
+
+
+/* ── hero: huruf Shankara lentur seperti latte, ikut kursor, sentuhan, dan ketukan ── */
+(()=>{
+  const title=document.querySelector('.hero-title'); if(!title||reduce)return;
+  const glyphs=[...title.querySelectorAll('svg')].map(svg=>{
+    const path=svg.querySelector('path'), tok=path.getAttribute('d').match(/[MCZ]|-?\d*\.?\d+/g);
+    const cmd=[], pt=[];
+    for(let i=0;i<tok.length;){
+      if(/[MCZ]/.test(tok[i])){cmd.push(tok[i]);i++}
+      else{cmd.push(pt.length);pt.push({x:+tok[i],y:+tok[i+1],ox:0,oy:0,vx:0,vy:0});i+=2}
+    }
+    svg.style.overflow='visible';
+    return {svg,path,cmd,pt,base:path.getAttribute('d'),moved:false};
+  });
+  let px=-1e5,py=-1e5,dx=0,dy=0,raf=0,hinted=false;
+  const waves=[];
+  const wake=()=>{if(!raf)raf=requestAnimationFrame(tick)};
+  const move=(x,y)=>{if(px>-1e4){dx=clamp(x-px,-60,60);dy=clamp(y-py,-60,60)}px=x;py=y;wake()};
+  const leave=()=>{px=py=-1e5;dx=dy=0;wake()};
+  const ripple=(x,y)=>{waves.push({x,y,t:performance.now()});if(waves.length>4)waves.shift();wake()};
+  addEventListener('pointermove',e=>{if(e.pointerType!=='touch')move(e.clientX,e.clientY)},{passive:true});
+  addEventListener('pointerdown',e=>{if(scrollY<innerHeight*.6)ripple(e.clientX,e.clientY)},{passive:true});
+  addEventListener('touchmove',e=>{const t=e.touches[0];if(t)move(t.clientX,t.clientY)},{passive:true});
+  addEventListener('touchend',leave,{passive:true});
+  addEventListener('touchcancel',leave,{passive:true});
+  document.documentElement.addEventListener('pointerleave',leave);
+  /* satu gelombang pembuka supaya pengunjung tahu hurufnya bisa dimainkan */
+  setTimeout(()=>{if(!hinted&&scrollY<40){hinted=true;const r=title.getBoundingClientRect();ripple(r.left+r.width*.08,r.top+title.offsetHeight*.5)}},8200);
+  function tick(now){
+    raf=0;
+    if(scrollY>innerHeight*1.1){waves.length=0;return}
+    while(waves.length&&now-waves[0].t>1500)waves.shift();
+    let busy=waves.length>0;
+    glyphs.forEach(g=>{
+      const box=g.svg.getBoundingClientRect(); if(!box.width)return;
+      const vb=g.svg.viewBox.baseVal, s=box.width/vb.width;
+      const R=clamp(innerWidth*.16,90,230);
+      let moving=false;
+      for(const p of g.pt){
+        const sx=box.left+(p.x-vb.x)*s, sy=box.top+(p.y-vb.y)*s;
+        let tx=0,ty=0;
+        const ax=sx-px, ay=sy-py, d=Math.hypot(ax,ay);
+        if(d<R){const k=(1-d/R)*(1-d/R); tx=ax*k*.75+dx*k*.45; ty=ay*k*.75+dy*k*.45}
+        for(const w of waves){
+          const age=(now-w.t)/1000, wx=sx-w.x, wy=sy-w.y, wd=Math.hypot(wx,wy)||1;
+          const off=(wd-age*innerWidth*.85)/60, a=16*Math.exp(-off*off)*(1-age/1.5);
+          tx+=wx/wd*a*.4; ty-=a;
+        }
+        p.vx=(p.vx+(tx/s-p.ox)*.16)*.76; p.vy=(p.vy+(ty/s-p.oy)*.16)*.76;
+        p.ox+=p.vx; p.oy+=p.vy;
+        if(Math.abs(p.ox)+Math.abs(p.oy)>.08||Math.abs(p.vx)+Math.abs(p.vy)>.08)moving=true;
+      }
+      if(moving){
+        let out='';
+        for(const c of g.cmd){if(typeof c==='string')out+=c;else{const p=g.pt[c];out+=(p.x+p.ox).toFixed(1)+' '+(p.y+p.oy).toFixed(1)+' '}}
+        g.path.setAttribute('d',out);g.moved=true;busy=true;
+      }else if(g.moved){g.path.setAttribute('d',g.base);g.moved=false}
+    });
+    dx*=.8;dy*=.8;
+    if(busy)raf=requestAnimationFrame(tick);
+  }
+})();
+
+/* ── reveal judul ── */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.3});
+$$('[data-mask],#map,#taste').forEach(el=>io.observe(el));
+
+/* ── menu mobile ── */
+const burger=$('#burger');
+const setMenu=o=>{body.classList.toggle('menu-open',o);root.classList.toggle('menu-open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Tutup menu':'Buka menu')};
+burger.addEventListener('click',()=>setMenu(!body.classList.contains('menu-open')));
+$$('#drawer a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+
+/* ── scroll: progress, header, parallax berlapis, teks bertahap ── */
+const progress=$('#progress'), header=$('#header'), foot=$('footer');
+const words=(()=>{const p=$('#fill');const t=p.textContent.trim().split(/\s+/);p.setAttribute('aria-label',t.join(' '));p.innerHTML=t.map(w=>`<span class="w" aria-hidden="true">${w}</span>`).join(' ');return $$('.w',p)})();
+const fillEl=$('#fill'), par=$$('[data-speed]'), zoomEls=$$('[data-zoom]'), hxEls=$$('[data-hx]'), rotEls=$$('[data-rot]');
+const ringsEl=$('#rings'), rA=$('#ringA'),rB=$('#ringB'),rC=$('#ringC');
+const manifesto=$('#pause'), tunnel=$$('#tunnel circle');
+let lastY=scrollY, ticking=false, vScroll=0;
+const flyEl=document.getElementById('moments');
+function curtain(){
+  const h=foot.offsetHeight, on=!reduce&&h<innerHeight*.92;
+  root.classList.toggle('curtain',on); root.style.setProperty('--fh',on?h+'px':'0px');
+}
+function update(){
+  ticking=false;
+  const y=scrollY, vh=innerHeight, max=document.documentElement.scrollHeight-vh;
+  progress.style.transform=`scaleX(${max>0?y/max:0})`;
+  if(!body.classList.contains('menu-open')){
+    if(y>240&&y>lastY+6)header.classList.add('hide'); else if(y<lastY-6||y<240)header.classList.remove('hide');
+  }
+  root.classList.toggle('hdr-hide',header.classList.contains('hide'));
+  vScroll=y-lastY; lastY=y;
+  if(!reduce){
+    const k=innerWidth<700?.6:1;
+    par.forEach(el=>{const r=el.parentElement.getBoundingClientRect();if(r.bottom<-500||r.top>vh+500)return;const c=r.top+r.height/2-vh/2;el.style.translate=`0 ${(-c*parseFloat(el.dataset.speed)*k).toFixed(1)}px`});
+    zoomEls.forEach(el=>{const r=el.parentElement.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;el.style.scale=(1+clamp(r.top/(vh*.9),0,1)*parseFloat(el.dataset.zoom)).toFixed(3)});
+    const rr=ringsEl.getBoundingClientRect();
+    if(rr.bottom>0&&rr.top<vh){rA.style.transform=`rotate(${y*.09}deg)`;rB.style.transform=`rotate(${-y*.14}deg)`;rC.style.transform=`rotate(${y*.22}deg)`}
+    const mr=manifesto.getBoundingClientRect();
+    if(mr.bottom>0&&mr.top<vh){
+      const pr=clamp((vh-mr.top)/(mr.height+vh),0,1);
+      tunnel.forEach((c,i)=>{const sc=.3+pr*(1.4+i*.5);c.style.transform=`scale(${sc.toFixed(3)})`;c.style.opacity=clamp(1.5-sc*.45,0,1).toFixed(2)});
+      manifesto.style.setProperty('--sy',(-mr.top*.14).toFixed(1)+'px');
+    }
+    hxEls.forEach(el=>{const r=el.parentElement.getBoundingClientRect();if(r.bottom<-300||r.top>vh+300)return;const c=r.top+r.height/2-vh/2;el.style.translate=`${(c*parseFloat(el.dataset.hx)*k).toFixed(1)}px 0`});
+    rotEls.forEach(el=>{const r=el.parentElement.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;el.style.rotate=`${((r.top+r.height/2-vh/2)*parseFloat(el.dataset.rot)*.3).toFixed(1)}deg`});
+    if(flyEl&&flyEl._tick)flyEl._tick();
+  }
+  const fr=fillEl.getBoundingClientRect();
+  const prog=reduce?1:clamp((vh*.82-fr.top)/(Math.max(fr.height,120)+vh*.12),0,1.05);
+  const n=Math.round(prog*words.length*1.02);
+  words.forEach((w,i)=>w.classList.toggle('on',i<n));
+  if(root.classList.contains('curtain')){const fh=foot.offsetHeight;foot.style.setProperty('--k',clamp((y-(max-fh))/fh,0,1).toFixed(3))}
+}
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(update)}},{passive:true});
+addEventListener('resize',()=>{curtain();update()});
+curtain();new ResizeObserver(()=>{curtain();update()}).observe(foot);
+if(document.fonts)document.fonts.ready.then(()=>{curtain();update()});
+update();
+
+
+/* ── marquee yang ikut kecepatan scroll ── */
+(()=>{
+  const track=$('#mq'), g=track.firstElementChild; if(reduce)return;
+  track.appendChild(g.cloneNode(true)); track.appendChild(g.cloneNode(true));
+  let x=0,gw=0,v=0,last=performance.now(),on=true;
+  const measure=()=>{gw=g.getBoundingClientRect().width};measure();addEventListener('resize',measure);
+  new IntersectionObserver(e=>{on=e[0].isIntersecting;if(on){last=performance.now();requestAnimationFrame(tick)}}).observe(track.parentElement);
+  function tick(now){
+    if(!on)return; const dt=Math.min(.05,(now-last)/1000); last=now;
+    v+=(vScroll-v)*.08; vScroll*=.9;
+    x-=(70+v*34)*dt;
+    if(gw){if(x<=-gw)x+=gw; if(x>0)x-=gw}
+    track.style.transform=`translate3d(${x.toFixed(1)}px,0,0) skewX(${clamp(-v*.35,-8,8).toFixed(2)}deg)`;
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+
+/* ── tombol magnetik ── */
+if(fine&&!reduce){
+  $$('[data-magnet]').forEach(b=>{
+    b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${((e.clientX-r.left)/r.width-.5)*14}px,${((e.clientY-r.top)/r.height-.5)*12-2}px)`});
+    b.addEventListener('pointerleave',()=>b.style.transform='');
+  });
+}
+
+/* ── jeda napas ── */
+(()=>{
+  const btn=$('#pauseBtn'), say=$('#breathText'), art=$('#rings');
+  let timers=[],running=false;
+  const IDLE='Napas dulu, baru kopi.';
+  function stop(msg){timers.forEach(clearTimeout);timers=[];running=false;art.classList.remove('breathing');btn.textContent='Mulai jeda 24 detik';btn.setAttribute('aria-pressed','false');say.textContent=msg||IDLE}
+  btn.addEventListener('click',()=>{
+    if(running){stop();return}
+    running=true;art.classList.add('breathing');btn.textContent='Berhenti';btn.setAttribute('aria-pressed','true');
+    let i=0;
+    const cycle=()=>{
+      if(i>=3){stop('Sudah lebih tenang? Lanjutkan harimu.');return}
+      say.textContent='Tarik napas pelan';
+      timers.push(setTimeout(()=>{say.textContent='Hembuskan'},4000));
+      timers.push(setTimeout(()=>{i++;cycle()},8000));
+    };
+    cycle();
+  });
+})();
+
+/* ── moments: terbang menembus galeri ── */
+(()=>{
+  const fly=$('#moments'), stage=$('#flyStage'); if(!fly||reduce)return;
+  fly.classList.add('on');
+  const planes=$$('.fi,.fb,.fl-title,.fl-end',fly).map(el=>({el,z0:+el.dataset.z,x:+el.dataset.x,y:+el.dataset.y,xm:+el.dataset.xm,ym:+el.dataset.ym,r:+el.dataset.r,keep:!!el.dataset.keep,title:!!el.dataset.title,cap:el.dataset.cap||''}));
+  const end=planes.find(p=>p.keep), ZEND=-end.z0, capEl=$('#flyCapText'), cnt=$('#flyCount');
+  const figs=planes.filter(p=>p.cap), head=$('.fly-head',fly);
+  /* transisi: tiga lapis gelombang (saffron, karamel, lalu krem) naik seperti latte dituang */
+  const wave=$('#flyWave'), crest=$$('path',wave);
+  function pour(o,W,H){
+    const A=Math.min(64,H*.075)*(.35+.65*Math.sin(Math.PI*o)), gap=Math.min(46,H*.05), MAX=Math.min(64,H*.075);
+    const top=H+MAX-o*(H+2*MAX+2*gap);
+    const line=(i)=>{const pts=[];for(let k=0;k<=36;k++){const u=k/36;
+      const y=top+i*gap+A*(Math.sin(u*TAU*1.15+o*5+i*1.7)*.78+Math.sin(u*TAU*2.3-o*7+i)*.22);
+      pts.push([+(u*W).toFixed(1),+y.toFixed(1)])}return pts};
+    crest.forEach((c,i)=>c.setAttribute('d','M'+line(i).join('L')+'L'+W+' '+(H+9)+'L0 '+(H+9)+'Z'));
+    stage.style.setProperty('--pour','polygon('+line(2).map(p=>p[0]+'px '+p[1]+'px').join(',')+','+W+'px '+(H+9)+'px,0px '+(H+9)+'px)');
+  }
+  let lastCap=-1,lastIr=-1,lastVw=0,lastVh=0;
+  fly._tick=()=>{
+    const r=fly.getBoundingClientRect(), vh=innerHeight, vw=innerWidth;
+    if(r.bottom<-200||r.top>vh+200){wave.classList.remove('run');return}
+    const total=r.height-vh, raw=clamp(-r.top/total,0,1), p=(fly._p==null||raw===0)?raw:fly._p, IN=.095, cam=clamp((p-IN)/(1-IN),0,1)*ZEND, m=vw<700;
+    const o=clamp(p/IN,0,1), opening=o<1;
+    stage.classList.toggle('opening',opening);
+    wave.classList.toggle('run',opening&&o>0);
+    if(opening)pour(o,vw,stage.clientHeight||vh);
+    const ir=clamp((p-.925)/.07,0,1), ie=ir*ir*(3-2*ir);
+    if(ie!==lastIr){lastIr=ie;stage.style.setProperty('--ir',ie.toFixed(3));stage.style.setProperty('--ic',clamp(ie*2.2,0,1).toFixed(3))}
+    if(vw!==lastVw||vh!==lastVh){lastVw=vw;lastVh=vh;stage.style.setProperty('--idd',(2*(Math.hypot(Math.max(vw/2,vw/2),vh*.56>vh*.44?vh*.56:vh*.44)+40)).toFixed(0)+'px')}
+    let best=-1,bd=1e9;
+    planes.forEach((q,i)=>{
+      const z=q.z0+cam; let op=1; const FAR=document.documentElement.classList.contains('lite')?1900:3300, FD=FAR===3300?1500:800;
+      if(!q.keep) op=Math.min(clamp((z+FAR)/FD,0,1),clamp(1-(z-80)/380,0,1));
+      else op=clamp((z+900)/700,0,1);
+      const el=q.el;
+      if(op<.01){if(el.style.visibility!=='hidden')el.style.visibility='hidden';return}
+      el.style.visibility='visible';
+      el.style.opacity=op.toFixed(3);
+      el.style.transform=`translate3d(${((m?q.xm:q.x)*vw/100).toFixed(1)}px,${((m?q.ym:q.y)*vh/100).toFixed(1)}px,${z.toFixed(1)}px) rotate(${q.r}deg)`;
+      if(q.cap){const d=Math.abs(z+260);if(z>-1500&&z<300&&d<bd){bd=d;best=i}}
+    });
+    const on=best>=0&&p<.985;
+    capEl.parentElement.style.opacity=on?1:0;
+    if(best!==lastCap){lastCap=best;if(best>=0){capEl.textContent=planes[best].cap;cnt.textContent=String(figs.indexOf(planes[best])+1).padStart(2,'0')+' / '+String(figs.length).padStart(2,'0')}}
+  };
+  if(fine){
+    stage.addEventListener('pointermove',e=>{stage.style.perspectiveOrigin=`${50+(e.clientX/innerWidth-.5)*12}% ${50+(e.clientY/innerHeight-.5)*12}%`});
+    stage.addEventListener('pointerleave',()=>{stage.style.perspectiveOrigin='50% 50%'});
+  }
+  fly._tick();
+})();
+
+/* ── menu per grup: tab ── */
+(()=>{
+  const rail=$('#rail'); if(!rail)return;
+  const box=rail.firstElementChild, tabs=$$('[role=tab]',rail), panels=$$('.chap');
+  function show(i,user){
+    tabs.forEach((t,j)=>{const on=j===i;t.classList.toggle('on',on);t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1});
+    panels.forEach((p,j)=>{if(j===i){p.hidden=false;p.classList.remove('enter');void p.offsetWidth;if(!reduce)p.classList.add('enter')}else p.hidden=true});
+    const on=tabs[i]; box.scrollTo({left:on.offsetLeft-box.clientWidth/2+on.offsetWidth/2,behavior:reduce||!user?'auto':'smooth'});
+    if(user){const t=rail.getBoundingClientRect().top;if(t<84)scrollTo({top:scrollY+t-84,behavior:'auto'})}
+    requestAnimationFrame(()=>dispatchEvent(new Event('resize')));
+  }
+  tabs.forEach((t,i)=>{
+    t.addEventListener('click',()=>show(i,true));
+    t.addEventListener('keydown',e=>{
+      const k={ArrowRight:1,ArrowLeft:-1}[e.key]; if(!k)return;
+      const n=(i+k+tabs.length)%tabs.length; show(n,true); tabs[n].focus(); e.preventDefault();
+    });
+  });
+})();
+
+/* ── footer: huruf bergelombang mengikuti kursor ── */
+(()=>{
+  const f=$('#footerName'); const t=f.textContent; f.textContent=''; f.setAttribute('role','img');
+  const ls=[...t].map(c=>{const s=document.createElement('span');s.textContent=c;s.setAttribute('aria-hidden','true');f.appendChild(s);return s});
+  if(!fine||reduce)return;
+  let raf=0,px=0;
+  f.addEventListener('pointermove',e=>{px=e.clientX;if(!raf)raf=requestAnimationFrame(()=>{raf=0;ls.forEach(s=>{const r=s.getBoundingClientRect(),d=Math.abs(px-(r.left+r.width/2)),k=clamp(1-d/(r.width*2.2),0,1);s.style.transform=`translateY(${(-k*k*r.height*.22).toFixed(1)}px)`})})});
+  f.addEventListener('pointerleave',()=>ls.forEach(s=>s.style.transform=''));
+})();
+
+/* ── HERO: menyelam ke dalam cangkir (latte art spiral, bisa diaduk) ── */
+(()=>{
+  const dive=$('#dive'), sticky=$('#diveSticky'), anchor=$('#anchor'), cv=$('#cup'), hint=$('#hint'), ctx=cv.getContext('2d');
+  if(!fine)hint.textContent='Usap untuk mengaduk, lalu gulir untuk masuk';
+  if(!reduce)dive.classList.add('on');
+  let W=0,H=0,dpr=1,ax=0,ay=0,R0=100,cx=0,cy=0,R=100,p=0,e=0,lastT=0,running=false;
+  const P={x:0,y:0,tx:0,ty:0,inn:0,inT:0,has:false,lx:0,ly:0};
+  const par={x:0,y:0,tx:0,ty:0};
+  let art=0,vel=.22;const base=.22;let loopP=-1;
+  const ripples=[];let nextDrop=1.2;
+  const beans=[{r:1.5,a:.5,s:.16,z:1},{r:1.5,a:2.7,s:.16,z:.85},{r:1.5,a:4.8,s:.16,z:.95},{r:1.62,a:1.3,s:-.1,z:1.1},{r:1.62,a:3.9,s:-.1,z:.9},{r:1.62,a:5.5,s:-.1,z:.8}];
+  const sm=(a,b,x)=>{x=clamp((x-a)/(b-a),0,1);return x*x*(3-2*x)};
+  const circ=(x,y,r)=>{ctx.beginPath();ctx.arc(x,y,r,0,TAU)};
+  const rr=(x,y,w,h,r)=>{ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()};
+  function layout(){
+    const sr=sticky.getBoundingClientRect(),ar=anchor.getBoundingClientRect();
+    const nw=Math.round(sr.width),nh=Math.round(sr.height);
+    dpr=Math.min(devicePixelRatio||1,document.documentElement.classList.contains('lite')?1:(nw*nh>1.6e6?1.5:2));
+    if(nw!==W||nh!==H||cv.width!==Math.round(nw*dpr)){W=nw;H=nh;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
+    ax=ar.left-sr.left+ar.width/2;ay=ar.top-sr.top+ar.height/2;
+    R0=Math.max(30,Math.min(ar.width,ar.height)*(innerWidth<=700?.34:.33));
+    if(!running)frame(lastT,0);
+  }
+  /* huruf dibuat selebar layar, lalu cangkir diletakkan supaya menutupi sedikit bagian bawahnya */
+  const copy=$('.hero-copy'), actions=$('.hero-actions');
+  function fit(){
+    const two=matchMedia('(max-width:700px) and (orientation:portrait)').matches, sr=sticky.getBoundingClientRect();
+    const hw=Math.min(sr.width*.9,sr.height*(two?.52:1.6));
+    const top=(copy.offsetHeight?copy.getBoundingClientRect().bottom+8:sr.top+(innerWidth<=1000?82:84))-sr.top;
+    sticky.style.setProperty('--hw',hw.toFixed(1)+'px');sticky.style.setProperty('--wt',top.toFixed(1)+'px');
+    const avail=actions.getBoundingClientRect().top-sr.top-top, f=innerWidth<=700?.34:.33, aw=anchor.clientWidth;
+    const ha=hw*1.002*177.2/539.2, hb=hw*167.3/538.2;
+    const target=two?ha+4+hb*.88:hw*177.2/1097.7*(innerHeight>innerWidth?.93:.85);
+    let dip=target;
+    for(let i=0;i<8;i++){const t=avail-dip;dip+=(target-(dip+t/2-1.34*f*Math.min(aw,t)))*.9}
+    anchor.style.marginTop=Math.max(0,Math.min(dip,avail*.7)).toFixed(1)+'px';
+  }
+  addEventListener('resize',()=>{fit();layout()});
+  if(document.fonts)document.fonts.ready.then(()=>{fit();layout()});
+  if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',()=>{fit();layout()});
+  function bean(x,y,s,rot){
+    ctx.save();ctx.translate(x,y);ctx.rotate(rot);
+    ctx.fillStyle='rgba(0,0,0,.28)';ctx.beginPath();ctx.ellipse(s*.12,s*.3,s,s*.66,0,0,TAU);ctx.fill();
+    const g=ctx.createRadialGradient(-s*.3,-s*.25,s*.1,0,0,s);g.addColorStop(0,'#a05a33');g.addColorStop(1,'#5a2a15');
+    ctx.fillStyle=g;ctx.beginPath();ctx.ellipse(0,0,s,s*.66,0,0,TAU);ctx.fill();
+    ctx.strokeStyle='#2a1008';ctx.lineWidth=Math.max(1.5,s*.12);ctx.lineCap='round';ctx.beginPath();ctx.moveTo(-s*.86,0);ctx.quadraticCurveTo(-s*.25,-s*.4,0,0);ctx.quadraticCurveTo(s*.25,s*.4,s*.86,0);ctx.stroke();
+    ctx.fillStyle='rgba(255,220,170,.22)';ctx.beginPath();ctx.ellipse(-s*.35,-s*.3,s*.35,s*.12,-.3,0,TAU);ctx.fill();
+    ctx.restore();
+  }
+  function spiral(X,Y,r,t){
+    const N=clamp(Math.round(r/3),96,320),turns=2.4,cr0=R0*.84;
+    const arms=[{off:0,col:'rgba(251,238,208,.97)',w:.078},{off:Math.PI,col:'rgba(212,155,92,.92)',w:.056}];
+    const px=P.x-X,py=P.y-Y,pr=cr0*.46;
+    ctx.lineCap='round';
+    for(const a of arms){
+      let pv=null;
+      for(let i=0;i<=N;i++){
+        const u=i/N,th=art+a.off+u*turns*TAU;
+        const rad=u*r*.88*(1+.035*Math.sin(u*17+t*1.4));
+        let x=Math.cos(th)*rad,y=Math.sin(th)*rad;
+        if(P.inn>.01){const dx=x-px,dy=y-py,d=Math.hypot(dx,dy);if(d<pr){const k=1-d/pr,f=k*k*cr0*.2*P.inn/(d||1);x+=dx*f;y+=dy*f}}
+        if(pv){ctx.strokeStyle=a.col;ctx.lineWidth=Math.max(1.2,r*a.w*Math.pow(Math.max(0,Math.sin(Math.PI*Math.min(1,u*1.04))),.6));ctx.beginPath();ctx.moveTo(X+pv.x,Y+pv.y);ctx.lineTo(X+x,Y+y);ctx.stroke()}
+        pv={x,y};
+      }
+    }
+    ctx.fillStyle='rgba(251,238,208,.97)';circ(X,Y,r*.035*(1+.2*Math.sin(t*2)));ctx.fill();
+  }
+  let lq=-1,lz=-1,lm=-1;
+  function setVars(){
+    const q=sm(0,.3,p),m=sm(.7,.9,p);
+    if(Math.abs(q-lq)>.002||Math.abs(e-lz)>.002||Math.abs(m-lm)>.002){
+      dive.style.setProperty('--q',q.toFixed(3));dive.style.setProperty('--z',e.toFixed(3));dive.style.setProperty('--m',m.toFixed(3));
+      lq=q;lz=e;lm=m;dive.classList.toggle('past',p>.12);
+    }
+  }
+  function frame(t,dt){
+    if(!W)return;
+    if(loopP>=0)p=loopP;else if(dive.classList.contains('on')){const r=dive.getBoundingClientRect(),tot=r.height-H;p=tot>0?clamp(-r.top/tot,0,1):0}else p=0;
+    const u=clamp((p-.04)/.84,0,1);e=sm(0,1,u);
+    const Rmax=Math.hypot(W,H)/2/.84*1.04;
+    R=R0*Math.pow(Rmax/R0,e);
+    const mix=sm(0,.7,u);cx=ax+(W/2-ax)*mix;cy=ay+(H/2-ay)*mix;
+    setVars();draw(t,dt);
+  }
+  function draw(t,dt){
+    ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+    const k=Math.min(1,dt*4);par.x+=(par.tx-par.x)*k;par.y+=(par.ty-par.y)*k;
+    P.inn+=(P.inT-P.inn)*Math.min(1,dt*6);P.x+=(P.tx-P.x)*Math.min(1,dt*18);P.y+=(P.ty-P.y)*Math.min(1,dt*18);
+    vel+=(base-vel)*(1-Math.exp(-dt*1.2));art+=vel*dt;
+    if(!reduce&&t>nextDrop){nextDrop=t+4.8;ripples.push({rx:(Math.random()-.5)*.9,ry:(Math.random()-.5)*.9,t0:t})}
+    const calm=1-e,X=cx+par.x*10*calm,Y=cy+par.y*10*calm,OX=cx+par.x*4*calm,OY=cy+par.y*4*calm;
+    const cr=R*.84;
+    const far=Math.max(Math.hypot(X,Y),Math.hypot(W-X,Y),Math.hypot(X,H-Y),Math.hypot(W-X,H-Y));
+    const cover=cr>far;
+    let g;
+    if(!cover){
+      ctx.save();ctx.lineWidth=1;ctx.strokeStyle='rgba(245,237,207,.2)';circ(OX,OY,R*1.5);ctx.stroke();
+      ctx.setLineDash([3,9]);ctx.lineDashOffset=-t*6;ctx.strokeStyle='rgba(245,237,207,.3)';circ(OX,OY,R*1.62);ctx.stroke();ctx.restore();
+      ctx.save();ctx.shadowColor='rgba(3,18,12,.6)';ctx.shadowBlur=R*.34;ctx.shadowOffsetY=R*.16;
+      g=ctx.createRadialGradient(X-R*.4,Y-R*.5,R*.2,X,Y,R*1.4);g.addColorStop(0,'#f7efd4');g.addColorStop(1,'#d8cb9d');
+      ctx.fillStyle=g;circ(X,Y,R*1.34);ctx.fill();ctx.restore();
+      ctx.lineWidth=1.5;ctx.strokeStyle='rgba(177,138,57,.6)';circ(X,Y,R*1.25);ctx.stroke();
+      ctx.strokeStyle='rgba(16,61,43,.12)';circ(X,Y,R*1.15);ctx.stroke();
+      ctx.save();ctx.translate(X,Y);ctx.rotate(-.42);
+      ctx.shadowColor='rgba(60,40,10,.4)';ctx.shadowBlur=R*.14;ctx.shadowOffsetY=R*.07;
+      ctx.fillStyle='#f3e8c6';rr(R*.8,-R*.2,R*.52,R*.4,R*.2);ctx.fill();
+      ctx.shadowColor='transparent';ctx.fillStyle='#dcd0a0';rr(R*1.0,-R*.085,R*.24,R*.17,R*.085);ctx.fill();ctx.restore();
+      ctx.save();ctx.shadowColor='rgba(60,40,10,.45)';ctx.shadowBlur=R*.2;ctx.shadowOffsetX=R*.04;ctx.shadowOffsetY=R*.1;
+      g=ctx.createRadialGradient(X-R*.5,Y-R*.6,R*.1,X,Y,R*1.05);g.addColorStop(0,'#fffaf0');g.addColorStop(.7,'#f5ecd0');g.addColorStop(1,'#e0d3a8');
+      ctx.fillStyle=g;circ(X,Y,R);ctx.fill();ctx.restore();
+      ctx.strokeStyle='#d0a547';ctx.lineWidth=Math.max(2,R*.018);circ(X,Y,R*.955);ctx.stroke();
+      ctx.fillStyle='#ebe0b9';circ(X,Y,R*.93);ctx.fill();
+    }
+    g=ctx.createRadialGradient(X-R*.15,Y-R*.2,R*.05,X,Y,cr);g.addColorStop(0,'#6d3b1f');g.addColorStop(.7,'#4a2414');g.addColorStop(1,'#2e140a');
+    ctx.fillStyle=g;
+    if(cover)ctx.fillRect(0,0,W,H);else{circ(X,Y,cr);ctx.fill();ctx.save();circ(X,Y,cr);ctx.clip()}
+    spiral(X,Y,cr,t);
+    for(let i=ripples.length-1;i>=0;i--){const q=ripples[i],age=Math.max(0,t-q.t0);if(age>2.8){ripples.splice(i,1);continue}const a=1-age/2.8,qx=X+q.rx*cr,qy=Y+q.ry*cr;ctx.lineWidth=2;ctx.strokeStyle=`rgba(255,238,205,${(a*.6).toFixed(3)})`;circ(qx,qy,age*cr*.42);ctx.stroke();ctx.strokeStyle=`rgba(255,238,205,${(a*.25).toFixed(3)})`;circ(qx,qy,age*cr*.3);ctx.stroke()}
+    g=ctx.createRadialGradient(X-cr*.45,Y-cr*.5,0,X-cr*.45,Y-cr*.5,cr*.9);g.addColorStop(0,'rgba(255,240,210,.24)');g.addColorStop(1,'rgba(255,240,210,0)');ctx.fillStyle=g;ctx.fillRect(X-cr,Y-cr,cr*2,cr*2);
+    if(!cover){
+      g=ctx.createRadialGradient(X,Y,cr*.76,X,Y,cr);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.5)');ctx.fillStyle=g;ctx.fillRect(X-cr,Y-cr,cr*2,cr*2);
+      ctx.restore();
+      ctx.strokeStyle='rgba(255,255,255,.7)';ctx.lineWidth=R*.02;ctx.lineCap='round';ctx.beginPath();ctx.arc(X,Y,R*.985,Math.PI*1.12,Math.PI*1.42);ctx.stroke();
+      for(const b of beans){const a=b.a+t*b.s;bean(OX+Math.cos(a)*R*b.r+par.x*20*b.z*calm,OY+Math.sin(a)*R*b.r+par.y*20*b.z*calm,R*.17*b.z,a*2+1)}
+    }
+    const ov=sm(.66,.92,p)*.62;
+    if(ov>.005){ctx.fillStyle=`rgba(28,12,5,${ov.toFixed(3)})`;ctx.fillRect(0,0,W,H)}
+  }
+  sticky.addEventListener('pointermove',ev=>{
+    const r=sticky.getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top;
+    par.tx=(x/W-.5)*2;par.ty=(y/H-.5)*2;
+    const dx=x-P.lx,dy=y-P.ly,rx=x-cx,ry=y-cy,d2=rx*rx+ry*ry;
+    if(P.has){if(d2<(R*.95)**2)vel=clamp(vel+(rx*dy-ry*dx)/(d2+R*R*.25)*1.6,-7,7)}else{P.x=x;P.y=y}
+    P.lx=x;P.ly=y;P.has=true;P.tx=x;P.ty=y;P.inT=1;
+  });
+  const leave=()=>{P.inT=0;P.has=false;par.tx=par.ty=0};
+  sticky.addEventListener('pointerleave',leave);sticky.addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')leave()});
+  sticky.addEventListener('pointerdown',ev=>{
+    if(ev.target.closest('a,button'))return;
+    const r=sticky.getBoundingClientRect(),cr=R*.84;
+    ripples.push({rx:(ev.clientX-r.left-cx)/cr,ry:(ev.clientY-r.top-cy)/cr,t0:now()});vel=clamp(vel+(vel>0?3:-3),-7,7);
+  });
+  const start=performance.now(),now=()=>(performance.now()-start)/1000;
+  let last=start;
+  function loop(ts){if(!running)return;lastT=(ts-start)/1000;const dt=Math.min(.05,(ts-last)/1000);last=ts;try{frame(lastT,dt)}catch(err){console.error(err)}requestAnimationFrame(loop)}
+  const ro=new ResizeObserver(layout);[sticky,anchor,copy,actions].forEach(el=>ro.observe(el));
+  addEventListener('load',()=>{fit();layout()});
+  fit();layout();
+  if(reduce){frame(0,0)}
+  else new IntersectionObserver(en=>{const v=en[0].isIntersecting;if(v&&!running){running=true;last=performance.now();requestAnimationFrame(loop)}else if(!v)running=false}).observe(dive);
+
+  /* ── LOOP TAK BERUJUNG: di ujung halaman, gulir sekali lagi → kembali ke cangkir, kamera menjauh ── */
+  const veil=$('#loopVeil'), lmsg=$('#loopMsg'), fbot=$('.footer-bottom'), root2=document.documentElement;
+  if(!fine)$('#loopMsgB').textContent='Usap naik lagi, kita mulai dari cangkir pertama.';
+  let looping=false, pull=0, bottomAt=0, idleAt=0, pullRaf=0, hT=0, ty0=null;
+  const atBottom=()=>scrollY>=root2.scrollHeight-innerHeight-3;
+  const ready=()=>bottomAt&&performance.now()-bottomAt>(fine?700:350)&&!looping&&!reduce&&!document.body.classList.contains('menu-open');
+  const setPull=v=>{pull=clamp(v,0,1);fbot.style.setProperty('--pull',pull.toFixed(3))};
+  function decay(){
+    pullRaf=0;if(looping||pull<=0)return;
+    if(performance.now()-idleAt>450)setPull(pull-.03);
+    if(pull>0)pullRaf=requestAnimationFrame(decay);
+  }
+  function addPull(v){
+    idleAt=performance.now();setPull(pull+v);
+    if(pull>=1){setPull(1);startLoop();return}
+    if(!pullRaf)pullRaf=requestAnimationFrame(decay);
+  }
+  const stop=e=>e.preventDefault();
+  const stopKey=e=>{if(/^(ArrowUp|ArrowDown|PageUp|PageDown|Home|End| )$/.test(e.key))e.preventDefault()};
+  function lock(on){
+    const f=on?addEventListener:removeEventListener;
+    f('wheel',stop,{passive:false});f('touchmove',stop,{passive:false});f('keydown',stopKey);
+    root2.classList.toggle('looping',on);
+  }
+  function startLoop(){
+    if(looping)return;
+    if(reduce||!veil.animate){scrollTo({top:0,behavior:'instant'});return}
+    looping=true;lock(true);
+    const swallow=veil.animate([{clipPath:'circle(0% at 50% 50%)'},{clipPath:'circle(82% at 50% 50%)'}],{duration:760,easing:'cubic-bezier(.6,.02,.7,.4)',fill:'forwards'});
+    veil.style.visibility='visible';
+    swallow.onfinish=()=>{
+      scrollTo({top:0,behavior:'instant'});
+      loopP=1;vel=3.6;
+      if(!running){running=true;last=performance.now();requestAnimationFrame(loop)}
+      layout();
+      veil.animate([{opacity:1},{opacity:0}],{duration:900,delay:120,easing:'ease-out',fill:'forwards'}).onfinish=()=>{veil.style.visibility='hidden';veil.getAnimations().forEach(a=>a.cancel())};
+      const D=lite()?2200:2900,t0=performance.now();
+      const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+      (function step(){
+        const x=clamp((performance.now()-t0)/D,0,1);
+        loopP=1-ease(x);
+        if(x<1){requestAnimationFrame(step);return}
+        loopP=-1;looping=false;lock(false);setPull(0);bottomAt=0;
+        lmsg.classList.remove('hint');
+      })();
+    };
+  }
+  const lite=()=>root2.classList.contains('lite');
+  window.__loopHero=startLoop;
+  /* di dasar halaman? mulai hitung, lalu munculkan petunjuk */
+  addEventListener('scroll',()=>{
+    if(looping)return;
+    if(atBottom()){
+      if(!bottomAt){bottomAt=performance.now();clearTimeout(hT);hT=setTimeout(()=>{if(atBottom()&&!looping)lmsg.classList.add('hint')},fine?800:450)}
+    }else{bottomAt=0;clearTimeout(hT);lmsg.classList.remove('hint');if(pull)setPull(0)}
+  },{passive:true});
+  addEventListener('wheel',e=>{
+    if(!ready()||!atBottom())return;
+    const dy=e.deltaMode===1?e.deltaY*32:e.deltaMode===2?e.deltaY*innerHeight:e.deltaY;
+    if(dy>0)addPull(dy/900);else if(dy<0)setPull(0);
+  },{passive:true});
+  addEventListener('touchstart',e=>{ty0=(e.touches.length===1&&ready()&&atBottom())?e.touches[0].clientY:null},{passive:true});
+  addEventListener('touchmove',e=>{if(ty0==null||looping)return;const d=ty0-e.touches[0].clientY;if(d>0){idleAt=performance.now();setPull(d/150);if(pull>=1)startLoop()}},{passive:true});
+  addEventListener('touchend',()=>{ty0=null;idleAt=performance.now()-400;if(pull&&!looping&&!pullRaf)pullRaf=requestAnimationFrame(decay)},{passive:true});
+  addEventListener('keydown',e=>{
+    if(!ready()||!atBottom()||e.target.closest&&e.target.closest('a,button,input,textarea,select'))return;
+    if(/^(ArrowDown|PageDown|End| )$/.test(e.key))addPull(.34);
+  });
+})();
+})();
+</script>
+<script>
+/* penanda kuning di navigasi: ikut kursor, lalu kembali ke bagian yang sedang dibaca */
+(()=>{
+  const nav=document.querySelector('.dock .nav'); if(!nav)return;
+  const links=[...nav.querySelectorAll('a')], ink=document.createElement('i');
+  ink.className='ink'; ink.setAttribute('aria-hidden','true'); nav.appendChild(ink);
+  const parts=['story','menu','pause','moments','visit'].map(id=>document.getElementById(id)).filter(Boolean);
+  let active=null, hover=null, queued=false;
+  const paint=()=>{const a=hover||active; ink.style.opacity=a?1:0; if(a){ink.style.width=a.offsetWidth+'px';ink.style.translate=a.offsetLeft+'px 0'}};
+  const spy=()=>{queued=false;let now=null;for(const el of parts)if(el.getBoundingClientRect().top<innerHeight*.5)now=el;
+    active=now?links.find(a=>a.getAttribute('href')==='#'+now.id)||null:null;
+    links.forEach(a=>a===active?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));paint()};
+  const queue=()=>{if(!queued){queued=true;requestAnimationFrame(spy)}};
+  links.forEach(a=>{['pointerenter','focus'].forEach(t=>a.addEventListener(t,()=>{hover=a;paint()}));a.addEventListener('blur',()=>{hover=null;paint()})});
+  nav.addEventListener('pointerleave',()=>{hover=null;paint()});
+  addEventListener('scroll',queue,{passive:true}); addEventListener('resize',queue);
+  if(document.fonts)document.fonts.ready.then(queue);
+  spy();
+})();
+</script>
+<script>
+/* klik logo selalu kembali ke paling atas, dan menu lipat ditutup kalau layar melebar */
+(()=>{
+  const brand=document.querySelector('.site-header .brand'), burger=document.getElementById('burger');
+  brand&&brand.addEventListener('click',e=>{e.preventDefault();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+  addEventListener('resize',()=>{if(burger&&burger.getAttribute('aria-expanded')==='true'&&getComputedStyle(burger).display==='none')burger.click()});
+})();
+</script>
+<!-- GSAP: animasi. Butuh internet, sama seperti Google Fonts. -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+<script src="animasi-gsap.js"></script>
+</body>
+</html>
